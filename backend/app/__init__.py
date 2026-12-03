@@ -1,0 +1,55 @@
+"""Flask application factory for HerCycle AI."""
+
+import logging
+import os
+from pathlib import Path
+
+from dotenv import load_dotenv
+from flask import Flask
+
+from app.config import load_config
+from app.extensions import cors, db, migrate
+from app.routes.health import health_bp
+from app.utils.errors import register_error_handlers
+
+
+def _configure_logging(app: Flask) -> None:
+    """Configure minimal, safe logging that avoids leaking sensitive data."""
+    level = logging.WARNING if app.config.get("TESTING") else logging.INFO
+    logging.basicConfig(
+        level=level,
+        format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
+    )
+
+
+def create_app(
+    config_name: str | None = None,
+    config_overrides: dict | None = None,
+) -> Flask:
+    """Create and configure the Flask application instance."""
+    backend_dir = Path(__file__).resolve().parent.parent
+    env_path = backend_dir / ".env"
+    if env_path.exists():
+        load_dotenv(env_path)
+
+    env_name = config_name or os.getenv("FLASK_ENV", "development")
+    config_obj = load_config(env_name, overrides=config_overrides)
+
+    app = Flask(__name__)
+    app.config.from_object(config_obj)
+    if config_overrides:
+        app.config.update(config_overrides)
+
+    _configure_logging(app)
+
+    db.init_app(app)
+    migrate.init_app(app, db)
+    cors.init_app(
+        app,
+        resources={r"/api/*": {"origins": app.config.get("CORS_ORIGINS", [])}},
+    )
+
+    register_error_handlers(app)
+    app.register_blueprint(health_bp, url_prefix="/api/v1")
+
+    return app
