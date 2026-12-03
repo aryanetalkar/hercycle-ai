@@ -1,11 +1,11 @@
 # HerCycle AI — Project Progress
 
-Current Phase: **Phase 1 Complete** (Ready for Phase 2 after review)
+Current Phase: **Phase 2 Complete** (Ready for Phase 3 after review)
 
 | Phase | Title | Status | Notes |
 |---|---|---|---|
 | 1 | Project skeleton, Flask ↔ MySQL ↔ React connected | Complete | Health endpoint, Axios client, pytest & Vite build passing |
-| 2 | Design system and landing page | Not started | |
+| 2 | Design system and landing page | Complete | Tailwind v4 tokens, 10 UI components, ErrorBoundary, Landing/Privacy/Status/404 pages |
 | 3 | Authentication and protected routes | Not started | |
 | 4 | Core database, profile, preferences, app shell | Not started | |
 | 5 | Period tracker, prediction, calendar | Not started | |

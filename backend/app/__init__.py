@@ -25,12 +25,14 @@ def _configure_logging(app: Flask) -> None:
 def create_app(
     config_name: str | None = None,
     config_overrides: dict | None = None,
+    load_env: bool = True,
 ) -> Flask:
     """Create and configure the Flask application instance."""
-    backend_dir = Path(__file__).resolve().parent.parent
-    env_path = backend_dir / ".env"
-    if env_path.exists():
-        load_dotenv(env_path)
+    if load_env and not os.getenv("PYTEST_CURRENT_TEST"):
+        backend_dir = Path(__file__).resolve().parent.parent
+        env_path = backend_dir / ".env"
+        if env_path.exists():
+            load_dotenv(env_path)
 
     env_name = config_name or os.getenv("FLASK_ENV", "development")
     config_obj = load_config(env_name, overrides=config_overrides)

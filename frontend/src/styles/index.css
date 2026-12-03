@@ -1,7 +1,59 @@
 @import "tailwindcss";
 
-body {
-  background-color: #fbf7f2;
-  color: #2b2438;
-  font-family: Inter, system-ui, -apple-system, sans-serif;
+@theme {
+  --color-primary: #6D55A3;
+  --color-primary-hover: #5C458F;
+  --color-lavender: #B7A6D9;
+  --color-lavender-light: #EFEAF8;
+  --color-accent-pink: #E9B8C4;
+  --color-cream: #FBF7F2;
+  --color-surface: #FFFFFF;
+  --color-ink: #2B2438;
+  --color-muted: #665F73;
+  --color-error: #B3261E;
+  --color-error-bg: #FDF2F2;
+  --color-success: #246A47;
+  --color-success-bg: #EEF7F2;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+
+  --radius-card: 16px;
+  --shadow-soft: 0 4px 20px -2px rgba(43, 36, 56, 0.06), 0 1px 4px -1px rgba(43, 36, 56, 0.04);
+}
+
+@layer base {
+  html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    color: var(--color-ink);
+    letter-spacing: -0.01em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

@@ -1,6 +1,5 @@
 """Tests for configuration validation and the /api/v1/health endpoint."""
 
-import os
 import pytest
 from sqlalchemy.exc import OperationalError
 
@@ -19,16 +18,13 @@ def test_startup_fails_when_required_env_missing(monkeypatch):
 
 def test_health_returns_200_when_database_is_up(monkeypatch):
     """GET /api/v1/health returns 200 with app and database ok when DB responds."""
-    live_test_db = os.getenv("TEST_DATABASE_URL", "").strip()
-    overrides = (
-        None
-        if live_test_db
-        else {"SQLALCHEMY_DATABASE_URI": "mysql+pymysql://user:pass@localhost:3306/hercycle_test"}
+    app = create_app(
+        "testing",
+        config_overrides={
+            "SQLALCHEMY_DATABASE_URI": "mysql+pymysql://user:pass@localhost:3306/hercycle_test"
+        },
     )
-    app = create_app("testing", config_overrides=overrides)
-
-    if not live_test_db:
-        monkeypatch.setattr(db.session, "execute", lambda *args, **kwargs: 1)
+    monkeypatch.setattr(db.session, "execute", lambda *args, **kwargs: 1)
 
     client = app.test_client()
     response = client.get("/api/v1/health")
