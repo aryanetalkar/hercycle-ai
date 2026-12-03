@@ -1,6 +1,7 @@
 import { useState } from "react";
-import { Link, NavLink } from "react-router-dom";
+import { Link, NavLink, useNavigate } from "react-router-dom";
 import { Menu, Moon, X } from "lucide-react";
+import { useAuth } from "../../context/AuthContext";
 
 const NAV_LINKS = [
   { to: "/", label: "Home" },
@@ -10,11 +11,19 @@ const NAV_LINKS = [
 
 export default function PublicNavbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const { isAuthenticated, logout } = useAuth();
+  const navigate = useNavigate();
 
   const navLinkClass = ({ isActive }) =>
     `text-sm font-medium transition-colors duration-150 ${
       isActive ? "text-primary" : "text-muted hover:text-ink"
     }`;
+
+  async function handleLogout() {
+    setMobileOpen(false);
+    await logout();
+    navigate("/login", { replace: true });
+  }
 
   return (
     <header className="sticky top-0 z-40 border-b border-lavender-light bg-cream/95 backdrop-blur-sm">
@@ -48,21 +57,38 @@ export default function PublicNavbar() {
               {item.label}
             </NavLink>
           ))}
+          {isAuthenticated && (
+            <NavLink to="/dashboard" className={navLinkClass}>
+              Dashboard
+            </NavLink>
+          )}
         </div>
 
         <div className="hidden md:flex md:items-center md:gap-3">
-          <Link
-            to="/login"
-            className="rounded-xl px-3.5 py-2 text-sm font-medium text-ink hover:bg-lavender-light transition-colors duration-150"
-          >
-            Sign in
-          </Link>
-          <Link
-            to="/register"
-            className="rounded-xl bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-primary-hover transition-colors duration-150 shadow-sm"
-          >
-            Get Started
-          </Link>
+          {isAuthenticated ? (
+            <button
+              type="button"
+              onClick={handleLogout}
+              className="rounded-xl border border-lavender/60 px-4 py-2 text-sm font-medium text-ink hover:bg-lavender-light transition-colors duration-150 cursor-pointer"
+            >
+              Sign out
+            </button>
+          ) : (
+            <>
+              <Link
+                to="/login"
+                className="rounded-xl px-3.5 py-2 text-sm font-medium text-ink hover:bg-lavender-light transition-colors duration-150"
+              >
+                Sign in
+              </Link>
+              <Link
+                to="/register"
+                className="rounded-xl bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-primary-hover transition-colors duration-150 shadow-sm"
+              >
+                Get Started
+              </Link>
+            </>
+          )}
         </div>
 
         {/* Mobile menu button */}
@@ -99,22 +125,43 @@ export default function PublicNavbar() {
                 {item.label}
               </NavLink>
             ))}
+            {isAuthenticated && (
+              <NavLink
+                to="/dashboard"
+                onClick={() => setMobileOpen(false)}
+                className={navLinkClass}
+              >
+                Dashboard
+              </NavLink>
+            )}
             <hr className="border-lavender-light" />
             <div className="flex flex-col gap-2 pt-1">
-              <Link
-                to="/login"
-                onClick={() => setMobileOpen(false)}
-                className="w-full rounded-xl border border-lavender/60 px-4 py-2.5 text-center text-sm font-medium text-ink hover:bg-lavender-light"
-              >
-                Sign in
-              </Link>
-              <Link
-                to="/register"
-                onClick={() => setMobileOpen(false)}
-                className="w-full rounded-xl bg-primary px-4 py-2.5 text-center text-sm font-medium text-white hover:bg-primary-hover"
-              >
-                Get Started
-              </Link>
+              {isAuthenticated ? (
+                <button
+                  type="button"
+                  onClick={handleLogout}
+                  className="w-full rounded-xl border border-lavender/60 px-4 py-2.5 text-center text-sm font-medium text-ink hover:bg-lavender-light cursor-pointer"
+                >
+                  Sign out
+                </button>
+              ) : (
+                <>
+                  <Link
+                    to="/login"
+                    onClick={() => setMobileOpen(false)}
+                    className="w-full rounded-xl border border-lavender/60 px-4 py-2.5 text-center text-sm font-medium text-ink hover:bg-lavender-light"
+                  >
+                    Sign in
+                  </Link>
+                  <Link
+                    to="/register"
+                    onClick={() => setMobileOpen(false)}
+                    className="w-full rounded-xl bg-primary px-4 py-2.5 text-center text-sm font-medium text-white hover:bg-primary-hover"
+                  >
+                    Get Started
+                  </Link>
+                </>
+              )}
             </div>
           </div>
         </div>

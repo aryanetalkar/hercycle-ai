@@ -2,6 +2,7 @@
 
 import logging
 from flask import Flask, Response, jsonify
+from flask_limiter.errors import RateLimitExceeded
 from werkzeug.exceptions import HTTPException
 
 logger = logging.getLogger(__name__)
@@ -23,6 +24,14 @@ def error_response(
 
 def register_error_handlers(app: Flask) -> None:
     """Attach safe JSON error handlers that never leak stack traces or secrets."""
+
+    @app.errorhandler(RateLimitExceeded)
+    def handle_rate_limit(err: RateLimitExceeded) -> tuple[Response, int]:
+        return error_response(
+            "RATE_LIMITED",
+            "Too many requests. Please wait a moment and try again.",
+            429,
+        )
 
     @app.errorhandler(HTTPException)
     def handle_http_exception(err: HTTPException) -> tuple[Response, int]:

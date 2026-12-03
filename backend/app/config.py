@@ -1,5 +1,6 @@
 """Application configuration loaded from environment variables."""
 
+from datetime import timedelta
 import os
 
 
@@ -15,11 +16,14 @@ def require_env(name: str) -> str:
 
 
 class BaseConfig:
-    """Shared SQLAlchemy and Flask settings."""
+    """Shared SQLAlchemy, Flask, and JWT settings."""
 
     SQLALCHEMY_TRACK_MODIFICATIONS = False
     SQLALCHEMY_ENGINE_OPTIONS = {"pool_pre_ping": True}
     MAX_CONTENT_LENGTH = 2 * 1024 * 1024  # 2 MB default request cap
+    JWT_ACCESS_TOKEN_EXPIRES = timedelta(minutes=60)
+    RATELIMIT_STORAGE_URI = "memory://"
+    RATELIMIT_HEADERS_ENABLED = True
 
 
 class DevelopmentConfig(BaseConfig):
@@ -30,6 +34,7 @@ class DevelopmentConfig(BaseConfig):
 
     def __init__(self) -> None:
         self.SECRET_KEY = require_env("SECRET_KEY")
+        self.JWT_SECRET_KEY = os.getenv("JWT_SECRET_KEY", "").strip() or self.SECRET_KEY
         self.SQLALCHEMY_DATABASE_URI = require_env("DATABASE_URL")
         origins = os.getenv("CORS_ORIGINS", "http://localhost:5173")
         self.CORS_ORIGINS = [o.strip() for o in origins.split(",") if o.strip()]
@@ -45,7 +50,12 @@ class TestingConfig(BaseConfig):
     def __init__(self, overrides: dict | None = None) -> None:
         overrides = overrides or {}
         self.SECRET_KEY = overrides.get("SECRET_KEY") or os.getenv(
-            "SECRET_KEY", "testing-only-secret-key"
+            "SECRET_KEY", "testing-only-secret-key-min-32-bytes"
+        )
+        self.JWT_SECRET_KEY = (
+            overrides.get("JWT_SECRET_KEY")
+            or os.getenv("JWT_SECRET_KEY", "").strip()
+            or self.SECRET_KEY
         )
         db_uri = overrides.get("SQLALCHEMY_DATABASE_URI") or os.getenv(
             "TEST_DATABASE_URL", ""
@@ -67,6 +77,7 @@ class ProductionConfig(BaseConfig):
 
     def __init__(self) -> None:
         self.SECRET_KEY = require_env("SECRET_KEY")
+        self.JWT_SECRET_KEY = os.getenv("JWT_SECRET_KEY", "").strip() or self.SECRET_KEY
         self.SQLALCHEMY_DATABASE_URI = require_env("DATABASE_URL")
         origins = require_env("CORS_ORIGINS")
         self.CORS_ORIGINS = [o.strip() for o in origins.split(",") if o.strip()]

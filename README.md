@@ -7,7 +7,8 @@ An educational women's menstrual health & wellness platform using RAG and person
 ## Current Status
 
 - **Phase 1 (Complete):** Project skeleton with React (Vite + Tailwind CSS) connected to Flask REST API and MySQL.
-- **Phase 2 (Complete):** Design system (`frontend/src/components/ui/`), public layout & error boundary, Landing page (`/`), Privacy summary (`/privacy`), System Status (`/status`), and 404 page. See [docs/PROGRESS.md](docs/PROGRESS.md) for the full roadmap.
+- **Phase 2 (Complete):** Design system (`frontend/src/components/ui/`), public layout & error boundary, Landing page (`/`), Privacy summary (`/privacy`), System Status (`/status`), and 404 page.
+- **Phase 3 (Complete):** Authentication (`users`, `user_preferences`, `token_blocklist`), JWT with blocklist & rate limiting, `AuthContext`, `Register`/`Login` pages, and `ProtectedRoute`. See [docs/PROGRESS.md](docs/PROGRESS.md) for the full roadmap.
 
 ## Prerequisites (Windows)
 

@@ -8,9 +8,11 @@ from dotenv import load_dotenv
 from flask import Flask
 
 from app.config import load_config
-from app.extensions import cors, db, migrate
+from app.extensions import cors, db, jwt, limiter, migrate
+from app.routes.auth import auth_bp
 from app.routes.health import health_bp
 from app.utils.errors import register_error_handlers
+from app.utils.jwt_callbacks import register_jwt_callbacks
 
 
 def _configure_logging(app: Flask) -> None:
@@ -44,14 +46,21 @@ def create_app(
 
     _configure_logging(app)
 
+    # Import models so Flask-Migrate / SQLAlchemy registers all tables.
+    from app import models as _models  # noqa: F401
+
     db.init_app(app)
     migrate.init_app(app, db)
     cors.init_app(
         app,
         resources={r"/api/*": {"origins": app.config.get("CORS_ORIGINS", [])}},
     )
+    jwt.init_app(app)
+    register_jwt_callbacks(jwt)
+    limiter.init_app(app)
 
     register_error_handlers(app)
     app.register_blueprint(health_bp, url_prefix="/api/v1")
+    app.register_blueprint(auth_bp, url_prefix="/api/v1/auth")
 
     return app
