@@ -4,8 +4,10 @@ import PublicLayout from "../components/layout/PublicLayout";
 import { Card } from "../components/ui";
 import CalendarPage from "../pages/CalendarPage";
 import Dashboard from "../pages/Dashboard";
+import Journal from "../pages/Journal";
 import Landing from "../pages/Landing";
 import Login from "../pages/Login";
+import Mood from "../pages/Mood";
 import NotFound from "../pages/NotFound";
 import Periods from "../pages/Periods";
 import Privacy from "../pages/Privacy";
@@ -13,6 +15,7 @@ import Profile from "../pages/Profile";
 import Register from "../pages/Register";
 import Settings from "../pages/Settings";
 import Status from "../pages/Status";
+import Symptoms from "../pages/Symptoms";
 import { ProtectedRoute, PublicOnlyRoute } from "./ProtectedRoute";
 
 function ComingSoon({ title }) {
@@ -91,6 +94,9 @@ export default function AppRoutes() {
           <Route path="/settings" element={<Settings />} />
           <Route path="/calendar" element={<CalendarPage />} />
           <Route path="/periods" element={<Periods />} />
+          <Route path="/symptoms" element={<Symptoms />} />
+          <Route path="/mood" element={<Mood />} />
+          <Route path="/journal" element={<Journal />} />
           <Route path="/luna" element={<ComingSoon title="Luna AI (Coming soon)" />} />
         </Route>
       </Route>

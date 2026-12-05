@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { Link, NavLink, Outlet, useNavigate } from "react-router-dom";
 import {
+  Activity,
+  BookText,
   Calendar,
   Home,
   LogOut,
@@ -9,6 +11,7 @@ import {
   MoreHorizontal,
   PlusCircle,
   Settings,
+  Smile,
   Sparkles,
   User,
   X,
@@ -17,10 +20,13 @@ import { useAuth } from "../../context/AuthContext";
 
 const SIDEBAR_ITEMS = [
   { to: "/dashboard", label: "Dashboard", icon: Home, ready: true },
-  { to: "/profile", label: "Profile", icon: User, ready: true },
-  { to: "/settings", label: "Privacy & Settings", icon: Settings, ready: true },
   { to: "/calendar", label: "Calendar", icon: Calendar, ready: true },
   { to: "/periods", label: "Period Log", icon: PlusCircle, ready: true },
+  { to: "/symptoms", label: "Symptoms", icon: Activity, ready: true },
+  { to: "/mood", label: "Mood", icon: Smile, ready: true },
+  { to: "/journal", label: "Journal", icon: BookText, ready: true },
+  { to: "/profile", label: "Profile", icon: User, ready: true },
+  { to: "/settings", label: "Privacy & Settings", icon: Settings, ready: true },
   { to: "/luna", label: "Luna AI", icon: Sparkles, ready: false },
 ];
 

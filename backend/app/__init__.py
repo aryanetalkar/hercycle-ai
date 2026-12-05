@@ -13,8 +13,11 @@ from app.routes.auth import auth_bp
 from app.routes.calendar import calendar_bp
 from app.routes.dashboard import dashboard_bp
 from app.routes.health import health_bp
+from app.routes.journal import journal_bp
+from app.routes.moods import moods_bp
 from app.routes.periods import periods_bp
 from app.routes.preferences import preferences_bp
+from app.routes.symptoms import symptoms_bp
 from app.routes.users import users_bp
 from app.utils.errors import register_error_handlers
 from app.utils.jwt_callbacks import register_jwt_callbacks
@@ -72,5 +75,8 @@ def create_app(
     app.register_blueprint(dashboard_bp, url_prefix="/api/v1/dashboard")
     app.register_blueprint(periods_bp, url_prefix="/api/v1/periods")
     app.register_blueprint(calendar_bp, url_prefix="/api/v1/calendar")
+    app.register_blueprint(symptoms_bp, url_prefix="/api/v1/symptoms")
+    app.register_blueprint(moods_bp, url_prefix="/api/v1/moods")
+    app.register_blueprint(journal_bp, url_prefix="/api/v1/journal")
 
     return app

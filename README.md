@@ -10,7 +10,8 @@ An educational women's menstrual health & wellness platform using RAG and person
 - **Phase 2 (Complete):** Design system (`frontend/src/components/ui/`), public layout & error boundary, Landing page (`/`), Privacy summary (`/privacy`), System Status (`/status`), and 404 page.
 - **Phase 3 (Complete):** Authentication (`users`, `user_preferences`, `token_blocklist`), JWT with blocklist & rate limiting, `AuthContext`, `Register`/`Login` pages, and `ProtectedRoute`.
 - **Phase 4 (Complete):** Core database schema (`periods`, `symptoms`, `moods`, `health_journal`, `reminders`, `chat_sessions`, `chat_messages`), `ownership.py`, Profile/Preferences/Dashboard APIs, and responsive `AppShell`.
-- **Phase 5 (Complete):** Period tracker CRUD, pure `cycle_service.py` (Section 7 rules), monthly calendar API & UI, and Chart.js cycle history chart. See [docs/PROGRESS.md](docs/PROGRESS.md) for the full roadmap.
+- **Phase 5 (Complete):** Period tracker CRUD, pure `cycle_service.py` (Section 7 rules), monthly calendar API & UI, and Chart.js cycle history chart.
+- **Phase 6 (Complete):** Daily symptoms, mood, and health journal trackers with date filters, pagination, `MoodChart`, and dashboard widgets. See [docs/PROGRESS.md](docs/PROGRESS.md) for the full roadmap.
 
 ## Prerequisites (Windows)
 

@@ -1,8 +1,16 @@
 import { useCallback, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { Calendar, HeartHandshake, PlusCircle, Settings, Sparkles } from "lucide-react";
+import {
+  Activity,
+  BookText,
+  Calendar,
+  PlusCircle,
+  Smile,
+  Sparkles,
+} from "lucide-react";
 import { getDashboardRequest } from "../api/users";
 import CycleChart from "../components/charts/CycleChart";
+import MoodChart from "../components/charts/MoodChart";
 import { Card, EmptyState, ErrorState, Spinner } from "../components/ui";
 
 export default function Dashboard() {
@@ -50,6 +58,8 @@ export default function Dashboard() {
     );
   }
 
+  const recentSymptoms = data?.recent_symptoms || [];
+
   return (
     <div className="mx-auto max-w-5xl space-y-6">
       <div>
@@ -64,7 +74,6 @@ export default function Dashboard() {
         </p>
       </div>
 
-      {/* Summary metrics */}
       <div className="grid gap-4 sm:grid-cols-3">
         <Card>
           <p className="text-xs font-medium text-muted">Current Cycle Day</p>
@@ -91,24 +100,47 @@ export default function Dashboard() {
         </Card>
       </div>
 
-      <CycleChart
-        cycleLengths={data?.stats?.recent_cycle_lengths || []}
-        averageLength={data?.average_cycle_length}
-      />
-
-      {data?.counts?.periods === 0 && (
-        <EmptyState
-          icon={Calendar}
-          title="No periods recorded yet"
-          description="Record your period dates to see cycle history and estimates."
+      <div className="grid gap-6 lg:grid-cols-2">
+        <CycleChart
+          cycleLengths={data?.stats?.recent_cycle_lengths || []}
+          averageLength={data?.average_cycle_length}
         />
-      )}
+        <MoodChart moodOverview={data?.mood_overview || {}} />
+      </div>
 
-      <EmptyState
-        icon={HeartHandshake}
-        title="Symptoms & mood logging"
-        description="Daily symptom, mood, and journal logging arrive in Phase 6."
-      />
+      {recentSymptoms.length === 0 ? (
+        <EmptyState
+          icon={Activity}
+          title="No recent symptoms logged"
+          description="Log daily symptoms to see your recent history here."
+        />
+      ) : (
+        <Card className="space-y-3">
+          <div className="flex items-center justify-between">
+            <h2 className="text-lg font-semibold text-ink">Recent Symptoms</h2>
+            <Link
+              to="/symptoms"
+              className="text-sm font-medium text-primary hover:underline"
+            >
+              View all →
+            </Link>
+          </div>
+          <ul className="divide-y divide-lavender-light text-sm">
+            {recentSymptoms.map((s) => (
+              <li key={s.id} className="flex items-center justify-between py-2">
+                <span className="capitalize text-ink">
+                  {s.symptom_type === "custom"
+                    ? s.custom_name
+                    : s.symptom_type.replace("_", " ")}
+                </span>
+                <span className="text-xs text-muted">
+                  {s.log_date} • Intensity {s.intensity}/5
+                </span>
+              </li>
+            ))}
+          </ul>
+        </Card>
+      )}
 
       <Card className="space-y-3">
         <h2 className="text-lg font-semibold text-ink">Quick Navigation</h2>
@@ -121,18 +153,32 @@ export default function Dashboard() {
             Log Period
           </Link>
           <Link
+            to="/symptoms"
+            className="inline-flex items-center gap-2 rounded-xl border border-lavender/60 bg-cream px-4 py-2 text-sm font-medium text-ink hover:bg-lavender-light"
+          >
+            <Activity className="h-4 w-4 text-primary" aria-hidden="true" />
+            Symptoms
+          </Link>
+          <Link
+            to="/mood"
+            className="inline-flex items-center gap-2 rounded-xl border border-lavender/60 bg-cream px-4 py-2 text-sm font-medium text-ink hover:bg-lavender-light"
+          >
+            <Smile className="h-4 w-4 text-primary" aria-hidden="true" />
+            Mood
+          </Link>
+          <Link
+            to="/journal"
+            className="inline-flex items-center gap-2 rounded-xl border border-lavender/60 bg-cream px-4 py-2 text-sm font-medium text-ink hover:bg-lavender-light"
+          >
+            <BookText className="h-4 w-4 text-primary" aria-hidden="true" />
+            Journal
+          </Link>
+          <Link
             to="/calendar"
             className="inline-flex items-center gap-2 rounded-xl border border-lavender/60 bg-cream px-4 py-2 text-sm font-medium text-ink hover:bg-lavender-light"
           >
             <Calendar className="h-4 w-4 text-primary" aria-hidden="true" />
-            View Calendar
-          </Link>
-          <Link
-            to="/settings"
-            className="inline-flex items-center gap-2 rounded-xl border border-lavender/60 bg-cream px-4 py-2 text-sm font-medium text-ink hover:bg-lavender-light"
-          >
-            <Settings className="h-4 w-4 text-primary" aria-hidden="true" />
-            Privacy &amp; Settings
+            Calendar
           </Link>
           <Link
             to="/luna"
