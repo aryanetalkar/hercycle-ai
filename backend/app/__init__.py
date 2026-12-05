@@ -10,7 +10,10 @@ from flask import Flask
 from app.config import load_config
 from app.extensions import cors, db, jwt, limiter, migrate
 from app.routes.auth import auth_bp
+from app.routes.dashboard import dashboard_bp
 from app.routes.health import health_bp
+from app.routes.preferences import preferences_bp
+from app.routes.users import users_bp
 from app.utils.errors import register_error_handlers
 from app.utils.jwt_callbacks import register_jwt_callbacks
 
@@ -62,5 +65,8 @@ def create_app(
     register_error_handlers(app)
     app.register_blueprint(health_bp, url_prefix="/api/v1")
     app.register_blueprint(auth_bp, url_prefix="/api/v1/auth")
+    app.register_blueprint(users_bp, url_prefix="/api/v1/users")
+    app.register_blueprint(preferences_bp, url_prefix="/api/v1/preferences")
+    app.register_blueprint(dashboard_bp, url_prefix="/api/v1/dashboard")
 
     return app

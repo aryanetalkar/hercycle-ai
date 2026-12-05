@@ -1,33 +1,106 @@
-import { Route, Routes } from "react-router-dom";
+import { Link, Route, Routes } from "react-router-dom";
+import AppShell from "../components/layout/AppShell";
 import PublicLayout from "../components/layout/PublicLayout";
+import { Card } from "../components/ui";
 import Dashboard from "../pages/Dashboard";
 import Landing from "../pages/Landing";
 import Login from "../pages/Login";
 import NotFound from "../pages/NotFound";
 import Privacy from "../pages/Privacy";
+import Profile from "../pages/Profile";
 import Register from "../pages/Register";
+import Settings from "../pages/Settings";
 import Status from "../pages/Status";
 import { ProtectedRoute, PublicOnlyRoute } from "./ProtectedRoute";
 
+function ComingSoon({ title }) {
+  return (
+    <div className="mx-auto max-w-md py-12">
+      <Card className="space-y-3">
+        <h1 className="text-xl font-semibold text-ink">{title}</h1>
+        <p className="text-sm text-muted">
+          This feature is scheduled for an upcoming phase.
+        </p>
+        <Link
+          to="/dashboard"
+          className="inline-block text-sm font-medium text-primary hover:underline"
+        >
+          ← Back to Dashboard
+        </Link>
+      </Card>
+    </div>
+  );
+}
+
 export default function AppRoutes() {
   return (
-    <PublicLayout>
-      <Routes>
-        <Route path="/" element={<Landing />} />
-        <Route path="/privacy" element={<Privacy />} />
-        <Route path="/status" element={<Status />} />
+    <Routes>
+      {/* Public routes */}
+      <Route
+        path="/"
+        element={
+          <PublicLayout>
+            <Landing />
+          </PublicLayout>
+        }
+      />
+      <Route
+        path="/privacy"
+        element={
+          <PublicLayout>
+            <Privacy />
+          </PublicLayout>
+        }
+      />
+      <Route
+        path="/status"
+        element={
+          <PublicLayout>
+            <Status />
+          </PublicLayout>
+        }
+      />
 
-        <Route element={<PublicOnlyRoute />}>
-          <Route path="/login" element={<Login />} />
-          <Route path="/register" element={<Register />} />
-        </Route>
+      {/* Public-only auth routes */}
+      <Route element={<PublicOnlyRoute />}>
+        <Route
+          path="/login"
+          element={
+            <PublicLayout>
+              <Login />
+            </PublicLayout>
+          }
+        />
+        <Route
+          path="/register"
+          element={
+            <PublicLayout>
+              <Register />
+            </PublicLayout>
+          }
+        />
+      </Route>
 
-        <Route element={<ProtectedRoute />}>
+      {/* Protected logged-in routes */}
+      <Route element={<ProtectedRoute />}>
+        <Route element={<AppShell />}>
           <Route path="/dashboard" element={<Dashboard />} />
+          <Route path="/profile" element={<Profile />} />
+          <Route path="/settings" element={<Settings />} />
+          <Route path="/calendar" element={<ComingSoon title="Calendar (Coming soon)" />} />
+          <Route path="/periods" element={<ComingSoon title="Period Tracker (Coming soon)" />} />
+          <Route path="/luna" element={<ComingSoon title="Luna AI (Coming soon)" />} />
         </Route>
+      </Route>
 
-        <Route path="*" element={<NotFound />} />
-      </Routes>
-    </PublicLayout>
+      <Route
+        path="*"
+        element={
+          <PublicLayout>
+            <NotFound />
+          </PublicLayout>
+        }
+      />
+    </Routes>
   );
 }
