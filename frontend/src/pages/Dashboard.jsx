@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { Calendar, HeartHandshake, Settings, Sparkles, User } from "lucide-react";
+import { Calendar, HeartHandshake, PlusCircle, Settings, Sparkles } from "lucide-react";
 import { getDashboardRequest } from "../api/users";
+import CycleChart from "../components/charts/CycleChart";
 import { Card, EmptyState, ErrorState, Spinner } from "../components/ui";
 
 export default function Dashboard() {
@@ -68,13 +69,16 @@ export default function Dashboard() {
         <Card>
           <p className="text-xs font-medium text-muted">Current Cycle Day</p>
           <p className="mt-2 text-2xl font-semibold text-ink">
-            {data?.cycle_day ?? "Not enough data"}
+            {data?.cycle_day ? `Day ${data.cycle_day}` : "Not enough data yet"}
           </p>
         </Card>
         <Card>
           <p className="text-xs font-medium text-muted">Estimated Next Period</p>
           <p className="mt-2 text-2xl font-semibold text-ink">
-            {data?.estimated_next_period ?? "Not enough data"}
+            {data?.estimated_next_period ?? "Not enough data yet"}
+          </p>
+          <p className="mt-1 text-[11px] text-muted">
+            Estimate, not a guarantee. Do not use for contraception.
           </p>
         </Card>
         <Card>
@@ -82,42 +86,53 @@ export default function Dashboard() {
           <p className="mt-2 text-2xl font-semibold text-ink">
             {data?.average_cycle_length
               ? `${data.average_cycle_length} days`
-              : "Not enough data"}
+              : "Not enough data yet"}
           </p>
         </Card>
       </div>
 
-      {/* Empty states for unlogged data */}
-      <div className="grid gap-6 md:grid-cols-2">
+      <CycleChart
+        cycleLengths={data?.stats?.recent_cycle_lengths || []}
+        averageLength={data?.average_cycle_length}
+      />
+
+      {data?.counts?.periods === 0 && (
         <EmptyState
           icon={Calendar}
           title="No periods recorded yet"
-          description="Period tracking and cycle predictions arrive in Phase 5."
+          description="Record your period dates to see cycle history and estimates."
         />
-        <EmptyState
-          icon={HeartHandshake}
-          title="No symptoms or moods logged"
-          description="Daily symptom, mood, and journal logging arrive in Phase 6."
-        />
-      </div>
+      )}
 
-      {/* Quick navigation */}
+      <EmptyState
+        icon={HeartHandshake}
+        title="Symptoms & mood logging"
+        description="Daily symptom, mood, and journal logging arrive in Phase 6."
+      />
+
       <Card className="space-y-3">
         <h2 className="text-lg font-semibold text-ink">Quick Navigation</h2>
         <div className="flex flex-wrap gap-3">
           <Link
-            to="/profile"
+            to="/periods"
             className="inline-flex items-center gap-2 rounded-xl border border-lavender/60 bg-cream px-4 py-2 text-sm font-medium text-ink hover:bg-lavender-light"
           >
-            <User className="h-4 w-4 text-primary" aria-hidden="true" />
-            Manage Profile
+            <PlusCircle className="h-4 w-4 text-primary" aria-hidden="true" />
+            Log Period
+          </Link>
+          <Link
+            to="/calendar"
+            className="inline-flex items-center gap-2 rounded-xl border border-lavender/60 bg-cream px-4 py-2 text-sm font-medium text-ink hover:bg-lavender-light"
+          >
+            <Calendar className="h-4 w-4 text-primary" aria-hidden="true" />
+            View Calendar
           </Link>
           <Link
             to="/settings"
             className="inline-flex items-center gap-2 rounded-xl border border-lavender/60 bg-cream px-4 py-2 text-sm font-medium text-ink hover:bg-lavender-light"
           >
             <Settings className="h-4 w-4 text-primary" aria-hidden="true" />
-            Privacy &amp; AI Consent
+            Privacy &amp; Settings
           </Link>
           <Link
             to="/luna"

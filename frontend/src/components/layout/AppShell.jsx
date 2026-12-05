@@ -19,8 +19,8 @@ const SIDEBAR_ITEMS = [
   { to: "/dashboard", label: "Dashboard", icon: Home, ready: true },
   { to: "/profile", label: "Profile", icon: User, ready: true },
   { to: "/settings", label: "Privacy & Settings", icon: Settings, ready: true },
-  { to: "/calendar", label: "Calendar", icon: Calendar, ready: false },
-  { to: "/periods", label: "Period Log", icon: PlusCircle, ready: false },
+  { to: "/calendar", label: "Calendar", icon: Calendar, ready: true },
+  { to: "/periods", label: "Period Log", icon: PlusCircle, ready: true },
   { to: "/luna", label: "Luna AI", icon: Sparkles, ready: false },
 ];
 

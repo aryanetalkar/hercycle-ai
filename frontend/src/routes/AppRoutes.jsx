@@ -2,10 +2,12 @@ import { Link, Route, Routes } from "react-router-dom";
 import AppShell from "../components/layout/AppShell";
 import PublicLayout from "../components/layout/PublicLayout";
 import { Card } from "../components/ui";
+import CalendarPage from "../pages/CalendarPage";
 import Dashboard from "../pages/Dashboard";
 import Landing from "../pages/Landing";
 import Login from "../pages/Login";
 import NotFound from "../pages/NotFound";
+import Periods from "../pages/Periods";
 import Privacy from "../pages/Privacy";
 import Profile from "../pages/Profile";
 import Register from "../pages/Register";
@@ -87,8 +89,8 @@ export default function AppRoutes() {
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/profile" element={<Profile />} />
           <Route path="/settings" element={<Settings />} />
-          <Route path="/calendar" element={<ComingSoon title="Calendar (Coming soon)" />} />
-          <Route path="/periods" element={<ComingSoon title="Period Tracker (Coming soon)" />} />
+          <Route path="/calendar" element={<CalendarPage />} />
+          <Route path="/periods" element={<Periods />} />
           <Route path="/luna" element={<ComingSoon title="Luna AI (Coming soon)" />} />
         </Route>
       </Route>
