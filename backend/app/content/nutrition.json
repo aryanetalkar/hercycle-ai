@@ -1,0 +1,38 @@
+{
+  "title": "Nutrition & Iron for Menstrual Health",
+  "slug": "nutrition",
+  "category": "Wellness & Lifestyle",
+  "summary": "Balanced daily nutrition principles and why iron intake matters for people who menstruate.",
+  "sections": [
+    {
+      "heading": "Balanced Everyday Eating",
+      "body": "Guidance from the U.S. Office on Women's Health emphasizes choosing a variety of foods across fruits, vegetables, grains, dairy, and protein sources while limiting added sugars, excess sodium, and saturated or trans fats. Most people can meet nutrient needs through whole foods unless a clinician advises otherwise."
+    },
+    {
+      "heading": "Why Iron Matters During Menstruation",
+      "body": "Iron helps build healthy red blood cells that carry oxygen through the body. Because blood is lost each period, people who menstruate need regular dietary iron—commonly 18 mg per day for ages 19 to 50—to replenish losses."
+    },
+    {
+      "heading": "Iron-Rich Foods and Heavy Bleeding",
+      "body": "Dietary sources of iron include lentils, beans, spinach, tofu, iron-fortified grains, lean meats, and seafood. Heavy menstrual bleeding is a common cause of iron-deficiency anemia, which can cause fatigue, weakness, and dizziness."
+    }
+  ],
+  "seek_care_if": [
+    "You experience persistent fatigue, weakness, dizziness, or shortness of breath alongside heavy periods.",
+    "You regularly soak through a pad or tampon every hour or bleed for longer than 7 days."
+  ],
+  "references": [
+    {
+      "title": "Healthy eating and women",
+      "publisher": "U.S. Office on Women's Health",
+      "url": "https://womenshealth.gov/healthy-eating/healthy-eating-and-women"
+    },
+    {
+      "title": "Iron-deficiency anemia",
+      "publisher": "U.S. Office on Women's Health",
+      "url": "https://womenshealth.gov/a-z-topics/iron-deficiency-anemia"
+    }
+  ],
+  "last_reviewed": "2026-12-05",
+  "review_status": "needs human review"
+}

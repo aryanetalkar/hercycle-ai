@@ -1,0 +1,38 @@
+{
+  "title": "Understanding PCOS & PCOD",
+  "slug": "pcos-pcod",
+  "category": "Conditions",
+  "summary": "What Polycystic Ovary Syndrome (PCOS) is, common signs, and why early medical evaluation supports long-term health.",
+  "sections": [
+    {
+      "heading": "What Is PCOS?",
+      "body": "According to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+    },
+    {
+      "heading": "Common Signs and Symptoms",
+      "body": "PCOS involves hormonal imbalances—including higher levels of androgens—and can present differently from person to person. Common signs include irregular, infrequent, or absent periods, heavy bleeding, excess facial or body hair, acne, thinning scalp hair, and enlarged ovarian follicles."
+    },
+    {
+      "heading": "Long-Term Health Considerations",
+      "body": "WHO notes that PCOS is linked to broader metabolic and emotional health risks over time, including insulin resistance, type 2 diabetes, and increased risk of endometrial hyperplasia when periods are infrequent. Medical evaluation helps tailor supportive care."
+    }
+  ],
+  "seek_care_if": [
+    "Your periods are consistently irregular, infrequent, or absent.",
+    "You notice persistent excess facial/body hair, severe acne, or unexplained weight or metabolic changes."
+  ],
+  "references": [
+    {
+      "title": "Polycystic ovary syndrome",
+      "publisher": "World Health Organization (WHO)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome"
+    },
+    {
+      "title": "Menstruation",
+      "publisher": "MedlinePlus (NIH)",
+      "url": "https://medlineplus.gov/menstruation.html"
+    }
+  ],
+  "last_reviewed": "2026-12-05",
+  "review_status": "needs human review"
+}

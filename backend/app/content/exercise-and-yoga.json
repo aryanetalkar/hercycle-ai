@@ -1,0 +1,39 @@
+{
+  "title": "Exercise, Movement & Yoga",
+  "slug": "exercise-and-yoga",
+  "category": "Wellness & Lifestyle",
+  "summary": "How regular physical activity and gentle movement like yoga support overall health and ease menstrual discomfort.",
+  "sections": [
+    {
+      "heading": "Benefits of Regular Physical Activity",
+      "body": "Both the NHS and the U.S. Office on Women's Health highlight regular movement as essential for cardiovascular fitness, mood, stress management, and lowering long-term risks of chronic conditions such as type 2 diabetes."
+    },
+    {
+      "heading": "Moving Through Your Cycle",
+      "body": "Light to moderate exercise—such as walking, stretching, or gentle yoga—can help ease menstrual cramps and tension. Adjust intensity to how you feel on any given day, prioritizing rest if you feel fatigued."
+    }
+  ],
+  "seek_care_if": [
+    "You feel dizzy, faint, or short of breath during light activity.",
+    "Pelvic pain worsens sharply with movement or does not ease with rest."
+  ],
+  "references": [
+    {
+      "title": "Getting active",
+      "publisher": "U.S. Office on Women's Health",
+      "url": "https://womenshealth.gov/getting-active"
+    },
+    {
+      "title": "Exercise",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/live-well/exercise/"
+    },
+    {
+      "title": "Period Pain",
+      "publisher": "MedlinePlus (NIH)",
+      "url": "https://medlineplus.gov/periodpain.html"
+    }
+  ],
+  "last_reviewed": "2026-12-05",
+  "review_status": "needs human review"
+}

@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, NavLink, Outlet, useNavigate } from "react-router-dom";
 import {
   Activity,
+  BookOpen,
   BookText,
   Calendar,
   Home,
@@ -25,6 +26,7 @@ const SIDEBAR_ITEMS = [
   { to: "/symptoms", label: "Symptoms", icon: Activity, ready: true },
   { to: "/mood", label: "Mood", icon: Smile, ready: true },
   { to: "/journal", label: "Journal", icon: BookText, ready: true },
+  { to: "/learn", label: "Learn", icon: BookOpen, ready: true },
   { to: "/profile", label: "Profile", icon: User, ready: true },
   { to: "/settings", label: "Privacy & Settings", icon: Settings, ready: true },
   { to: "/luna", label: "Luna AI", icon: Sparkles, ready: false },

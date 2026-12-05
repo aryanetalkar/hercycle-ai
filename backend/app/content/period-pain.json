@@ -1,0 +1,38 @@
+{
+  "title": "Managing Period Pain (Dysmenorrhea)",
+  "slug": "period-pain",
+  "category": "Symptom Care",
+  "summary": "Why menstrual cramps happen, gentle at-home comfort measures, and signs that warrant speaking with a clinician.",
+  "sections": [
+    {
+      "heading": "Primary vs. Secondary Period Pain",
+      "body": "Common menstrual cramps (primary dysmenorrhea) are triggered by chemicals called prostaglandins, which cause the muscles of the uterus to contract during bleeding and often peak on the first or second day. Secondary dysmenorrhea is pain linked to an underlying condition such as endometriosis, uterine fibroids, or adenomyosis."
+    },
+    {
+      "heading": "Everyday Comfort Measures",
+      "body": "Applying warmth—such as a heating pad, hot water bottle, or warm bath—can help relax cramping muscles. Light physical activity, gentle stretching, deep breathing, and relaxation techniques may also ease discomfort."
+    },
+    {
+      "heading": "Discussing Pain Relief with a Professional",
+      "body": "If at-home comfort measures are not enough, a pharmacist or doctor can advise on appropriate over-the-counter options or check for underlying causes. Do not ignore pain that disrupts daily life."
+    }
+  ],
+  "seek_care_if": [
+    "Pain is severe, worsens over time, or stops you from doing normal daily activities.",
+    "You soak through a pad or tampon every hour for more than 2 hours, or have fever or pain outside your period."
+  ],
+  "references": [
+    {
+      "title": "Period pain",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/symptoms/period-pain/"
+    },
+    {
+      "title": "Period Pain",
+      "publisher": "MedlinePlus (NIH)",
+      "url": "https://medlineplus.gov/periodpain.html"
+    }
+  ],
+  "last_reviewed": "2026-12-05",
+  "review_status": "needs human review"
+}

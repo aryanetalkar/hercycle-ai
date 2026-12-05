@@ -1,0 +1,34 @@
+{
+  "title": "Reproductive Health & Knowing When to Seek Care",
+  "slug": "reproductive-health",
+  "category": "Reproductive Health",
+  "summary": "An educational overview of reproductive health well-being, bodily autonomy, and routine preventive care.",
+  "sections": [
+    {
+      "heading": "A Holistic View of Reproductive Health",
+      "body": "The World Health Organization (WHO) frames sexual and reproductive health as physical, emotional, mental, and social well-being—not merely the absence of disease—grounded in privacy, bodily autonomy, and equitable access to accurate information and care."
+    },
+    {
+      "heading": "Preventive Care and Tracking",
+      "body": "Keeping track of your menstrual patterns, pain levels, and unusual symptoms helps you share clear, factual timelines with a healthcare provider during routine check-ups."
+    }
+  ],
+  "seek_care_if": [
+    "You experience sudden severe abdominal or pelvic pain, fever with pelvic pain, or fainting.",
+    "You have bleeding between periods, bleeding after sex, or heavy bleeding soaking a pad or tampon every hour for more than 2 hours."
+  ],
+  "references": [
+    {
+      "title": "Sexual and Reproductive Health and Research (SRH)",
+      "publisher": "World Health Organization (WHO)",
+      "url": "https://www.who.int/teams/sexual-and-reproductive-health-and-research-(srh)"
+    },
+    {
+      "title": "Menstruation",
+      "publisher": "MedlinePlus (NIH)",
+      "url": "https://medlineplus.gov/menstruation.html"
+    }
+  ],
+  "last_reviewed": "2026-12-05",
+  "review_status": "needs human review"
+}

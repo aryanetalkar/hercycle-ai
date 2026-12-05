@@ -1,0 +1,39 @@
+{
+  "title": "Understanding the Phases of the Menstrual Cycle",
+  "slug": "cycle-phases",
+  "category": "Cycle Basics",
+  "summary": "An overview of the four main phases of the menstrual cycle, typical cycle and bleeding durations, and normal variations.",
+  "sections": [
+    {
+      "heading": "How a Cycle Is Measured",
+      "body": "A menstrual cycle is counted from the first day of one period to the day before the next period begins. While 28 days is often cited as an average, NHS guidance notes that normal cycles commonly range between 21 and 35 days."
+    },
+    {
+      "heading": "Menstrual and Follicular Phases",
+      "body": "The cycle starts with the menstrual phase, when the uterus sheds its lining over roughly 2 to 7 days (often around 5 days, with heaviest flow in the first 2 days). As bleeding stops, the follicular phase continues: rising oestrogen thickens the womb lining and signals the ovaries to mature an egg."
+    },
+    {
+      "heading": "Ovulation and the Luteal Phase",
+      "body": "Around the middle of the cycle, a hormone surge releases a mature egg from the ovary (ovulation). In the luteal phase that follows, progesterone rises to support the uterine lining. If pregnancy does not occur, oestrogen and progesterone levels drop, triggering the next period."
+    }
+  ],
+  "seek_care_if": [
+    "Your cycles are consistently shorter than 21 days or longer than 35 days.",
+    "Your periods suddenly become very heavy, irregular, or stop.",
+    "You experience bleeding between periods or after sex."
+  ],
+  "references": [
+    {
+      "title": "Periods",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/conditions/periods/"
+    },
+    {
+      "title": "Your menstrual cycle",
+      "publisher": "U.S. Office on Women's Health",
+      "url": "https://womenshealth.gov/menstrual-cycle/your-menstrual-cycle"
+    }
+  ],
+  "last_reviewed": "2026-12-05",
+  "review_status": "needs human review"
+}

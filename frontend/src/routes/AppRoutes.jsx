@@ -2,10 +2,12 @@ import { Link, Route, Routes } from "react-router-dom";
 import AppShell from "../components/layout/AppShell";
 import PublicLayout from "../components/layout/PublicLayout";
 import { Card } from "../components/ui";
+import Article from "../pages/Article";
 import CalendarPage from "../pages/CalendarPage";
 import Dashboard from "../pages/Dashboard";
 import Journal from "../pages/Journal";
 import Landing from "../pages/Landing";
+import Learn from "../pages/Learn";
 import Login from "../pages/Login";
 import Mood from "../pages/Mood";
 import NotFound from "../pages/NotFound";
@@ -62,6 +64,22 @@ export default function AppRoutes() {
         element={
           <PublicLayout>
             <Status />
+          </PublicLayout>
+        }
+      />
+      <Route
+        path="/learn"
+        element={
+          <PublicLayout>
+            <Learn />
+          </PublicLayout>
+        }
+      />
+      <Route
+        path="/learn/:slug"
+        element={
+          <PublicLayout>
+            <Article />
           </PublicLayout>
         }
       />

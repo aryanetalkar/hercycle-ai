@@ -1,0 +1,38 @@
+{
+  "title": "Menstrual Hygiene & Product Safety",
+  "slug": "menstrual-hygiene",
+  "category": "Hygiene & Safety",
+  "summary": "Practical guidance on sanitary pads, tampons, menstrual cups, period underwear, and preventing Toxic Shock Syndrome (TSS).",
+  "sections": [
+    {
+      "heading": "External and Reusable Products",
+      "body": "Sanitary pads attach inside underwear to absorb flow externally and should be changed regularly to prevent leaks and skin irritation. Washable cloth pads and period underwear with built-in absorbent layers offer reusable alternatives."
+    },
+    {
+      "heading": "Internal Products: Tampons and Menstrual Cups",
+      "body": "Tampons are inserted into the vagina to absorb menstrual blood and should be changed regularly—at least every 8 hours—using the lowest absorbency needed for your flow. Menstrual cups are flexible silicone cups that collect blood and are typically emptied and washed up to every 12 hours, with proper cleaning between cycles."
+    },
+    {
+      "heading": "Recognizing Toxic Shock Syndrome (TSS)",
+      "body": "TSS is a rare but serious bacterial condition linked to internal products such as tampons and menstrual cups. Symptoms develop quickly and can include sudden high fever, vomiting, diarrhoea, dizziness, fainting, confusion, or a sunburn-like rash."
+    }
+  ],
+  "seek_care_if": [
+    "You develop a sudden high fever, vomiting, diarrhoea, dizziness, fainting, or a rash while using a tampon or menstrual cup—remove the product immediately and seek urgent medical care.",
+    "You notice persistent irritation, unusual discharge, or discomfort."
+  ],
+  "references": [
+    {
+      "title": "Periods",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/conditions/periods/"
+    },
+    {
+      "title": "Toxic shock syndrome",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/conditions/toxic-shock-syndrome/"
+    }
+  ],
+  "last_reviewed": "2026-12-05",
+  "review_status": "needs human review"
+}

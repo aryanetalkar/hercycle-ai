@@ -1,6 +1,6 @@
 # HerCycle AI — Project Progress
 
-Current Phase: **Phase 6 Complete** (Ready for Phase 7 after review)
+Current Phase: **Phase 7 Complete** (Ready for Phase 8 after review)
 
 | Phase | Title | Status | Notes |
 |---|---|---|---|
@@ -10,7 +10,7 @@ Current Phase: **Phase 6 Complete** (Ready for Phase 7 after review)
 | 4 | Core database, profile, preferences, app shell | Complete | 7 core tables migrated, ownership helper, profile/preferences/dashboard APIs, AppShell, Profile & Settings |
 | 5 | Period tracker, prediction, calendar | Complete | Pure cycle_service.py, periods CRUD, stats/prediction/calendar APIs, CycleChart, MonthCalendar, Periods & Calendar pages |
 | 6 | Symptoms, mood, journal | Complete | Symptoms/moods/journal CRUD with filters & pagination, MoodChart, dashboard widgets, two-user & XSS tests |
-| 7 | Education modules | Not started | |
+| 7 | Education modules | Complete | 7 verified JSON articles, startup validation, public /education APIs, Learn & Article pages, review checklist |
 | 8 | PDF ingestion: extract, clean, chunk | Not started | |
 | 9 | Embeddings, ChromaDB, retrieval, Gemini cited answers | Not started | |
 | 10 | Personalized Luna AI chat | Not started | |

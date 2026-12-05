@@ -12,6 +12,7 @@ from app.extensions import cors, db, jwt, limiter, migrate
 from app.routes.auth import auth_bp
 from app.routes.calendar import calendar_bp
 from app.routes.dashboard import dashboard_bp
+from app.routes.education import education_bp
 from app.routes.health import health_bp
 from app.routes.journal import journal_bp
 from app.routes.moods import moods_bp
@@ -19,6 +20,7 @@ from app.routes.periods import periods_bp
 from app.routes.preferences import preferences_bp
 from app.routes.symptoms import symptoms_bp
 from app.routes.users import users_bp
+from app.services.education_service import load_articles
 from app.utils.errors import register_error_handlers
 from app.utils.jwt_callbacks import register_jwt_callbacks
 
@@ -67,6 +69,9 @@ def create_app(
     register_jwt_callbacks(jwt)
     limiter.init_app(app)
 
+    content_dir = Path(__file__).resolve().parent / "content"
+    app.config["EDUCATION_ARTICLES"] = load_articles(content_dir)
+
     register_error_handlers(app)
     app.register_blueprint(health_bp, url_prefix="/api/v1")
     app.register_blueprint(auth_bp, url_prefix="/api/v1/auth")
@@ -78,5 +83,6 @@ def create_app(
     app.register_blueprint(symptoms_bp, url_prefix="/api/v1/symptoms")
     app.register_blueprint(moods_bp, url_prefix="/api/v1/moods")
     app.register_blueprint(journal_bp, url_prefix="/api/v1/journal")
+    app.register_blueprint(education_bp, url_prefix="/api/v1/education")
 
     return app
