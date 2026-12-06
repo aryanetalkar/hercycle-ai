@@ -20,7 +20,7 @@ class BaseConfig:
 
     SQLALCHEMY_TRACK_MODIFICATIONS = False
     SQLALCHEMY_ENGINE_OPTIONS = {"pool_pre_ping": True}
-    MAX_CONTENT_LENGTH = 2 * 1024 * 1024  # 2 MB default request cap
+    MAX_CONTENT_LENGTH = 21 * 1024 * 1024  # Allow up to 20 MB PDF uploads + metadata
     JWT_ACCESS_TOKEN_EXPIRES = timedelta(minutes=60)
     RATELIMIT_STORAGE_URI = "memory://"
     RATELIMIT_HEADERS_ENABLED = True

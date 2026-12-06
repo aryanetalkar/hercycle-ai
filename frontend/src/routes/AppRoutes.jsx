@@ -2,6 +2,7 @@ import { Link, Route, Routes } from "react-router-dom";
 import AppShell from "../components/layout/AppShell";
 import PublicLayout from "../components/layout/PublicLayout";
 import { Card } from "../components/ui";
+import AdminKnowledge from "../pages/AdminKnowledge";
 import Article from "../pages/Article";
 import CalendarPage from "../pages/CalendarPage";
 import Dashboard from "../pages/Dashboard";
@@ -110,6 +111,7 @@ export default function AppRoutes() {
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/profile" element={<Profile />} />
           <Route path="/settings" element={<Settings />} />
+          <Route path="/admin/knowledge" element={<AdminKnowledge />} />
           <Route path="/calendar" element={<CalendarPage />} />
           <Route path="/periods" element={<Periods />} />
           <Route path="/symptoms" element={<Symptoms />} />

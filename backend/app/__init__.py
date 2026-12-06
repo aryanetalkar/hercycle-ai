@@ -7,8 +7,10 @@ from pathlib import Path
 from dotenv import load_dotenv
 from flask import Flask
 
+from app.cli import register_cli_commands
 from app.config import load_config
 from app.extensions import cors, db, jwt, limiter, migrate
+from app.routes.admin import admin_bp
 from app.routes.auth import auth_bp
 from app.routes.calendar import calendar_bp
 from app.routes.dashboard import dashboard_bp
@@ -72,6 +74,7 @@ def create_app(
     content_dir = Path(__file__).resolve().parent / "content"
     app.config["EDUCATION_ARTICLES"] = load_articles(content_dir)
 
+    register_cli_commands(app)
     register_error_handlers(app)
     app.register_blueprint(health_bp, url_prefix="/api/v1")
     app.register_blueprint(auth_bp, url_prefix="/api/v1/auth")
@@ -84,5 +87,6 @@ def create_app(
     app.register_blueprint(moods_bp, url_prefix="/api/v1/moods")
     app.register_blueprint(journal_bp, url_prefix="/api/v1/journal")
     app.register_blueprint(education_bp, url_prefix="/api/v1/education")
+    app.register_blueprint(admin_bp, url_prefix="/api/v1/admin")
 
     return app

@@ -5,6 +5,7 @@ import {
   BookOpen,
   BookText,
   Calendar,
+  FileText,
   Home,
   LogOut,
   Menu,
@@ -106,6 +107,18 @@ export default function AppShell() {
               </NavLink>
             );
           })}
+          {user?.role === "admin" && (
+            <NavLink
+              to="/admin/knowledge"
+              onClick={() => setSidebarOpen(false)}
+              className={navItemClass}
+            >
+              <span className="flex items-center gap-2.5">
+                <FileText className="h-4 w-4 shrink-0" aria-hidden="true" />
+                <span>Admin Knowledge</span>
+              </span>
+            </NavLink>
+          )}
         </nav>
 
         <div className="border-t border-lavender-light p-4 space-y-3">

@@ -12,7 +12,8 @@ An educational women's menstrual health & wellness platform using RAG and person
 - **Phase 4 (Complete):** Core database schema (`periods`, `symptoms`, `moods`, `health_journal`, `reminders`, `chat_sessions`, `chat_messages`), `ownership.py`, Profile/Preferences/Dashboard APIs, and responsive `AppShell`.
 - **Phase 5 (Complete):** Period tracker CRUD, pure `cycle_service.py` (Section 7 rules), monthly calendar API & UI, and Chart.js cycle history chart.
 - **Phase 6 (Complete):** Daily symptoms, mood, and health journal trackers with date filters, pagination, `MoodChart`, and dashboard widgets.
-- **Phase 7 (Complete):** Referenced education modules (7 topics) with startup validation, category/search APIs, `Learn` and `Article` pages. See [docs/PROGRESS.md](docs/PROGRESS.md) for the full roadmap.
+- **Phase 7 (Complete):** Referenced education modules (7 topics) with startup validation, category/search APIs, `Learn` and `Article` pages.
+- **Phase 8 (Complete):** Admin-only PDF ingestion (`extract`, `clean`, `chunk`), `knowledge_documents` table, `flask create-admin` CLI, and `AdminKnowledge` UI. See [docs/PROGRESS.md](docs/PROGRESS.md) for the full roadmap.
 
 ## Prerequisites (Windows)
 
