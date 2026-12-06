@@ -1,6 +1,6 @@
 # HerCycle AI — Project Progress
 
-Current Phase: **Phase 8 Complete** (Ready for Phase 9 after review)
+Current Phase: **Phase 9 In Progress** (Mocked tests & RAG core ready; awaiting `GEMINI_API_KEY` for live evaluation)
 
 | Phase | Title | Status | Notes |
 |---|---|---|---|
@@ -12,7 +12,7 @@ Current Phase: **Phase 8 Complete** (Ready for Phase 9 after review)
 | 6 | Symptoms, mood, journal | Complete | Symptoms/moods/journal CRUD with filters & pagination, MoodChart, dashboard widgets, two-user & XSS tests |
 | 7 | Education modules | Complete | 7 verified JSON articles, startup validation, public /education APIs, Learn & Article pages, review checklist |
 | 8 | PDF ingestion: extract, clean, chunk | Complete | knowledge_documents migrated, create-admin CLI, extract/clean/chunk/ingest, AdminKnowledge UI |
-| 9 | Embeddings, ChromaDB, retrieval, Gemini cited answers | Not started | |
+| 9 | Embeddings, ChromaDB, retrieval, Gemini cited answers | In progress | RAG core, safety rules, citation checks & mocked tests built; real Gemini API evaluation pending `GEMINI_API_KEY` |
 | 10 | Personalized Luna AI chat | Not started | |
 | 11 | Insights, reminders, data controls | Not started | |
 | 12 | Security and integration testing, deployment | Not started | |

@@ -134,7 +134,8 @@ def test_admin_upload_extract_chunk_duplicate_and_delete(app_and_clients):
     assert res.status_code == 201
     body = res.get_json()
     doc = body["document"]
-    assert doc["status"] == "processing"
+    assert doc["status"] == "failed"
+    assert "GEMINI_API_KEY" in (doc["error_message"] or "")
     assert doc["page_count"] == 2
     assert doc["chunk_count"] >= 2
     assert body["chunks_preview"][0]["page"] == 1

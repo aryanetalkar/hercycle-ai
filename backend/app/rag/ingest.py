@@ -1,4 +1,4 @@
-"""Document ingestion orchestrator (Phase 8: upload, extract, clean, chunk)."""
+"""Document ingestion orchestrator (extract, clean, chunk, embed, store)."""
 
 import hashlib
 from pathlib import Path
@@ -11,6 +11,7 @@ from app.models.document import KnowledgeDocument
 from app.rag.chunk import chunk_pages
 from app.rag.clean import clean_pages
 from app.rag.extract import PdfExtractionError, extract_pdf_pages
+from app.services.rag_service import index_document_chunks
 
 MAX_PDF_BYTES = 20 * 1024 * 1024  # 20 MB
 
@@ -33,8 +34,10 @@ def ingest_pdf_upload(
     publication_year: int | None,
     uploaded_by: int,
     uploads_dir: Path,
+    rag_settings: dict | None = None,
+    vector_store=None,
 ) -> tuple[KnowledgeDocument, list[dict]]:
-    """Validate, store, extract, clean, and chunk a PDF upload without partial files."""
+    """Validate, store, extract, clean, chunk, and optionally embed/index a PDF."""
     if not file_storage or not file_storage.filename:
         raise IngestValidationError("MISSING_FILE", "Please select a PDF file to upload.")
 
@@ -82,10 +85,13 @@ def ingest_pdf_upload(
         stored_name=stored_name,
         page_count=len(pages),
         chunk_count=len(chunks),
-        status="processing",  # Remains "processing" until Phase 9 adds embeddings
+        status="processing",
         uploaded_by=uploaded_by,
     )
     db.session.add(doc)
     db.session.commit()
+
+    if rag_settings is not None:
+        index_document_chunks(doc, chunks, rag_settings, vector_store=vector_store)
 
     return doc, chunks[:5]
