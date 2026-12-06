@@ -17,6 +17,7 @@ from app.rag.generate import (
     load_system_prompt,
     verify_citations,
 )
+from app.rag.personal_context import build_personal_context, is_records_question
 from app.rag.retrieve import retrieve_relevant_chunks
 from app.rag.safety import check_emergency
 from app.rag.vector_store import MedicalVectorStore, VectorStoreError
@@ -170,4 +171,80 @@ def answer_general_question(
         "answer": verified_text,
         "sources": sources,
         "retrieved": candidates,
+    }
+
+
+def answer_personalized_question(
+    user_id: int,
+    question: str,
+    settings: dict,
+    chat_history: list[dict] | None = None,
+    language: str = "en",
+    vector_store: MedicalVectorStore | None = None,
+    gen_client=None,
+) -> dict:
+    """Run safety check -> retrieval -> consent-gated personal context -> Gemini -> citation check."""
+    emergency = check_emergency(question)
+    if emergency is not None:
+        return {
+            "status": "emergency",
+            "answer": emergency,
+            "sources": [],
+            "used_personal_context": False,
+            "personal_categories": [],
+        }
+
+    personal_ctx = build_personal_context(user_id=user_id, question=question)
+    store = vector_store or build_vector_store(settings)
+    retrieval = retrieve_relevant_chunks(
+        store,
+        question,
+        max_distance=settings["max_distance"],
+    )
+    kept = retrieval["kept"]
+
+    allow_records_only = bool(
+        not kept and personal_ctx["used_personal_context"] and is_records_question(question)
+    )
+
+    if not kept and not allow_records_only:
+        return {
+            "status": "insufficient",
+            "answer": INSUFFICIENT_INFO_MESSAGE,
+            "sources": [],
+            "used_personal_context": False,
+            "personal_categories": [],
+        }
+
+    system_prompt = load_system_prompt(language)
+    user_prompt = build_user_prompt(
+        kept_chunks=kept,
+        question=question,
+        user_records_text=personal_ctx["text"],
+        chat_history=chat_history,
+    )
+    raw_answer = generate_grounded_answer(
+        api_key=settings["api_key"],
+        model=settings["chat_model"],
+        system_prompt=system_prompt,
+        user_prompt=user_prompt,
+        client=gen_client,
+    )
+    verified_text, sources, status = verify_citations(
+        raw_answer,
+        kept,
+        allow_records_only=allow_records_only,
+    )
+
+    return {
+        "status": status,
+        "answer": verified_text,
+        "sources": sources,
+        "used_personal_context": personal_ctx["used_personal_context"] and status == "ok",
+        "personal_categories": (
+            personal_ctx["categories"]
+            if (personal_ctx["used_personal_context"] and status == "ok")
+            else []
+        ),
+        "_debug_prompt": user_prompt,
     }

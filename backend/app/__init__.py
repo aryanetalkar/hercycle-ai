@@ -13,6 +13,7 @@ from app.extensions import cors, db, jwt, limiter, migrate
 from app.routes.admin import admin_bp
 from app.routes.auth import auth_bp
 from app.routes.calendar import calendar_bp
+from app.routes.chat import chat_bp
 from app.routes.dashboard import dashboard_bp
 from app.routes.education import education_bp
 from app.routes.health import health_bp
@@ -88,5 +89,6 @@ def create_app(
     app.register_blueprint(journal_bp, url_prefix="/api/v1/journal")
     app.register_blueprint(education_bp, url_prefix="/api/v1/education")
     app.register_blueprint(admin_bp, url_prefix="/api/v1/admin")
+    app.register_blueprint(chat_bp, url_prefix="/api/v1/chat")
 
     return app

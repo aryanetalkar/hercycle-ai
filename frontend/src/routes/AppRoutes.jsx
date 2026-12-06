@@ -10,6 +10,7 @@ import Journal from "../pages/Journal";
 import Landing from "../pages/Landing";
 import Learn from "../pages/Learn";
 import Login from "../pages/Login";
+import Luna from "../pages/Luna";
 import Mood from "../pages/Mood";
 import NotFound from "../pages/NotFound";
 import Periods from "../pages/Periods";
@@ -117,7 +118,7 @@ export default function AppRoutes() {
           <Route path="/symptoms" element={<Symptoms />} />
           <Route path="/mood" element={<Mood />} />
           <Route path="/journal" element={<Journal />} />
-          <Route path="/luna" element={<ComingSoon title="Luna AI (Coming soon)" />} />
+          <Route path="/luna" element={<Luna />} />
         </Route>
       </Route>
 

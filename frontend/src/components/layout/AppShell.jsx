@@ -30,7 +30,7 @@ const SIDEBAR_ITEMS = [
   { to: "/learn", label: "Learn", icon: BookOpen, ready: true },
   { to: "/profile", label: "Profile", icon: User, ready: true },
   { to: "/settings", label: "Privacy & Settings", icon: Settings, ready: true },
-  { to: "/luna", label: "Luna AI", icon: Sparkles, ready: false },
+  { to: "/luna", label: "Luna AI", icon: Sparkles, ready: true },
 ];
 
 const MOBILE_TABS = [
