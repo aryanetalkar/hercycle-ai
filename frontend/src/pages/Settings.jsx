@@ -104,10 +104,9 @@ export default function Settings() {
             label="Language"
             value={prefs.language}
             onChange={(e) => setPrefs({ ...prefs, language: e.target.value })}
+            hint="Additional languages (Hindi, Kannada) are structured for a future release."
             options={[
               { value: "en", label: "English" },
-              { value: "hi", label: "Hindi (coming soon)" },
-              { value: "kn", label: "Kannada (coming soon)" },
             ]}
           />
           <Input

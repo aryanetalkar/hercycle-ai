@@ -1,0 +1,2 @@
+# Development-only security auditing tool (not needed in production)
+pip-audit==2.10.1

@@ -182,10 +182,10 @@ export default function Dashboard() {
           </Link>
           <Link
             to="/luna"
-            className="inline-flex items-center gap-2 rounded-xl border border-lavender/60 bg-cream px-4 py-2 text-sm font-medium text-muted hover:bg-lavender-light"
+            className="inline-flex items-center gap-2 rounded-xl border border-lavender/60 bg-cream px-4 py-2 text-sm font-medium text-ink hover:bg-lavender-light"
           >
             <Sparkles className="h-4 w-4 text-primary" aria-hidden="true" />
-            Luna AI (Coming soon)
+            Ask Luna AI
           </Link>
         </div>
       </Card>

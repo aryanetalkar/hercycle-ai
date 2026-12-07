@@ -15,4 +15,4 @@ Current Phase: **Phase 9 In Progress** (Mocked tests & RAG core ready; awaiting 
 | 9 | Embeddings, ChromaDB, retrieval, Gemini cited answers | In progress | RAG core, safety rules, citation checks & mocked tests built; real Gemini API evaluation pending `GEMINI_API_KEY` |
 | 10 | Personalized Luna AI chat | Complete | personal_context.py, chat sessions/messages, consent & history filtering, Luna.jsx, isolation tests |
 | 11 | Insights, reminders, data controls | Complete | Rule-based insights, UTC/timezone reminders & repeat rules, NotificationBell, JSON export, selective delete |
-| 12 | Security and integration testing, deployment | Not started | |
+| 12 | Security and integration testing, deployment | Complete | Security headers, gunicorn/wsgi, test_security & test_flows (53/53 pytest), npm audit (0), SECURITY_CHECKLIST & DEPLOYMENT |

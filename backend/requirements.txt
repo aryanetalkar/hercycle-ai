@@ -8,6 +8,7 @@ PyMySQL==1.2.4
 chromadb==1.5.9
 cryptography==51.0.0
 google-genai==3.7.0
+gunicorn==23.0.0; sys_platform != "win32"
 langchain-chroma==1.2.0
 langchain-google-genai==4.5.4
 langchain-text-splitters==1.2.0

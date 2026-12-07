@@ -15,7 +15,8 @@ An educational women's menstrual health & wellness platform using RAG and person
 - **Phase 7 (Complete):** Referenced education modules (7 topics) with startup validation, category/search APIs, `Learn` and `Article` pages.
 - **Phase 9 (In Progress):** Grounded RAG core (`embeddings.py`, `vector_store.py`, `safety.py`, `retrieve.py`, `generate.py`, `rag_service.py`) and mocked tests built; awaiting `GEMINI_API_KEY` for live calibration.
 - **Phase 10 (Complete):** Personalized Luna AI chat (`personal_context.py`, chat sessions/messages, consent-gated history, `Luna.jsx`, and two-user isolation tests).
-- **Phase 11 (Complete):** Rule-based insights, UTC/timezone reminders, `NotificationBell`, JSON data export, and selective category deletion. See [docs/PROGRESS.md](docs/PROGRESS.md) for the full roadmap.
+- **Phase 11 (Complete):** Rule-based insights, UTC/timezone reminders, `NotificationBell`, JSON data export, and selective category deletion.
+- **Phase 12 (Complete):** Security hardening, E2E & two-user attack tests, `pip-audit` / `npm audit`, production WSGI/Gunicorn config, and [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md). See [docs/PROGRESS.md](docs/PROGRESS.md) for the full roadmap.
 
 ## Prerequisites (Windows)
 
