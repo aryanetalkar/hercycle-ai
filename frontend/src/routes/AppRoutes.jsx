@@ -6,6 +6,7 @@ import AdminKnowledge from "../pages/AdminKnowledge";
 import Article from "../pages/Article";
 import CalendarPage from "../pages/CalendarPage";
 import Dashboard from "../pages/Dashboard";
+import Insights from "../pages/Insights";
 import Journal from "../pages/Journal";
 import Landing from "../pages/Landing";
 import Learn from "../pages/Learn";
@@ -17,6 +18,7 @@ import Periods from "../pages/Periods";
 import Privacy from "../pages/Privacy";
 import Profile from "../pages/Profile";
 import Register from "../pages/Register";
+import Reminders from "../pages/Reminders";
 import Settings from "../pages/Settings";
 import Status from "../pages/Status";
 import Symptoms from "../pages/Symptoms";
@@ -118,6 +120,8 @@ export default function AppRoutes() {
           <Route path="/symptoms" element={<Symptoms />} />
           <Route path="/mood" element={<Mood />} />
           <Route path="/journal" element={<Journal />} />
+          <Route path="/insights" element={<Insights />} />
+          <Route path="/reminders" element={<Reminders />} />
           <Route path="/luna" element={<Luna />} />
         </Route>
       </Route>

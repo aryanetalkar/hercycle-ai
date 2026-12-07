@@ -2,6 +2,8 @@ import { useState } from "react";
 import { Link, NavLink, Outlet, useNavigate } from "react-router-dom";
 import {
   Activity,
+  BarChart2,
+  Bell,
   BookOpen,
   BookText,
   Calendar,
@@ -19,6 +21,7 @@ import {
   X,
 } from "lucide-react";
 import { useAuth } from "../../context/AuthContext";
+import NotificationBell from "./NotificationBell";
 
 const SIDEBAR_ITEMS = [
   { to: "/dashboard", label: "Dashboard", icon: Home, ready: true },
@@ -27,6 +30,8 @@ const SIDEBAR_ITEMS = [
   { to: "/symptoms", label: "Symptoms", icon: Activity, ready: true },
   { to: "/mood", label: "Mood", icon: Smile, ready: true },
   { to: "/journal", label: "Journal", icon: BookText, ready: true },
+  { to: "/insights", label: "Insights", icon: BarChart2, ready: true },
+  { to: "/reminders", label: "Reminders", icon: Bell, ready: true },
   { to: "/learn", label: "Learn", icon: BookOpen, ready: true },
   { to: "/profile", label: "Profile", icon: User, ready: true },
   { to: "/settings", label: "Privacy & Settings", icon: Settings, ready: true },
@@ -159,13 +164,16 @@ export default function AppShell() {
           <span className="font-[family-name:var(--font-display)] text-base font-semibold text-ink">
             HerCycle AI
           </span>
-          <Link
-            to="/profile"
-            className="rounded-xl p-2 text-muted hover:bg-lavender-light hover:text-ink"
-            aria-label="Profile"
-          >
-            <User className="h-5 w-5" aria-hidden="true" />
-          </Link>
+          <div className="flex items-center gap-1">
+            <NotificationBell />
+            <Link
+              to="/profile"
+              className="rounded-xl p-2 text-muted hover:bg-lavender-light hover:text-ink"
+              aria-label="Profile"
+            >
+              <User className="h-5 w-5" aria-hidden="true" />
+            </Link>
+          </div>
         </header>
 
         <main className="flex-1 px-4 py-6 pb-24 sm:px-6 md:pb-8 lg:px-8">

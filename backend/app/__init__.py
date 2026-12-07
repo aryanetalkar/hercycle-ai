@@ -17,10 +17,12 @@ from app.routes.chat import chat_bp
 from app.routes.dashboard import dashboard_bp
 from app.routes.education import education_bp
 from app.routes.health import health_bp
+from app.routes.insights import insights_bp
 from app.routes.journal import journal_bp
 from app.routes.moods import moods_bp
 from app.routes.periods import periods_bp
 from app.routes.preferences import preferences_bp
+from app.routes.reminders import notifications_bp, reminders_bp
 from app.routes.symptoms import symptoms_bp
 from app.routes.users import users_bp
 from app.services.education_service import load_articles
@@ -90,5 +92,8 @@ def create_app(
     app.register_blueprint(education_bp, url_prefix="/api/v1/education")
     app.register_blueprint(admin_bp, url_prefix="/api/v1/admin")
     app.register_blueprint(chat_bp, url_prefix="/api/v1/chat")
+    app.register_blueprint(insights_bp, url_prefix="/api/v1/insights")
+    app.register_blueprint(reminders_bp, url_prefix="/api/v1/reminders")
+    app.register_blueprint(notifications_bp, url_prefix="/api/v1/notifications")
 
     return app

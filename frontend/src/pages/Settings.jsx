@@ -1,15 +1,22 @@
 import { useCallback, useEffect, useState } from "react";
 import {
+  deleteMyRecordsRequest,
+  exportMyDataRequest,
+} from "../api/phase11";
+import {
   getPreferencesRequest,
   updatePreferencesRequest,
 } from "../api/users";
-import { Button, Card, ErrorState, Input, Select, Spinner, Toast } from "../components/ui";
+import { Button, Card, ErrorState, Input, Modal, Select, Spinner, Toast } from "../components/ui";
 
 export default function Settings() {
   const [prefs, setPrefs] = useState(null);
   const [status, setStatus] = useState("loading");
   const [saving, setSaving] = useState(false);
   const [toast, setToast] = useState(null);
+  const [deleteOpen, setDeleteOpen] = useState(false);
+  const [selectedCategories, setSelectedCategories] = useState([]);
+  const [deletingRecords, setDeletingRecords] = useState(false);
 
   const loadPrefs = useCallback(async () => {
     setStatus("loading");
@@ -171,6 +178,102 @@ export default function Settings() {
           Save preferences
         </Button>
       </form>
+
+      <Card className="space-y-4">
+        <h2 className="text-lg font-semibold text-ink">Data Control</h2>
+        <p className="text-sm text-muted">
+          Download a JSON copy of your records or delete specific categories.
+        </p>
+        <div className="flex flex-wrap gap-3">
+          <Button
+            variant="secondary"
+            onClick={async () => {
+              try {
+                const payload = await exportMyDataRequest();
+                const blob = new Blob([JSON.stringify(payload, null, 2)], {
+                  type: "application/json",
+                });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement("a");
+                a.href = url;
+                a.download = "hercycle-export.json";
+                a.click();
+                URL.revokeObjectURL(url);
+                setToast({ tone: "success", text: "Data exported." });
+              } catch {
+                setToast({ tone: "error", text: "Could not export data." });
+              }
+            }}
+          >
+            Export my data (JSON)
+          </Button>
+          <Button variant="danger" onClick={() => setDeleteOpen(true)}>
+            Delete selected records
+          </Button>
+        </div>
+      </Card>
+
+      <Modal
+        isOpen={deleteOpen}
+        onClose={() => setDeleteOpen(false)}
+        title="Delete Records by Category"
+      >
+        <div className="space-y-4">
+          <p className="text-sm text-muted">
+            Choose which categories to permanently delete from your account:
+          </p>
+          <div className="space-y-2 text-sm">
+            {[
+              { id: "periods", label: "Periods" },
+              { id: "symptoms", label: "Symptoms" },
+              { id: "moods", label: "Moods" },
+              { id: "journal", label: "Health Journal" },
+              { id: "chats", label: "Luna AI Chats" },
+            ].map((cat) => (
+              <label key={cat.id} className="flex items-center gap-2 cursor-pointer">
+                <input
+                  type="checkbox"
+                  checked={selectedCategories.includes(cat.id)}
+                  onChange={(e) => {
+                    setSelectedCategories((prev) =>
+                      e.target.checked
+                        ? [...prev, cat.id]
+                        : prev.filter((c) => c !== cat.id)
+                    );
+                  }}
+                  className="h-4 w-4 accent-primary"
+                />
+                <span>{cat.label}</span>
+              </label>
+            ))}
+          </div>
+          <div className="flex justify-end gap-2">
+            <Button variant="ghost" onClick={() => setDeleteOpen(false)}>
+              Cancel
+            </Button>
+            <Button
+              variant="danger"
+              loading={deletingRecords}
+              disabled={!selectedCategories.length}
+              onClick={async () => {
+                setDeletingRecords(true);
+                try {
+                  await deleteMyRecordsRequest(selectedCategories);
+                  setSelectedCategories([]);
+                  setDeleteOpen(false);
+                  setToast({ tone: "success", text: "Selected records deleted." });
+                } catch {
+                  setToast({ tone: "error", text: "Could not delete records." });
+                } finally {
+                  setDeletingRecords(false);
+                }
+              }}
+            >
+              Confirm Delete
+            </Button>
+          </div>
+        </div>
+      </Modal>
     </div>
   );
 }
