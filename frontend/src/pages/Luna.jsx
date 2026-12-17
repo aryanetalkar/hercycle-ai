@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { MessageSquarePlus, Send, Trash2 } from "lucide-react";
 import {
@@ -22,6 +22,7 @@ export default function Luna() {
   const [loadingMessages, setLoadingMessages] = useState(false);
   const [question, setQuestion] = useState("");
   const [sending, setSending] = useState(false);
+  const sendingRef = useRef(false);
   const [sendError, setSendError] = useState("");
 
   const loadSessions = useCallback(async () => {
@@ -94,8 +95,9 @@ export default function Luna() {
   async function handleSend(e) {
     e?.preventDefault();
     const trimmed = question.trim();
-    if (!trimmed || sending) return;
+    if (!trimmed || sending || sendingRef.current) return;
 
+    sendingRef.current = true;
     setSendError("");
     setSending(true);
     try {
@@ -118,11 +120,17 @@ export default function Luna() {
       setQuestion("");
     } catch (err) {
       // Keep the typed question in the input box so the user can retry.
+      const isTimeout =
+        err.code === "ECONNABORTED" ||
+        String(err.message || "").toLowerCase().includes("timeout");
       setSendError(
         err.response?.data?.error?.message ||
-          "Could not reach Luna AI. Your question is preserved—please retry."
+          (isTimeout
+            ? "Luna took too long to respond (request timed out). Your question is preserved—please click Retry."
+            : "Could not reach Luna AI. Your question is preserved—please retry.")
       );
     } finally {
+      sendingRef.current = false;
       setSending(false);
     }
   }
@@ -214,6 +222,11 @@ export default function Luna() {
                   personalCategories={categoriesByMsg[msg.id] || []}
                 />
               ))
+            )}
+            {sending && (
+              <div className="pt-2">
+                <Spinner label="Luna is reviewing trusted sources and preparing your answer (this can take up to a minute)…" />
+              </div>
             )}
           </div>
 

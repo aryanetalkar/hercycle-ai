@@ -51,6 +51,7 @@ def app_and_clients(tmp_path):
         config_overrides={
             "SQLALCHEMY_DATABASE_URI": "sqlite:///:memory:",
             "STORAGE_DIR": str(tmp_path),
+            "EMBEDDING_PROVIDER": "gemini",
         },
     )
     with app.app_context():

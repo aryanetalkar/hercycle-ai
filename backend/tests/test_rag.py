@@ -165,6 +165,7 @@ def test_admin_retrieval_test_validation_and_missing_key(tmp_path):
             "SQLALCHEMY_DATABASE_URI": "sqlite:///:memory:",
             "STORAGE_DIR": str(tmp_path),
             "CHROMA_DIR": str(tmp_path / "chroma"),
+            "EMBEDDING_PROVIDER": "gemini",
             "GEMINI_API_KEY": "",
         },
     )

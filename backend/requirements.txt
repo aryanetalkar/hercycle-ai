@@ -16,4 +16,9 @@ marshmallow==4.4.0
 pypdf==7.2.0
 pytest==9.2.0
 python-dotenv==1.2.4
+sentence-transformers==6.3.0
+torch==2.16.0
+transformers==5.27.1
 tzdata==2026.6
+
+groq==1.7.0

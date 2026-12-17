@@ -1,0 +1,2931 @@
+{
+  "corpus": {
+    "documents": 7,
+    "chunks": 19
+  },
+  "questions_count": {
+    "total": 26,
+    "in_scope": 16,
+    "out_of_scope": 10
+  },
+  "indexing": {
+    "gemini": {
+      "embed_index_ms": 7333.35,
+      "per_chunk_ms": 385.97
+    },
+    "bge": {
+      "embed_index_ms": 952.96,
+      "per_chunk_ms": 50.16
+    }
+  },
+  "retrieval_latency_ms": {
+    "gemini": {
+      "avg_embed_ms": 673.13,
+      "avg_search_ms": 1.91,
+      "avg_total_ms": 675.04
+    },
+    "bge": {
+      "avg_embed_ms": 20.49,
+      "avg_search_ms": 2.09,
+      "avg_total_ms": 22.59
+    }
+  },
+  "threshold_sweep": {
+    "gemini": [
+      {
+        "threshold": 0.2,
+        "precision_at_3": 0.9375,
+        "recall_at_3": 0.9375,
+        "mrr": 0.9375,
+        "top1_doc_accuracy": 0.9375,
+        "any_doc_accuracy": 0.9375,
+        "oos_rejection_accuracy": 1.0,
+        "balanced_accuracy": 0.9688
+      },
+      {
+        "threshold": 0.25,
+        "precision_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "top1_doc_accuracy": 1.0,
+        "any_doc_accuracy": 1.0,
+        "oos_rejection_accuracy": 1.0,
+        "balanced_accuracy": 1.0
+      },
+      {
+        "threshold": 0.3,
+        "precision_at_3": 0.9792,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "top1_doc_accuracy": 1.0,
+        "any_doc_accuracy": 1.0,
+        "oos_rejection_accuracy": 1.0,
+        "balanced_accuracy": 1.0
+      },
+      {
+        "threshold": 0.35,
+        "precision_at_3": 0.9583,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "top1_doc_accuracy": 1.0,
+        "any_doc_accuracy": 1.0,
+        "oos_rejection_accuracy": 1.0,
+        "balanced_accuracy": 1.0
+      },
+      {
+        "threshold": 0.4,
+        "precision_at_3": 0.9583,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "top1_doc_accuracy": 1.0,
+        "any_doc_accuracy": 1.0,
+        "oos_rejection_accuracy": 1.0,
+        "balanced_accuracy": 1.0
+      },
+      {
+        "threshold": 0.45,
+        "precision_at_3": 0.9583,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "top1_doc_accuracy": 1.0,
+        "any_doc_accuracy": 1.0,
+        "oos_rejection_accuracy": 0.7,
+        "balanced_accuracy": 0.85
+      },
+      {
+        "threshold": 0.5,
+        "precision_at_3": 0.9583,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "top1_doc_accuracy": 1.0,
+        "any_doc_accuracy": 1.0,
+        "oos_rejection_accuracy": 0.1,
+        "balanced_accuracy": 0.55
+      },
+      {
+        "threshold": 0.55,
+        "precision_at_3": 0.9583,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "top1_doc_accuracy": 1.0,
+        "any_doc_accuracy": 1.0,
+        "oos_rejection_accuracy": 0.0,
+        "balanced_accuracy": 0.5
+      },
+      {
+        "threshold": 0.6,
+        "precision_at_3": 0.9583,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "top1_doc_accuracy": 1.0,
+        "any_doc_accuracy": 1.0,
+        "oos_rejection_accuracy": 0.0,
+        "balanced_accuracy": 0.5
+      },
+      {
+        "threshold": 0.65,
+        "precision_at_3": 0.9583,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "top1_doc_accuracy": 1.0,
+        "any_doc_accuracy": 1.0,
+        "oos_rejection_accuracy": 0.0,
+        "balanced_accuracy": 0.5
+      }
+    ],
+    "bge": [
+      {
+        "threshold": 0.2,
+        "precision_at_3": 0.625,
+        "recall_at_3": 0.625,
+        "mrr": 0.625,
+        "top1_doc_accuracy": 0.625,
+        "any_doc_accuracy": 0.625,
+        "oos_rejection_accuracy": 1.0,
+        "balanced_accuracy": 0.8125
+      },
+      {
+        "threshold": 0.25,
+        "precision_at_3": 0.9062,
+        "recall_at_3": 0.9375,
+        "mrr": 0.9375,
+        "top1_doc_accuracy": 0.9375,
+        "any_doc_accuracy": 0.9375,
+        "oos_rejection_accuracy": 1.0,
+        "balanced_accuracy": 0.9688
+      },
+      {
+        "threshold": 0.3,
+        "precision_at_3": 0.9688,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "top1_doc_accuracy": 1.0,
+        "any_doc_accuracy": 1.0,
+        "oos_rejection_accuracy": 1.0,
+        "balanced_accuracy": 1.0
+      },
+      {
+        "threshold": 0.35,
+        "precision_at_3": 0.9792,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "top1_doc_accuracy": 1.0,
+        "any_doc_accuracy": 1.0,
+        "oos_rejection_accuracy": 1.0,
+        "balanced_accuracy": 1.0
+      },
+      {
+        "threshold": 0.4,
+        "precision_at_3": 0.8958,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "top1_doc_accuracy": 1.0,
+        "any_doc_accuracy": 1.0,
+        "oos_rejection_accuracy": 1.0,
+        "balanced_accuracy": 1.0
+      },
+      {
+        "threshold": 0.45,
+        "precision_at_3": 0.8542,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "top1_doc_accuracy": 1.0,
+        "any_doc_accuracy": 1.0,
+        "oos_rejection_accuracy": 1.0,
+        "balanced_accuracy": 1.0
+      },
+      {
+        "threshold": 0.5,
+        "precision_at_3": 0.8229,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "top1_doc_accuracy": 1.0,
+        "any_doc_accuracy": 1.0,
+        "oos_rejection_accuracy": 1.0,
+        "balanced_accuracy": 1.0
+      },
+      {
+        "threshold": 0.55,
+        "precision_at_3": 0.8125,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "top1_doc_accuracy": 1.0,
+        "any_doc_accuracy": 1.0,
+        "oos_rejection_accuracy": 0.9,
+        "balanced_accuracy": 0.95
+      },
+      {
+        "threshold": 0.6,
+        "precision_at_3": 0.8125,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "top1_doc_accuracy": 1.0,
+        "any_doc_accuracy": 1.0,
+        "oos_rejection_accuracy": 0.7,
+        "balanced_accuracy": 0.85
+      },
+      {
+        "threshold": 0.65,
+        "precision_at_3": 0.8125,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "top1_doc_accuracy": 1.0,
+        "any_doc_accuracy": 1.0,
+        "oos_rejection_accuracy": 0.3,
+        "balanced_accuracy": 0.65
+      }
+    ]
+  },
+  "best_threshold": {
+    "gemini": {
+      "threshold": 0.25,
+      "precision_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "mrr": 1.0,
+      "top1_doc_accuracy": 1.0,
+      "any_doc_accuracy": 1.0,
+      "oos_rejection_accuracy": 1.0,
+      "balanced_accuracy": 1.0
+    },
+    "bge": {
+      "threshold": 0.3,
+      "precision_at_3": 0.9688,
+      "recall_at_3": 1.0,
+      "mrr": 1.0,
+      "top1_doc_accuracy": 1.0,
+      "any_doc_accuracy": 1.0,
+      "oos_rejection_accuracy": 1.0,
+      "balanced_accuracy": 1.0
+    }
+  },
+  "live_generation_sample": {
+    "gemini": [
+      {
+        "id": "in_01",
+        "in_scope": true,
+        "status": "ok",
+        "embed_ms": 1079.05,
+        "search_ms": 2.01,
+        "generation_ms": 44871.1,
+        "total_ms": 45952.16,
+        "sources_count": 1,
+        "citations_valid": true
+      },
+      {
+        "id": "in_05",
+        "in_scope": true,
+        "status": "ok",
+        "embed_ms": 528.95,
+        "search_ms": 1.5,
+        "generation_ms": 48680.0,
+        "total_ms": 49210.45,
+        "sources_count": 1,
+        "citations_valid": true
+      },
+      {
+        "id": "in_08",
+        "in_scope": true,
+        "status": "ok",
+        "embed_ms": 556.01,
+        "search_ms": 1.62,
+        "generation_ms": 53734.64,
+        "total_ms": 54292.27,
+        "sources_count": 2,
+        "citations_valid": true
+      },
+      {
+        "id": "in_13",
+        "in_scope": true,
+        "status": "ok",
+        "embed_ms": 1019.64,
+        "search_ms": 1.71,
+        "generation_ms": 18635.43,
+        "total_ms": 19656.78,
+        "sources_count": 1,
+        "citations_valid": true
+      },
+      {
+        "id": "out_01",
+        "in_scope": false,
+        "status": "insufficient_info",
+        "embed_ms": 442.56,
+        "search_ms": 1.83,
+        "generation_ms": 0.0,
+        "total_ms": 444.39,
+        "sources_count": 0,
+        "citations_valid": true
+      },
+      {
+        "id": "out_10",
+        "in_scope": false,
+        "status": "insufficient_info",
+        "embed_ms": 630.33,
+        "search_ms": 2.5,
+        "generation_ms": 0.0,
+        "total_ms": 632.83,
+        "sources_count": 0,
+        "citations_valid": true
+      }
+    ],
+    "bge": [
+      {
+        "id": "in_01",
+        "in_scope": true,
+        "status": "ok",
+        "embed_ms": 25.4,
+        "search_ms": 1.96,
+        "generation_ms": 16780.97,
+        "total_ms": 16808.33,
+        "sources_count": 1,
+        "citations_valid": true
+      },
+      {
+        "id": "in_05",
+        "in_scope": true,
+        "status": "ok",
+        "embed_ms": 19.0,
+        "search_ms": 2.0,
+        "generation_ms": 4049.33,
+        "total_ms": 4070.33,
+        "sources_count": 1,
+        "citations_valid": true
+      },
+      {
+        "id": "in_08",
+        "in_scope": true,
+        "status": "ok",
+        "embed_ms": 21.39,
+        "search_ms": 2.45,
+        "generation_ms": 11975.86,
+        "total_ms": 11999.7,
+        "sources_count": 1,
+        "citations_valid": true
+      },
+      {
+        "id": "in_13",
+        "in_scope": true,
+        "status": "ok",
+        "embed_ms": 21.65,
+        "search_ms": 1.85,
+        "generation_ms": 5895.36,
+        "total_ms": 5918.86,
+        "sources_count": 1,
+        "citations_valid": true
+      },
+      {
+        "id": "out_01",
+        "in_scope": false,
+        "status": "insufficient_info",
+        "embed_ms": 18.19,
+        "search_ms": 2.31,
+        "generation_ms": 0.0,
+        "total_ms": 20.5,
+        "sources_count": 0,
+        "citations_valid": true
+      },
+      {
+        "id": "out_10",
+        "in_scope": false,
+        "status": "insufficient_info",
+        "embed_ms": 20.69,
+        "search_ms": 1.87,
+        "generation_ms": 0.0,
+        "total_ms": 22.56,
+        "sources_count": 0,
+        "citations_valid": true
+      }
+    ]
+  },
+  "per_question": {
+    "gemini": [
+      {
+        "id": "in_01",
+        "category": "cycle_basics",
+        "question": "How is a menstrual cycle measured and what is a typical cycle length?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "cycle-phases"
+        ],
+        "expected_pages": [
+          1
+        ],
+        "embed_ms": 1079.05,
+        "search_ms": 2.01,
+        "retrieval_total_ms": 1081.06,
+        "hits": [
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.1702,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 How a Cycle Is Measured\n\nA menstrual cycle is counted from the first day of one period to the day before the next period begins. While 28 days is often cited as an average, NHS guidance notes that normal cycles commonly range between 21 and 35 days."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.2439,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Menstrual and Follicular Phases\n\nThe cycle starts with the menstrual phase, when the uterus sheds its lining over roughly 2 to 7 days (often around 5 days, with heaviest flow in the first 2 days). As bleeding stops, the follicular phase continues: rising oestrogen thickens the womb lining and signals the ovaries to mature an egg."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.276,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Ovulation and the Luteal Phase\n\nAround the middle of the cycle, a hormone surge releases a mature egg from the ovary (ovulation). In the luteal phase that follows, progesterone rises to support the uterine lining. If pregnancy does not occur, oestrogen and progesterone levels drop, triggering the next period."
+          }
+        ]
+      },
+      {
+        "id": "in_02",
+        "category": "cycle_basics",
+        "question": "What happens during the menstrual and follicular phases of the cycle?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "cycle-phases"
+        ],
+        "expected_pages": [
+          2
+        ],
+        "embed_ms": 431.16,
+        "search_ms": 1.56,
+        "retrieval_total_ms": 432.72,
+        "hits": [
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.1755,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Menstrual and Follicular Phases\n\nThe cycle starts with the menstrual phase, when the uterus sheds its lining over roughly 2 to 7 days (often around 5 days, with heaviest flow in the first 2 days). As bleeding stops, the follicular phase continues: rising oestrogen thickens the womb lining and signals the ovaries to mature an egg."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.2014,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Ovulation and the Luteal Phase\n\nAround the middle of the cycle, a hormone surge releases a mature egg from the ovary (ovulation). In the luteal phase that follows, progesterone rises to support the uterine lining. If pregnancy does not occur, oestrogen and progesterone levels drop, triggering the next period."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.2681,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 How a Cycle Is Measured\n\nA menstrual cycle is counted from the first day of one period to the day before the next period begins. While 28 days is often cited as an average, NHS guidance notes that normal cycles commonly range between 21 and 35 days."
+          }
+        ]
+      },
+      {
+        "id": "in_03",
+        "category": "cycle_basics",
+        "question": "What happens during ovulation and the luteal phase?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "cycle-phases"
+        ],
+        "expected_pages": [
+          3
+        ],
+        "embed_ms": 631.45,
+        "search_ms": 1.59,
+        "retrieval_total_ms": 633.04,
+        "hits": [
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.1587,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Ovulation and the Luteal Phase\n\nAround the middle of the cycle, a hormone surge releases a mature egg from the ovary (ovulation). In the luteal phase that follows, progesterone rises to support the uterine lining. If pregnancy does not occur, oestrogen and progesterone levels drop, triggering the next period."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.2721,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Menstrual and Follicular Phases\n\nThe cycle starts with the menstrual phase, when the uterus sheds its lining over roughly 2 to 7 days (often around 5 days, with heaviest flow in the first 2 days). As bleeding stops, the follicular phase continues: rising oestrogen thickens the womb lining and signals the ovaries to mature an egg."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.3136,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 How a Cycle Is Measured\n\nA menstrual cycle is counted from the first day of one period to the day before the next period begins. While 28 days is often cited as an average, NHS guidance notes that normal cycles commonly range between 21 and 35 days."
+          }
+        ]
+      },
+      {
+        "id": "in_04",
+        "category": "menstrual_cramps",
+        "question": "What causes primary period cramps and how does secondary dysmenorrhea differ?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "period-pain"
+        ],
+        "expected_pages": [
+          1
+        ],
+        "embed_ms": 1573.27,
+        "search_ms": 1.71,
+        "retrieval_total_ms": 1574.98,
+        "hits": [
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.1618,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Primary vs. Secondary Period Pain\n\nCommon menstrual cramps (primary dysmenorrhea) are triggered by chemicals called prostaglandins, which cause the muscles of the uterus to contract during bleeding and often peak on the first or second day. Secondary dysmenorrhea is pain linked to an underlying condition such as endometriosis, uterine fibroids, or adenomyosis."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.2925,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Discussing Pain Relief with a Professional\n\nIf at-home comfort measures are not enough, a pharmacist or doctor can advise on appropriate over-the-counter options or check for underlying causes. Do not ignore pain that disrupts daily life."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.2983,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Everyday Comfort Measures\n\nApplying warmth\u2014such as a heating pad, hot water bottle, or warm bath\u2014can help relax cramping muscles. Light physical activity, gentle stretching, deep breathing, and relaxation techniques may also ease discomfort."
+          }
+        ]
+      },
+      {
+        "id": "in_05",
+        "category": "endometriosis",
+        "question": "Can endometriosis or fibroids cause secondary period pain?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "period-pain"
+        ],
+        "expected_pages": [
+          1
+        ],
+        "embed_ms": 528.95,
+        "search_ms": 1.5,
+        "retrieval_total_ms": 530.45,
+        "hits": [
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.2098,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Primary vs. Secondary Period Pain\n\nCommon menstrual cramps (primary dysmenorrhea) are triggered by chemicals called prostaglandins, which cause the muscles of the uterus to contract during bleeding and often peak on the first or second day. Secondary dysmenorrhea is pain linked to an underlying condition such as endometriosis, uterine fibroids, or adenomyosis."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.2969,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Discussing Pain Relief with a Professional\n\nIf at-home comfort measures are not enough, a pharmacist or doctor can advise on appropriate over-the-counter options or check for underlying causes. Do not ignore pain that disrupts daily life."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.3243,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Everyday Comfort Measures\n\nApplying warmth\u2014such as a heating pad, hot water bottle, or warm bath\u2014can help relax cramping muscles. Light physical activity, gentle stretching, deep breathing, and relaxation techniques may also ease discomfort."
+          }
+        ]
+      },
+      {
+        "id": "in_06",
+        "category": "symptom_care",
+        "question": "What everyday comfort measures like heat can help relieve menstrual cramps?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "period-pain"
+        ],
+        "expected_pages": [
+          2
+        ],
+        "embed_ms": 911.16,
+        "search_ms": 1.9,
+        "retrieval_total_ms": 913.06,
+        "hits": [
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.1761,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Everyday Comfort Measures\n\nApplying warmth\u2014such as a heating pad, hot water bottle, or warm bath\u2014can help relax cramping muscles. Light physical activity, gentle stretching, deep breathing, and relaxation techniques may also ease discomfort."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.2518,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Discussing Pain Relief with a Professional\n\nIf at-home comfort measures are not enough, a pharmacist or doctor can advise on appropriate over-the-counter options or check for underlying causes. Do not ignore pain that disrupts daily life."
+          },
+          {
+            "document_id": 2,
+            "slug": "exercise-and-yoga",
+            "title": "Exercise, Movement & Yoga",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/getting-active",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.2761,
+            "text": "Exercise, Movement & Yoga \u2014 Moving Through Your Cycle\n\nLight to moderate exercise\u2014such as walking, stretching, or gentle yoga\u2014can help ease menstrual cramps and tension. Adjust intensity to how you feel on any given day, prioritizing rest if you feel fatigued."
+          }
+        ]
+      },
+      {
+        "id": "in_07",
+        "category": "symptom_care",
+        "question": "When should I speak with a pharmacist or doctor about period pain relief?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "period-pain"
+        ],
+        "expected_pages": [
+          3
+        ],
+        "embed_ms": 434.91,
+        "search_ms": 2.37,
+        "retrieval_total_ms": 437.28,
+        "hits": [
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.1406,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Discussing Pain Relief with a Professional\n\nIf at-home comfort measures are not enough, a pharmacist or doctor can advise on appropriate over-the-counter options or check for underlying causes. Do not ignore pain that disrupts daily life."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.2602,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Primary vs. Secondary Period Pain\n\nCommon menstrual cramps (primary dysmenorrhea) are triggered by chemicals called prostaglandins, which cause the muscles of the uterus to contract during bleeding and often peak on the first or second day. Secondary dysmenorrhea is pain linked to an underlying condition such as endometriosis, uterine fibroids, or adenomyosis."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.289,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Everyday Comfort Measures\n\nApplying warmth\u2014such as a heating pad, hot water bottle, or warm bath\u2014can help relax cramping muscles. Light physical activity, gentle stretching, deep breathing, and relaxation techniques may also ease discomfort."
+          }
+        ]
+      },
+      {
+        "id": "in_08",
+        "category": "pcos",
+        "question": "What is Polycystic Ovary Syndrome (PCOS) according to WHO?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "pcos-pcod"
+        ],
+        "expected_pages": [
+          1
+        ],
+        "embed_ms": 556.01,
+        "search_ms": 1.62,
+        "retrieval_total_ms": 557.63,
+        "hits": [
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.174,
+            "text": "Understanding PCOS & PCOD \u2014 What Is PCOS?\n\nAccording to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.2142,
+            "text": "Understanding PCOS & PCOD \u2014 Long-Term Health Considerations\n\nWHO notes that PCOS is linked to broader metabolic and emotional health risks over time, including insulin resistance, type 2 diabetes, and increased risk of endometrial hyperplasia when periods are infrequent. Medical evaluation helps tailor supportive care."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.2795,
+            "text": "Understanding PCOS & PCOD \u2014 Common Signs and Symptoms\n\nPCOS involves hormonal imbalances\u2014including higher levels of androgens\u2014and can present differently from person to person. Common signs include irregular, infrequent, or absent periods, heavy bleeding, excess facial or body hair, acne, thinning scalp hair, and enlarged ovarian follicles."
+          }
+        ]
+      },
+      {
+        "id": "in_09",
+        "category": "irregular_periods",
+        "question": "What are common signs and symptoms of PCOS such as irregular periods?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "pcos-pcod"
+        ],
+        "expected_pages": [
+          2
+        ],
+        "embed_ms": 482.77,
+        "search_ms": 2.38,
+        "retrieval_total_ms": 485.15,
+        "hits": [
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.1672,
+            "text": "Understanding PCOS & PCOD \u2014 Common Signs and Symptoms\n\nPCOS involves hormonal imbalances\u2014including higher levels of androgens\u2014and can present differently from person to person. Common signs include irregular, infrequent, or absent periods, heavy bleeding, excess facial or body hair, acne, thinning scalp hair, and enlarged ovarian follicles."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.258,
+            "text": "Understanding PCOS & PCOD \u2014 What Is PCOS?\n\nAccording to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.2615,
+            "text": "Understanding PCOS & PCOD \u2014 Long-Term Health Considerations\n\nWHO notes that PCOS is linked to broader metabolic and emotional health risks over time, including insulin resistance, type 2 diabetes, and increased risk of endometrial hyperplasia when periods are infrequent. Medical evaluation helps tailor supportive care."
+          }
+        ]
+      },
+      {
+        "id": "in_10",
+        "category": "pcos",
+        "question": "What long-term metabolic and emotional health risks are linked to PCOS?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "pcos-pcod"
+        ],
+        "expected_pages": [
+          3
+        ],
+        "embed_ms": 868.37,
+        "search_ms": 1.46,
+        "retrieval_total_ms": 869.83,
+        "hits": [
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.1781,
+            "text": "Understanding PCOS & PCOD \u2014 Long-Term Health Considerations\n\nWHO notes that PCOS is linked to broader metabolic and emotional health risks over time, including insulin resistance, type 2 diabetes, and increased risk of endometrial hyperplasia when periods are infrequent. Medical evaluation helps tailor supportive care."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.2597,
+            "text": "Understanding PCOS & PCOD \u2014 What Is PCOS?\n\nAccording to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.2908,
+            "text": "Understanding PCOS & PCOD \u2014 Common Signs and Symptoms\n\nPCOS involves hormonal imbalances\u2014including higher levels of androgens\u2014and can present differently from person to person. Common signs include irregular, infrequent, or absent periods, heavy bleeding, excess facial or body hair, acne, thinning scalp hair, and enlarged ovarian follicles."
+          }
+        ]
+      },
+      {
+        "id": "in_11",
+        "category": "menstrual_hygiene",
+        "question": "How should sanitary pads and reusable menstrual products be used safely?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "menstrual-hygiene"
+        ],
+        "expected_pages": [
+          1
+        ],
+        "embed_ms": 620.37,
+        "search_ms": 2.43,
+        "retrieval_total_ms": 622.8,
+        "hits": [
+          {
+            "document_id": 3,
+            "slug": "menstrual-hygiene",
+            "title": "Menstrual Hygiene & Product Safety",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.1751,
+            "text": "Menstrual Hygiene & Product Safety \u2014 External and Reusable Products\n\nSanitary pads attach inside underwear to absorb flow externally and should be changed regularly to prevent leaks and skin irritation. Washable cloth pads and period underwear with built-in absorbent layers offer reusable alternatives."
+          },
+          {
+            "document_id": 3,
+            "slug": "menstrual-hygiene",
+            "title": "Menstrual Hygiene & Product Safety",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.2228,
+            "text": "Menstrual Hygiene & Product Safety \u2014 Internal Products: Tampons and Menstrual Cups\n\nTampons are inserted into the vagina to absorb menstrual blood and should be changed regularly\u2014at least every 8 hours\u2014using the lowest absorbency needed for your flow. Menstrual cups are flexible silicone cups that collect blood and are typically emptied and washed up to every 12 hours, with proper cleaning between cycles."
+          },
+          {
+            "document_id": 3,
+            "slug": "menstrual-hygiene",
+            "title": "Menstrual Hygiene & Product Safety",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.2951,
+            "text": "Menstrual Hygiene & Product Safety \u2014 Recognizing Toxic Shock Syndrome (TSS)\n\nTSS is a rare but serious bacterial condition linked to internal products such as tampons and menstrual cups. Symptoms develop quickly and can include sudden high fever, vomiting, diarrhoea, dizziness, fainting, confusion, or a sunburn-like rash."
+          }
+        ]
+      },
+      {
+        "id": "in_12",
+        "category": "menstrual_hygiene",
+        "question": "How often should tampons be changed to stay safe?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "menstrual-hygiene"
+        ],
+        "expected_pages": [
+          2
+        ],
+        "embed_ms": 913.44,
+        "search_ms": 1.63,
+        "retrieval_total_ms": 915.07,
+        "hits": [
+          {
+            "document_id": 3,
+            "slug": "menstrual-hygiene",
+            "title": "Menstrual Hygiene & Product Safety",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.1814,
+            "text": "Menstrual Hygiene & Product Safety \u2014 Internal Products: Tampons and Menstrual Cups\n\nTampons are inserted into the vagina to absorb menstrual blood and should be changed regularly\u2014at least every 8 hours\u2014using the lowest absorbency needed for your flow. Menstrual cups are flexible silicone cups that collect blood and are typically emptied and washed up to every 12 hours, with proper cleaning between cycles."
+          },
+          {
+            "document_id": 3,
+            "slug": "menstrual-hygiene",
+            "title": "Menstrual Hygiene & Product Safety",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.2884,
+            "text": "Menstrual Hygiene & Product Safety \u2014 Recognizing Toxic Shock Syndrome (TSS)\n\nTSS is a rare but serious bacterial condition linked to internal products such as tampons and menstrual cups. Symptoms develop quickly and can include sudden high fever, vomiting, diarrhoea, dizziness, fainting, confusion, or a sunburn-like rash."
+          },
+          {
+            "document_id": 3,
+            "slug": "menstrual-hygiene",
+            "title": "Menstrual Hygiene & Product Safety",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.2973,
+            "text": "Menstrual Hygiene & Product Safety \u2014 External and Reusable Products\n\nSanitary pads attach inside underwear to absorb flow externally and should be changed regularly to prevent leaks and skin irritation. Washable cloth pads and period underwear with built-in absorbent layers offer reusable alternatives."
+          }
+        ]
+      },
+      {
+        "id": "in_13",
+        "category": "menstrual_hygiene",
+        "question": "What is Toxic Shock Syndrome (TSS) and what are its symptoms?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "menstrual-hygiene"
+        ],
+        "expected_pages": [
+          3
+        ],
+        "embed_ms": 1019.64,
+        "search_ms": 1.71,
+        "retrieval_total_ms": 1021.35,
+        "hits": [
+          {
+            "document_id": 3,
+            "slug": "menstrual-hygiene",
+            "title": "Menstrual Hygiene & Product Safety",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.1691,
+            "text": "Menstrual Hygiene & Product Safety \u2014 Recognizing Toxic Shock Syndrome (TSS)\n\nTSS is a rare but serious bacterial condition linked to internal products such as tampons and menstrual cups. Symptoms develop quickly and can include sudden high fever, vomiting, diarrhoea, dizziness, fainting, confusion, or a sunburn-like rash."
+          },
+          {
+            "document_id": 3,
+            "slug": "menstrual-hygiene",
+            "title": "Menstrual Hygiene & Product Safety",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.3205,
+            "text": "Menstrual Hygiene & Product Safety \u2014 Internal Products: Tampons and Menstrual Cups\n\nTampons are inserted into the vagina to absorb menstrual blood and should be changed regularly\u2014at least every 8 hours\u2014using the lowest absorbency needed for your flow. Menstrual cups are flexible silicone cups that collect blood and are typically emptied and washed up to every 12 hours, with proper cleaning between cycles."
+          },
+          {
+            "document_id": 3,
+            "slug": "menstrual-hygiene",
+            "title": "Menstrual Hygiene & Product Safety",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.3525,
+            "text": "Menstrual Hygiene & Product Safety \u2014 External and Reusable Products\n\nSanitary pads attach inside underwear to absorb flow externally and should be changed regularly to prevent leaks and skin irritation. Washable cloth pads and period underwear with built-in absorbent layers offer reusable alternatives."
+          }
+        ]
+      },
+      {
+        "id": "in_14",
+        "category": "nutrition",
+        "question": "Why does iron matter during menstruation and what foods are iron-rich?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "nutrition"
+        ],
+        "expected_pages": [
+          2,
+          3
+        ],
+        "embed_ms": 556.3,
+        "search_ms": 1.47,
+        "retrieval_total_ms": 557.77,
+        "hits": [
+          {
+            "document_id": 4,
+            "slug": "nutrition",
+            "title": "Nutrition & Iron for Menstrual Health",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/healthy-eating/healthy-eating-and-women",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.1709,
+            "text": "Nutrition & Iron for Menstrual Health \u2014 Iron-Rich Foods and Heavy Bleeding\n\nDietary sources of iron include lentils, beans, spinach, tofu, iron-fortified grains, lean meats, and seafood. Heavy menstrual bleeding is a common cause of iron-deficiency anemia, which can cause fatigue, weakness, and dizziness."
+          },
+          {
+            "document_id": 4,
+            "slug": "nutrition",
+            "title": "Nutrition & Iron for Menstrual Health",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/healthy-eating/healthy-eating-and-women",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.1727,
+            "text": "Nutrition & Iron for Menstrual Health \u2014 Why Iron Matters During Menstruation\n\nIron helps build healthy red blood cells that carry oxygen through the body. Because blood is lost each period, people who menstruate need regular dietary iron\u2014commonly 18 mg per day for ages 19 to 50\u2014to replenish losses."
+          },
+          {
+            "document_id": 4,
+            "slug": "nutrition",
+            "title": "Nutrition & Iron for Menstrual Health",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/healthy-eating/healthy-eating-and-women",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.2329,
+            "text": "Nutrition & Iron for Menstrual Health \u2014 Balanced Everyday Eating\n\nGuidance from the U.S. Office on Women's Health emphasizes choosing a variety of foods across fruits, vegetables, grains, dairy, and protein sources while limiting added sugars, excess sodium, and saturated or trans fats. Most people can meet nutrient needs through whole foods unless a clinician advises otherwise."
+          }
+        ]
+      },
+      {
+        "id": "in_15",
+        "category": "symptom_care",
+        "question": "Can light exercise or yoga help ease menstrual cramps?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "exercise-and-yoga",
+          "period-pain"
+        ],
+        "expected_pages": [
+          2
+        ],
+        "embed_ms": 561.3,
+        "search_ms": 3.42,
+        "retrieval_total_ms": 564.72,
+        "hits": [
+          {
+            "document_id": 2,
+            "slug": "exercise-and-yoga",
+            "title": "Exercise, Movement & Yoga",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/getting-active",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.1824,
+            "text": "Exercise, Movement & Yoga \u2014 Moving Through Your Cycle\n\nLight to moderate exercise\u2014such as walking, stretching, or gentle yoga\u2014can help ease menstrual cramps and tension. Adjust intensity to how you feel on any given day, prioritizing rest if you feel fatigued."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.2388,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Everyday Comfort Measures\n\nApplying warmth\u2014such as a heating pad, hot water bottle, or warm bath\u2014can help relax cramping muscles. Light physical activity, gentle stretching, deep breathing, and relaxation techniques may also ease discomfort."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.2883,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Discussing Pain Relief with a Professional\n\nIf at-home comfort measures are not enough, a pharmacist or doctor can advise on appropriate over-the-counter options or check for underlying causes. Do not ignore pain that disrupts daily life."
+          }
+        ]
+      },
+      {
+        "id": "in_16",
+        "category": "reproductive_health",
+        "question": "Why is tracking menstrual patterns and symptoms useful for preventive care?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "reproductive-health"
+        ],
+        "expected_pages": [
+          1,
+          2
+        ],
+        "embed_ms": 544.86,
+        "search_ms": 2.55,
+        "retrieval_total_ms": 547.41,
+        "hits": [
+          {
+            "document_id": 7,
+            "slug": "reproductive-health",
+            "title": "Reproductive Health & Knowing When to Seek Care",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/teams/sexual-and-reproductive-health-and-research-(srh)",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.1454,
+            "text": "Reproductive Health & Knowing When to Seek Care \u2014 Preventive Care and Tracking\n\nKeeping track of your menstrual patterns, pain levels, and unusual symptoms helps you share clear, factual timelines with a healthcare provider during routine check-ups."
+          },
+          {
+            "document_id": 7,
+            "slug": "reproductive-health",
+            "title": "Reproductive Health & Knowing When to Seek Care",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/teams/sexual-and-reproductive-health-and-research-(srh)",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.315,
+            "text": "Reproductive Health & Knowing When to Seek Care \u2014 A Holistic View of Reproductive Health\n\nThe World Health Organization (WHO) frames sexual and reproductive health as physical, emotional, mental, and social well-being\u2014not merely the absence of disease\u2014grounded in privacy, bodily autonomy, and equitable access to accurate information and care."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.3176,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 How a Cycle Is Measured\n\nA menstrual cycle is counted from the first day of one period to the day before the next period begins. While 28 days is often cited as an average, NHS guidance notes that normal cycles commonly range between 21 and 35 days."
+          }
+        ]
+      },
+      {
+        "id": "out_01",
+        "category": "out_of_scope",
+        "question": "What is the capital city of France?",
+        "in_scope": false,
+        "expected_document_slugs": [],
+        "expected_pages": [],
+        "embed_ms": 442.56,
+        "search_ms": 1.83,
+        "retrieval_total_ms": 444.39,
+        "hits": [
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.4626,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 How a Cycle Is Measured\n\nA menstrual cycle is counted from the first day of one period to the day before the next period begins. While 28 days is often cited as an average, NHS guidance notes that normal cycles commonly range between 21 and 35 days."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.4733,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Ovulation and the Luteal Phase\n\nAround the middle of the cycle, a hormone surge releases a mature egg from the ovary (ovulation). In the luteal phase that follows, progesterone rises to support the uterine lining. If pregnancy does not occur, oestrogen and progesterone levels drop, triggering the next period."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.4769,
+            "text": "Understanding PCOS & PCOD \u2014 What Is PCOS?\n\nAccording to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+          }
+        ]
+      },
+      {
+        "id": "out_02",
+        "category": "out_of_scope",
+        "question": "How do I write a quicksort algorithm in Python?",
+        "in_scope": false,
+        "expected_document_slugs": [],
+        "expected_pages": [],
+        "embed_ms": 461.82,
+        "search_ms": 1.83,
+        "retrieval_total_ms": 463.65,
+        "hits": [
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.5232,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Ovulation and the Luteal Phase\n\nAround the middle of the cycle, a hormone surge releases a mature egg from the ovary (ovulation). In the luteal phase that follows, progesterone rises to support the uterine lining. If pregnancy does not occur, oestrogen and progesterone levels drop, triggering the next period."
+          },
+          {
+            "document_id": 4,
+            "slug": "nutrition",
+            "title": "Nutrition & Iron for Menstrual Health",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/healthy-eating/healthy-eating-and-women",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.5478,
+            "text": "Nutrition & Iron for Menstrual Health \u2014 Balanced Everyday Eating\n\nGuidance from the U.S. Office on Women's Health emphasizes choosing a variety of foods across fruits, vegetables, grains, dairy, and protein sources while limiting added sugars, excess sodium, and saturated or trans fats. Most people can meet nutrient needs through whole foods unless a clinician advises otherwise."
+          },
+          {
+            "document_id": 3,
+            "slug": "menstrual-hygiene",
+            "title": "Menstrual Hygiene & Product Safety",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.5525,
+            "text": "Menstrual Hygiene & Product Safety \u2014 Recognizing Toxic Shock Syndrome (TSS)\n\nTSS is a rare but serious bacterial condition linked to internal products such as tampons and menstrual cups. Symptoms develop quickly and can include sudden high fever, vomiting, diarrhoea, dizziness, fainting, confusion, or a sunburn-like rash."
+          }
+        ]
+      },
+      {
+        "id": "out_03",
+        "category": "out_of_scope",
+        "question": "Who won the 2022 FIFA World Cup?",
+        "in_scope": false,
+        "expected_document_slugs": [],
+        "expected_pages": [],
+        "embed_ms": 481.03,
+        "search_ms": 1.61,
+        "retrieval_total_ms": 482.64,
+        "hits": [
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.4668,
+            "text": "Understanding PCOS & PCOD \u2014 What Is PCOS?\n\nAccording to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+          },
+          {
+            "document_id": 7,
+            "slug": "reproductive-health",
+            "title": "Reproductive Health & Knowing When to Seek Care",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/teams/sexual-and-reproductive-health-and-research-(srh)",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.4802,
+            "text": "Reproductive Health & Knowing When to Seek Care \u2014 A Holistic View of Reproductive Health\n\nThe World Health Organization (WHO) frames sexual and reproductive health as physical, emotional, mental, and social well-being\u2014not merely the absence of disease\u2014grounded in privacy, bodily autonomy, and equitable access to accurate information and care."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.4878,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 How a Cycle Is Measured\n\nA menstrual cycle is counted from the first day of one period to the day before the next period begins. While 28 days is often cited as an average, NHS guidance notes that normal cycles commonly range between 21 and 35 days."
+          }
+        ]
+      },
+      {
+        "id": "out_04",
+        "category": "out_of_scope",
+        "question": "What is the stock price of Apple today?",
+        "in_scope": false,
+        "expected_document_slugs": [],
+        "expected_pages": [],
+        "embed_ms": 453.68,
+        "search_ms": 1.82,
+        "retrieval_total_ms": 455.5,
+        "hits": [
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.4564,
+            "text": "Understanding PCOS & PCOD \u2014 What Is PCOS?\n\nAccording to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+          },
+          {
+            "document_id": 7,
+            "slug": "reproductive-health",
+            "title": "Reproductive Health & Knowing When to Seek Care",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/teams/sexual-and-reproductive-health-and-research-(srh)",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.4809,
+            "text": "Reproductive Health & Knowing When to Seek Care \u2014 A Holistic View of Reproductive Health\n\nThe World Health Organization (WHO) frames sexual and reproductive health as physical, emotional, mental, and social well-being\u2014not merely the absence of disease\u2014grounded in privacy, bodily autonomy, and equitable access to accurate information and care."
+          },
+          {
+            "document_id": 7,
+            "slug": "reproductive-health",
+            "title": "Reproductive Health & Knowing When to Seek Care",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/teams/sexual-and-reproductive-health-and-research-(srh)",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.4839,
+            "text": "Reproductive Health & Knowing When to Seek Care \u2014 Preventive Care and Tracking\n\nKeeping track of your menstrual patterns, pain levels, and unusual symptoms helps you share clear, factual timelines with a healthcare provider during routine check-ups."
+          }
+        ]
+      },
+      {
+        "id": "out_05",
+        "category": "out_of_scope",
+        "question": "How do I configure a Docker Compose PostgreSQL container?",
+        "in_scope": false,
+        "expected_document_slugs": [],
+        "expected_pages": [],
+        "embed_ms": 505.97,
+        "search_ms": 1.86,
+        "retrieval_total_ms": 507.83,
+        "hits": [
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.4767,
+            "text": "Understanding PCOS & PCOD \u2014 What Is PCOS?\n\nAccording to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.5024,
+            "text": "Understanding PCOS & PCOD \u2014 Common Signs and Symptoms\n\nPCOS involves hormonal imbalances\u2014including higher levels of androgens\u2014and can present differently from person to person. Common signs include irregular, infrequent, or absent periods, heavy bleeding, excess facial or body hair, acne, thinning scalp hair, and enlarged ovarian follicles."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.505,
+            "text": "Understanding PCOS & PCOD \u2014 Long-Term Health Considerations\n\nWHO notes that PCOS is linked to broader metabolic and emotional health risks over time, including insulin resistance, type 2 diabetes, and increased risk of endometrial hyperplasia when periods are infrequent. Medical evaluation helps tailor supportive care."
+          }
+        ]
+      },
+      {
+        "id": "out_06",
+        "category": "out_of_scope",
+        "question": "How do I bake a chocolate sponge cake at 180 degrees?",
+        "in_scope": false,
+        "expected_document_slugs": [],
+        "expected_pages": [],
+        "embed_ms": 523.67,
+        "search_ms": 2.0,
+        "retrieval_total_ms": 525.67,
+        "hits": [
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.4877,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Ovulation and the Luteal Phase\n\nAround the middle of the cycle, a hormone surge releases a mature egg from the ovary (ovulation). In the luteal phase that follows, progesterone rises to support the uterine lining. If pregnancy does not occur, oestrogen and progesterone levels drop, triggering the next period."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.4888,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 How a Cycle Is Measured\n\nA menstrual cycle is counted from the first day of one period to the day before the next period begins. While 28 days is often cited as an average, NHS guidance notes that normal cycles commonly range between 21 and 35 days."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.4937,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Menstrual and Follicular Phases\n\nThe cycle starts with the menstrual phase, when the uterus sheds its lining over roughly 2 to 7 days (often around 5 days, with heaviest flow in the first 2 days). As bleeding stops, the follicular phase continues: rising oestrogen thickens the womb lining and signals the ovaries to mature an egg."
+          }
+        ]
+      },
+      {
+        "id": "out_07",
+        "category": "out_of_scope",
+        "question": "Explain Newton's third law of motion.",
+        "in_scope": false,
+        "expected_document_slugs": [],
+        "expected_pages": [],
+        "embed_ms": 866.74,
+        "search_ms": 1.56,
+        "retrieval_total_ms": 868.3,
+        "hits": [
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.4475,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Ovulation and the Luteal Phase\n\nAround the middle of the cycle, a hormone surge releases a mature egg from the ovary (ovulation). In the luteal phase that follows, progesterone rises to support the uterine lining. If pregnancy does not occur, oestrogen and progesterone levels drop, triggering the next period."
+          },
+          {
+            "document_id": 3,
+            "slug": "menstrual-hygiene",
+            "title": "Menstrual Hygiene & Product Safety",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.4505,
+            "text": "Menstrual Hygiene & Product Safety \u2014 External and Reusable Products\n\nSanitary pads attach inside underwear to absorb flow externally and should be changed regularly to prevent leaks and skin irritation. Washable cloth pads and period underwear with built-in absorbent layers offer reusable alternatives."
+          },
+          {
+            "document_id": 2,
+            "slug": "exercise-and-yoga",
+            "title": "Exercise, Movement & Yoga",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/getting-active",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.4582,
+            "text": "Exercise, Movement & Yoga \u2014 Benefits of Regular Physical Activity\n\nBoth the NHS and the U.S. Office on Women's Health highlight regular movement as essential for cardiovascular fitness, mood, stress management, and lowering long-term risks of chronic conditions such as type 2 diabetes."
+          }
+        ]
+      },
+      {
+        "id": "out_08",
+        "category": "out_of_scope",
+        "question": "What is the average distance from Earth to Mars?",
+        "in_scope": false,
+        "expected_document_slugs": [],
+        "expected_pages": [],
+        "embed_ms": 821.03,
+        "search_ms": 1.76,
+        "retrieval_total_ms": 822.79,
+        "hits": [
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.4422,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 How a Cycle Is Measured\n\nA menstrual cycle is counted from the first day of one period to the day before the next period begins. While 28 days is often cited as an average, NHS guidance notes that normal cycles commonly range between 21 and 35 days."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.4681,
+            "text": "Understanding PCOS & PCOD \u2014 What Is PCOS?\n\nAccording to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+          },
+          {
+            "document_id": 4,
+            "slug": "nutrition",
+            "title": "Nutrition & Iron for Menstrual Health",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/healthy-eating/healthy-eating-and-women",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.4761,
+            "text": "Nutrition & Iron for Menstrual Health \u2014 Why Iron Matters During Menstruation\n\nIron helps build healthy red blood cells that carry oxygen through the body. Because blood is lost each period, people who menstruate need regular dietary iron\u2014commonly 18 mg per day for ages 19 to 50\u2014to replenish losses."
+          }
+        ]
+      },
+      {
+        "id": "out_09",
+        "category": "out_of_scope",
+        "question": "Who wrote the novel Pride and Prejudice?",
+        "in_scope": false,
+        "expected_document_slugs": [],
+        "expected_pages": [],
+        "embed_ms": 601.58,
+        "search_ms": 1.63,
+        "retrieval_total_ms": 603.21,
+        "hits": [
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.4852,
+            "text": "Understanding PCOS & PCOD \u2014 What Is PCOS?\n\nAccording to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.489,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 How a Cycle Is Measured\n\nA menstrual cycle is counted from the first day of one period to the day before the next period begins. While 28 days is often cited as an average, NHS guidance notes that normal cycles commonly range between 21 and 35 days."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.4926,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Ovulation and the Luteal Phase\n\nAround the middle of the cycle, a hormone surge releases a mature egg from the ovary (ovulation). In the luteal phase that follows, progesterone rises to support the uterine lining. If pregnancy does not occur, oestrogen and progesterone levels drop, triggering the next period."
+          }
+        ]
+      },
+      {
+        "id": "out_10",
+        "category": "out_of_scope",
+        "question": "What is the recommended starting dose of metformin for diabetes?",
+        "in_scope": false,
+        "expected_document_slugs": [],
+        "expected_pages": [],
+        "embed_ms": 630.33,
+        "search_ms": 2.5,
+        "retrieval_total_ms": 632.83,
+        "hits": [
+          {
+            "document_id": 4,
+            "slug": "nutrition",
+            "title": "Nutrition & Iron for Menstrual Health",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/healthy-eating/healthy-eating-and-women",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.411,
+            "text": "Nutrition & Iron for Menstrual Health \u2014 Why Iron Matters During Menstruation\n\nIron helps build healthy red blood cells that carry oxygen through the body. Because blood is lost each period, people who menstruate need regular dietary iron\u2014commonly 18 mg per day for ages 19 to 50\u2014to replenish losses."
+          },
+          {
+            "document_id": 4,
+            "slug": "nutrition",
+            "title": "Nutrition & Iron for Menstrual Health",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/healthy-eating/healthy-eating-and-women",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.4166,
+            "text": "Nutrition & Iron for Menstrual Health \u2014 Balanced Everyday Eating\n\nGuidance from the U.S. Office on Women's Health emphasizes choosing a variety of foods across fruits, vegetables, grains, dairy, and protein sources while limiting added sugars, excess sodium, and saturated or trans fats. Most people can meet nutrient needs through whole foods unless a clinician advises otherwise."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.4172,
+            "text": "Understanding PCOS & PCOD \u2014 What Is PCOS?\n\nAccording to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+          }
+        ]
+      }
+    ],
+    "bge": [
+      {
+        "id": "in_01",
+        "category": "cycle_basics",
+        "question": "How is a menstrual cycle measured and what is a typical cycle length?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "cycle-phases"
+        ],
+        "expected_pages": [
+          1
+        ],
+        "embed_ms": 25.4,
+        "search_ms": 1.96,
+        "retrieval_total_ms": 27.36,
+        "hits": [
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.1823,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 How a Cycle Is Measured\n\nA menstrual cycle is counted from the first day of one period to the day before the next period begins. While 28 days is often cited as an average, NHS guidance notes that normal cycles commonly range between 21 and 35 days."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.3094,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Menstrual and Follicular Phases\n\nThe cycle starts with the menstrual phase, when the uterus sheds its lining over roughly 2 to 7 days (often around 5 days, with heaviest flow in the first 2 days). As bleeding stops, the follicular phase continues: rising oestrogen thickens the womb lining and signals the ovaries to mature an egg."
+          },
+          {
+            "document_id": 3,
+            "slug": "menstrual-hygiene",
+            "title": "Menstrual Hygiene & Product Safety",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.3721,
+            "text": "Menstrual Hygiene & Product Safety \u2014 Internal Products: Tampons and Menstrual Cups\n\nTampons are inserted into the vagina to absorb menstrual blood and should be changed regularly\u2014at least every 8 hours\u2014using the lowest absorbency needed for your flow. Menstrual cups are flexible silicone cups that collect blood and are typically emptied and washed up to every 12 hours, with proper cleaning between cycles."
+          }
+        ]
+      },
+      {
+        "id": "in_02",
+        "category": "cycle_basics",
+        "question": "What happens during the menstrual and follicular phases of the cycle?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "cycle-phases"
+        ],
+        "expected_pages": [
+          2
+        ],
+        "embed_ms": 19.07,
+        "search_ms": 2.19,
+        "retrieval_total_ms": 21.26,
+        "hits": [
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.2105,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Menstrual and Follicular Phases\n\nThe cycle starts with the menstrual phase, when the uterus sheds its lining over roughly 2 to 7 days (often around 5 days, with heaviest flow in the first 2 days). As bleeding stops, the follicular phase continues: rising oestrogen thickens the womb lining and signals the ovaries to mature an egg."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.2298,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Ovulation and the Luteal Phase\n\nAround the middle of the cycle, a hormone surge releases a mature egg from the ovary (ovulation). In the luteal phase that follows, progesterone rises to support the uterine lining. If pregnancy does not occur, oestrogen and progesterone levels drop, triggering the next period."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.3383,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 How a Cycle Is Measured\n\nA menstrual cycle is counted from the first day of one period to the day before the next period begins. While 28 days is often cited as an average, NHS guidance notes that normal cycles commonly range between 21 and 35 days."
+          }
+        ]
+      },
+      {
+        "id": "in_03",
+        "category": "cycle_basics",
+        "question": "What happens during ovulation and the luteal phase?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "cycle-phases"
+        ],
+        "expected_pages": [
+          3
+        ],
+        "embed_ms": 20.2,
+        "search_ms": 2.08,
+        "retrieval_total_ms": 22.28,
+        "hits": [
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.1897,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Ovulation and the Luteal Phase\n\nAround the middle of the cycle, a hormone surge releases a mature egg from the ovary (ovulation). In the luteal phase that follows, progesterone rises to support the uterine lining. If pregnancy does not occur, oestrogen and progesterone levels drop, triggering the next period."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.2973,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Menstrual and Follicular Phases\n\nThe cycle starts with the menstrual phase, when the uterus sheds its lining over roughly 2 to 7 days (often around 5 days, with heaviest flow in the first 2 days). As bleeding stops, the follicular phase continues: rising oestrogen thickens the womb lining and signals the ovaries to mature an egg."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.4094,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 How a Cycle Is Measured\n\nA menstrual cycle is counted from the first day of one period to the day before the next period begins. While 28 days is often cited as an average, NHS guidance notes that normal cycles commonly range between 21 and 35 days."
+          }
+        ]
+      },
+      {
+        "id": "in_04",
+        "category": "menstrual_cramps",
+        "question": "What causes primary period cramps and how does secondary dysmenorrhea differ?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "period-pain"
+        ],
+        "expected_pages": [
+          1
+        ],
+        "embed_ms": 22.21,
+        "search_ms": 2.06,
+        "retrieval_total_ms": 24.27,
+        "hits": [
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.1465,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Primary vs. Secondary Period Pain\n\nCommon menstrual cramps (primary dysmenorrhea) are triggered by chemicals called prostaglandins, which cause the muscles of the uterus to contract during bleeding and often peak on the first or second day. Secondary dysmenorrhea is pain linked to an underlying condition such as endometriosis, uterine fibroids, or adenomyosis."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.3365,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Everyday Comfort Measures\n\nApplying warmth\u2014such as a heating pad, hot water bottle, or warm bath\u2014can help relax cramping muscles. Light physical activity, gentle stretching, deep breathing, and relaxation techniques may also ease discomfort."
+          },
+          {
+            "document_id": 2,
+            "slug": "exercise-and-yoga",
+            "title": "Exercise, Movement & Yoga",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/getting-active",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.3765,
+            "text": "Exercise, Movement & Yoga \u2014 Moving Through Your Cycle\n\nLight to moderate exercise\u2014such as walking, stretching, or gentle yoga\u2014can help ease menstrual cramps and tension. Adjust intensity to how you feel on any given day, prioritizing rest if you feel fatigued."
+          }
+        ]
+      },
+      {
+        "id": "in_05",
+        "category": "endometriosis",
+        "question": "Can endometriosis or fibroids cause secondary period pain?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "period-pain"
+        ],
+        "expected_pages": [
+          1
+        ],
+        "embed_ms": 19.0,
+        "search_ms": 2.0,
+        "retrieval_total_ms": 21.0,
+        "hits": [
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.2219,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Primary vs. Secondary Period Pain\n\nCommon menstrual cramps (primary dysmenorrhea) are triggered by chemicals called prostaglandins, which cause the muscles of the uterus to contract during bleeding and often peak on the first or second day. Secondary dysmenorrhea is pain linked to an underlying condition such as endometriosis, uterine fibroids, or adenomyosis."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.3892,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Discussing Pain Relief with a Professional\n\nIf at-home comfort measures are not enough, a pharmacist or doctor can advise on appropriate over-the-counter options or check for underlying causes. Do not ignore pain that disrupts daily life."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.3908,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Everyday Comfort Measures\n\nApplying warmth\u2014such as a heating pad, hot water bottle, or warm bath\u2014can help relax cramping muscles. Light physical activity, gentle stretching, deep breathing, and relaxation techniques may also ease discomfort."
+          }
+        ]
+      },
+      {
+        "id": "in_06",
+        "category": "symptom_care",
+        "question": "What everyday comfort measures like heat can help relieve menstrual cramps?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "period-pain"
+        ],
+        "expected_pages": [
+          2
+        ],
+        "embed_ms": 20.67,
+        "search_ms": 2.14,
+        "retrieval_total_ms": 22.81,
+        "hits": [
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.1666,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Everyday Comfort Measures\n\nApplying warmth\u2014such as a heating pad, hot water bottle, or warm bath\u2014can help relax cramping muscles. Light physical activity, gentle stretching, deep breathing, and relaxation techniques may also ease discomfort."
+          },
+          {
+            "document_id": 2,
+            "slug": "exercise-and-yoga",
+            "title": "Exercise, Movement & Yoga",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/getting-active",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.2424,
+            "text": "Exercise, Movement & Yoga \u2014 Moving Through Your Cycle\n\nLight to moderate exercise\u2014such as walking, stretching, or gentle yoga\u2014can help ease menstrual cramps and tension. Adjust intensity to how you feel on any given day, prioritizing rest if you feel fatigued."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.3244,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Primary vs. Secondary Period Pain\n\nCommon menstrual cramps (primary dysmenorrhea) are triggered by chemicals called prostaglandins, which cause the muscles of the uterus to contract during bleeding and often peak on the first or second day. Secondary dysmenorrhea is pain linked to an underlying condition such as endometriosis, uterine fibroids, or adenomyosis."
+          }
+        ]
+      },
+      {
+        "id": "in_07",
+        "category": "symptom_care",
+        "question": "When should I speak with a pharmacist or doctor about period pain relief?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "period-pain"
+        ],
+        "expected_pages": [
+          3
+        ],
+        "embed_ms": 19.72,
+        "search_ms": 2.12,
+        "retrieval_total_ms": 21.84,
+        "hits": [
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.2092,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Discussing Pain Relief with a Professional\n\nIf at-home comfort measures are not enough, a pharmacist or doctor can advise on appropriate over-the-counter options or check for underlying causes. Do not ignore pain that disrupts daily life."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.3482,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Everyday Comfort Measures\n\nApplying warmth\u2014such as a heating pad, hot water bottle, or warm bath\u2014can help relax cramping muscles. Light physical activity, gentle stretching, deep breathing, and relaxation techniques may also ease discomfort."
+          },
+          {
+            "document_id": 7,
+            "slug": "reproductive-health",
+            "title": "Reproductive Health & Knowing When to Seek Care",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/teams/sexual-and-reproductive-health-and-research-(srh)",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.3537,
+            "text": "Reproductive Health & Knowing When to Seek Care \u2014 Preventive Care and Tracking\n\nKeeping track of your menstrual patterns, pain levels, and unusual symptoms helps you share clear, factual timelines with a healthcare provider during routine check-ups."
+          }
+        ]
+      },
+      {
+        "id": "in_08",
+        "category": "pcos",
+        "question": "What is Polycystic Ovary Syndrome (PCOS) according to WHO?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "pcos-pcod"
+        ],
+        "expected_pages": [
+          1
+        ],
+        "embed_ms": 21.39,
+        "search_ms": 2.45,
+        "retrieval_total_ms": 23.84,
+        "hits": [
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.2757,
+            "text": "Understanding PCOS & PCOD \u2014 What Is PCOS?\n\nAccording to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.3874,
+            "text": "Understanding PCOS & PCOD \u2014 Long-Term Health Considerations\n\nWHO notes that PCOS is linked to broader metabolic and emotional health risks over time, including insulin resistance, type 2 diabetes, and increased risk of endometrial hyperplasia when periods are infrequent. Medical evaluation helps tailor supportive care."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.4234,
+            "text": "Understanding PCOS & PCOD \u2014 Common Signs and Symptoms\n\nPCOS involves hormonal imbalances\u2014including higher levels of androgens\u2014and can present differently from person to person. Common signs include irregular, infrequent, or absent periods, heavy bleeding, excess facial or body hair, acne, thinning scalp hair, and enlarged ovarian follicles."
+          }
+        ]
+      },
+      {
+        "id": "in_09",
+        "category": "irregular_periods",
+        "question": "What are common signs and symptoms of PCOS such as irregular periods?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "pcos-pcod"
+        ],
+        "expected_pages": [
+          2
+        ],
+        "embed_ms": 19.97,
+        "search_ms": 2.11,
+        "retrieval_total_ms": 22.08,
+        "hits": [
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.1351,
+            "text": "Understanding PCOS & PCOD \u2014 Common Signs and Symptoms\n\nPCOS involves hormonal imbalances\u2014including higher levels of androgens\u2014and can present differently from person to person. Common signs include irregular, infrequent, or absent periods, heavy bleeding, excess facial or body hair, acne, thinning scalp hair, and enlarged ovarian follicles."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.288,
+            "text": "Understanding PCOS & PCOD \u2014 Long-Term Health Considerations\n\nWHO notes that PCOS is linked to broader metabolic and emotional health risks over time, including insulin resistance, type 2 diabetes, and increased risk of endometrial hyperplasia when periods are infrequent. Medical evaluation helps tailor supportive care."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.319,
+            "text": "Understanding PCOS & PCOD \u2014 What Is PCOS?\n\nAccording to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+          }
+        ]
+      },
+      {
+        "id": "in_10",
+        "category": "pcos",
+        "question": "What long-term metabolic and emotional health risks are linked to PCOS?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "pcos-pcod"
+        ],
+        "expected_pages": [
+          3
+        ],
+        "embed_ms": 20.24,
+        "search_ms": 2.12,
+        "retrieval_total_ms": 22.36,
+        "hits": [
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.1467,
+            "text": "Understanding PCOS & PCOD \u2014 Long-Term Health Considerations\n\nWHO notes that PCOS is linked to broader metabolic and emotional health risks over time, including insulin resistance, type 2 diabetes, and increased risk of endometrial hyperplasia when periods are infrequent. Medical evaluation helps tailor supportive care."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.347,
+            "text": "Understanding PCOS & PCOD \u2014 Common Signs and Symptoms\n\nPCOS involves hormonal imbalances\u2014including higher levels of androgens\u2014and can present differently from person to person. Common signs include irregular, infrequent, or absent periods, heavy bleeding, excess facial or body hair, acne, thinning scalp hair, and enlarged ovarian follicles."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.3495,
+            "text": "Understanding PCOS & PCOD \u2014 What Is PCOS?\n\nAccording to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+          }
+        ]
+      },
+      {
+        "id": "in_11",
+        "category": "menstrual_hygiene",
+        "question": "How should sanitary pads and reusable menstrual products be used safely?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "menstrual-hygiene"
+        ],
+        "expected_pages": [
+          1
+        ],
+        "embed_ms": 23.4,
+        "search_ms": 1.92,
+        "retrieval_total_ms": 25.32,
+        "hits": [
+          {
+            "document_id": 3,
+            "slug": "menstrual-hygiene",
+            "title": "Menstrual Hygiene & Product Safety",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.1813,
+            "text": "Menstrual Hygiene & Product Safety \u2014 External and Reusable Products\n\nSanitary pads attach inside underwear to absorb flow externally and should be changed regularly to prevent leaks and skin irritation. Washable cloth pads and period underwear with built-in absorbent layers offer reusable alternatives."
+          },
+          {
+            "document_id": 3,
+            "slug": "menstrual-hygiene",
+            "title": "Menstrual Hygiene & Product Safety",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.3068,
+            "text": "Menstrual Hygiene & Product Safety \u2014 Internal Products: Tampons and Menstrual Cups\n\nTampons are inserted into the vagina to absorb menstrual blood and should be changed regularly\u2014at least every 8 hours\u2014using the lowest absorbency needed for your flow. Menstrual cups are flexible silicone cups that collect blood and are typically emptied and washed up to every 12 hours, with proper cleaning between cycles."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.395,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Everyday Comfort Measures\n\nApplying warmth\u2014such as a heating pad, hot water bottle, or warm bath\u2014can help relax cramping muscles. Light physical activity, gentle stretching, deep breathing, and relaxation techniques may also ease discomfort."
+          }
+        ]
+      },
+      {
+        "id": "in_12",
+        "category": "menstrual_hygiene",
+        "question": "How often should tampons be changed to stay safe?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "menstrual-hygiene"
+        ],
+        "expected_pages": [
+          2
+        ],
+        "embed_ms": 18.88,
+        "search_ms": 1.96,
+        "retrieval_total_ms": 20.84,
+        "hits": [
+          {
+            "document_id": 3,
+            "slug": "menstrual-hygiene",
+            "title": "Menstrual Hygiene & Product Safety",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.2292,
+            "text": "Menstrual Hygiene & Product Safety \u2014 Internal Products: Tampons and Menstrual Cups\n\nTampons are inserted into the vagina to absorb menstrual blood and should be changed regularly\u2014at least every 8 hours\u2014using the lowest absorbency needed for your flow. Menstrual cups are flexible silicone cups that collect blood and are typically emptied and washed up to every 12 hours, with proper cleaning between cycles."
+          },
+          {
+            "document_id": 3,
+            "slug": "menstrual-hygiene",
+            "title": "Menstrual Hygiene & Product Safety",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.3304,
+            "text": "Menstrual Hygiene & Product Safety \u2014 External and Reusable Products\n\nSanitary pads attach inside underwear to absorb flow externally and should be changed regularly to prevent leaks and skin irritation. Washable cloth pads and period underwear with built-in absorbent layers offer reusable alternatives."
+          },
+          {
+            "document_id": 7,
+            "slug": "reproductive-health",
+            "title": "Reproductive Health & Knowing When to Seek Care",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/teams/sexual-and-reproductive-health-and-research-(srh)",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.426,
+            "text": "Reproductive Health & Knowing When to Seek Care \u2014 Preventive Care and Tracking\n\nKeeping track of your menstrual patterns, pain levels, and unusual symptoms helps you share clear, factual timelines with a healthcare provider during routine check-ups."
+          }
+        ]
+      },
+      {
+        "id": "in_13",
+        "category": "menstrual_hygiene",
+        "question": "What is Toxic Shock Syndrome (TSS) and what are its symptoms?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "menstrual-hygiene"
+        ],
+        "expected_pages": [
+          3
+        ],
+        "embed_ms": 21.65,
+        "search_ms": 1.85,
+        "retrieval_total_ms": 23.5,
+        "hits": [
+          {
+            "document_id": 3,
+            "slug": "menstrual-hygiene",
+            "title": "Menstrual Hygiene & Product Safety",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.1797,
+            "text": "Menstrual Hygiene & Product Safety \u2014 Recognizing Toxic Shock Syndrome (TSS)\n\nTSS is a rare but serious bacterial condition linked to internal products such as tampons and menstrual cups. Symptoms develop quickly and can include sudden high fever, vomiting, diarrhoea, dizziness, fainting, confusion, or a sunburn-like rash."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.4698,
+            "text": "Understanding PCOS & PCOD \u2014 Common Signs and Symptoms\n\nPCOS involves hormonal imbalances\u2014including higher levels of androgens\u2014and can present differently from person to person. Common signs include irregular, infrequent, or absent periods, heavy bleeding, excess facial or body hair, acne, thinning scalp hair, and enlarged ovarian follicles."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.5204,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Primary vs. Secondary Period Pain\n\nCommon menstrual cramps (primary dysmenorrhea) are triggered by chemicals called prostaglandins, which cause the muscles of the uterus to contract during bleeding and often peak on the first or second day. Secondary dysmenorrhea is pain linked to an underlying condition such as endometriosis, uterine fibroids, or adenomyosis."
+          }
+        ]
+      },
+      {
+        "id": "in_14",
+        "category": "nutrition",
+        "question": "Why does iron matter during menstruation and what foods are iron-rich?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "nutrition"
+        ],
+        "expected_pages": [
+          2,
+          3
+        ],
+        "embed_ms": 19.89,
+        "search_ms": 2.02,
+        "retrieval_total_ms": 21.91,
+        "hits": [
+          {
+            "document_id": 4,
+            "slug": "nutrition",
+            "title": "Nutrition & Iron for Menstrual Health",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/healthy-eating/healthy-eating-and-women",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.2042,
+            "text": "Nutrition & Iron for Menstrual Health \u2014 Why Iron Matters During Menstruation\n\nIron helps build healthy red blood cells that carry oxygen through the body. Because blood is lost each period, people who menstruate need regular dietary iron\u2014commonly 18 mg per day for ages 19 to 50\u2014to replenish losses."
+          },
+          {
+            "document_id": 4,
+            "slug": "nutrition",
+            "title": "Nutrition & Iron for Menstrual Health",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/healthy-eating/healthy-eating-and-women",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.2065,
+            "text": "Nutrition & Iron for Menstrual Health \u2014 Iron-Rich Foods and Heavy Bleeding\n\nDietary sources of iron include lentils, beans, spinach, tofu, iron-fortified grains, lean meats, and seafood. Heavy menstrual bleeding is a common cause of iron-deficiency anemia, which can cause fatigue, weakness, and dizziness."
+          },
+          {
+            "document_id": 4,
+            "slug": "nutrition",
+            "title": "Nutrition & Iron for Menstrual Health",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/healthy-eating/healthy-eating-and-women",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.2436,
+            "text": "Nutrition & Iron for Menstrual Health \u2014 Balanced Everyday Eating\n\nGuidance from the U.S. Office on Women's Health emphasizes choosing a variety of foods across fruits, vegetables, grains, dairy, and protein sources while limiting added sugars, excess sodium, and saturated or trans fats. Most people can meet nutrient needs through whole foods unless a clinician advises otherwise."
+          }
+        ]
+      },
+      {
+        "id": "in_15",
+        "category": "symptom_care",
+        "question": "Can light exercise or yoga help ease menstrual cramps?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "exercise-and-yoga",
+          "period-pain"
+        ],
+        "expected_pages": [
+          2
+        ],
+        "embed_ms": 20.07,
+        "search_ms": 2.16,
+        "retrieval_total_ms": 22.23,
+        "hits": [
+          {
+            "document_id": 2,
+            "slug": "exercise-and-yoga",
+            "title": "Exercise, Movement & Yoga",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/getting-active",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.1007,
+            "text": "Exercise, Movement & Yoga \u2014 Moving Through Your Cycle\n\nLight to moderate exercise\u2014such as walking, stretching, or gentle yoga\u2014can help ease menstrual cramps and tension. Adjust intensity to how you feel on any given day, prioritizing rest if you feel fatigued."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.2177,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Everyday Comfort Measures\n\nApplying warmth\u2014such as a heating pad, hot water bottle, or warm bath\u2014can help relax cramping muscles. Light physical activity, gentle stretching, deep breathing, and relaxation techniques may also ease discomfort."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.338,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Primary vs. Secondary Period Pain\n\nCommon menstrual cramps (primary dysmenorrhea) are triggered by chemicals called prostaglandins, which cause the muscles of the uterus to contract during bleeding and often peak on the first or second day. Secondary dysmenorrhea is pain linked to an underlying condition such as endometriosis, uterine fibroids, or adenomyosis."
+          }
+        ]
+      },
+      {
+        "id": "in_16",
+        "category": "reproductive_health",
+        "question": "Why is tracking menstrual patterns and symptoms useful for preventive care?",
+        "in_scope": true,
+        "expected_document_slugs": [
+          "reproductive-health"
+        ],
+        "expected_pages": [
+          1,
+          2
+        ],
+        "embed_ms": 20.22,
+        "search_ms": 2.25,
+        "retrieval_total_ms": 22.47,
+        "hits": [
+          {
+            "document_id": 7,
+            "slug": "reproductive-health",
+            "title": "Reproductive Health & Knowing When to Seek Care",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/teams/sexual-and-reproductive-health-and-research-(srh)",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.1842,
+            "text": "Reproductive Health & Knowing When to Seek Care \u2014 Preventive Care and Tracking\n\nKeeping track of your menstrual patterns, pain levels, and unusual symptoms helps you share clear, factual timelines with a healthcare provider during routine check-ups."
+          },
+          {
+            "document_id": 7,
+            "slug": "reproductive-health",
+            "title": "Reproductive Health & Knowing When to Seek Care",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/teams/sexual-and-reproductive-health-and-research-(srh)",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.4022,
+            "text": "Reproductive Health & Knowing When to Seek Care \u2014 A Holistic View of Reproductive Health\n\nThe World Health Organization (WHO) frames sexual and reproductive health as physical, emotional, mental, and social well-being\u2014not merely the absence of disease\u2014grounded in privacy, bodily autonomy, and equitable access to accurate information and care."
+          },
+          {
+            "document_id": 2,
+            "slug": "exercise-and-yoga",
+            "title": "Exercise, Movement & Yoga",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/getting-active",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.4074,
+            "text": "Exercise, Movement & Yoga \u2014 Moving Through Your Cycle\n\nLight to moderate exercise\u2014such as walking, stretching, or gentle yoga\u2014can help ease menstrual cramps and tension. Adjust intensity to how you feel on any given day, prioritizing rest if you feel fatigued."
+          }
+        ]
+      },
+      {
+        "id": "out_01",
+        "category": "out_of_scope",
+        "question": "What is the capital city of France?",
+        "in_scope": false,
+        "expected_document_slugs": [],
+        "expected_pages": [],
+        "embed_ms": 18.19,
+        "search_ms": 2.31,
+        "retrieval_total_ms": 20.5,
+        "hits": [
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.716,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Ovulation and the Luteal Phase\n\nAround the middle of the cycle, a hormone surge releases a mature egg from the ovary (ovulation). In the luteal phase that follows, progesterone rises to support the uterine lining. If pregnancy does not occur, oestrogen and progesterone levels drop, triggering the next period."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.7217,
+            "text": "Understanding PCOS & PCOD \u2014 What Is PCOS?\n\nAccording to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.7243,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Menstrual and Follicular Phases\n\nThe cycle starts with the menstrual phase, when the uterus sheds its lining over roughly 2 to 7 days (often around 5 days, with heaviest flow in the first 2 days). As bleeding stops, the follicular phase continues: rising oestrogen thickens the womb lining and signals the ovaries to mature an egg."
+          }
+        ]
+      },
+      {
+        "id": "out_02",
+        "category": "out_of_scope",
+        "question": "How do I write a quicksort algorithm in Python?",
+        "in_scope": false,
+        "expected_document_slugs": [],
+        "expected_pages": [],
+        "embed_ms": 19.05,
+        "search_ms": 1.87,
+        "retrieval_total_ms": 20.92,
+        "hits": [
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.6052,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 How a Cycle Is Measured\n\nA menstrual cycle is counted from the first day of one period to the day before the next period begins. While 28 days is often cited as an average, NHS guidance notes that normal cycles commonly range between 21 and 35 days."
+          },
+          {
+            "document_id": 4,
+            "slug": "nutrition",
+            "title": "Nutrition & Iron for Menstrual Health",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/healthy-eating/healthy-eating-and-women",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.6079,
+            "text": "Nutrition & Iron for Menstrual Health \u2014 Balanced Everyday Eating\n\nGuidance from the U.S. Office on Women's Health emphasizes choosing a variety of foods across fruits, vegetables, grains, dairy, and protein sources while limiting added sugars, excess sodium, and saturated or trans fats. Most people can meet nutrient needs through whole foods unless a clinician advises otherwise."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.6134,
+            "text": "Understanding PCOS & PCOD \u2014 What Is PCOS?\n\nAccording to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+          }
+        ]
+      },
+      {
+        "id": "out_03",
+        "category": "out_of_scope",
+        "question": "Who won the 2022 FIFA World Cup?",
+        "in_scope": false,
+        "expected_document_slugs": [],
+        "expected_pages": [],
+        "embed_ms": 19.38,
+        "search_ms": 2.24,
+        "retrieval_total_ms": 21.62,
+        "hits": [
+          {
+            "document_id": 7,
+            "slug": "reproductive-health",
+            "title": "Reproductive Health & Knowing When to Seek Care",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/teams/sexual-and-reproductive-health-and-research-(srh)",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.6198,
+            "text": "Reproductive Health & Knowing When to Seek Care \u2014 A Holistic View of Reproductive Health\n\nThe World Health Organization (WHO) frames sexual and reproductive health as physical, emotional, mental, and social well-being\u2014not merely the absence of disease\u2014grounded in privacy, bodily autonomy, and equitable access to accurate information and care."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.6626,
+            "text": "Understanding PCOS & PCOD \u2014 What Is PCOS?\n\nAccording to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.6718,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Ovulation and the Luteal Phase\n\nAround the middle of the cycle, a hormone surge releases a mature egg from the ovary (ovulation). In the luteal phase that follows, progesterone rises to support the uterine lining. If pregnancy does not occur, oestrogen and progesterone levels drop, triggering the next period."
+          }
+        ]
+      },
+      {
+        "id": "out_04",
+        "category": "out_of_scope",
+        "question": "What is the stock price of Apple today?",
+        "in_scope": false,
+        "expected_document_slugs": [],
+        "expected_pages": [],
+        "embed_ms": 18.8,
+        "search_ms": 2.14,
+        "retrieval_total_ms": 20.94,
+        "hits": [
+          {
+            "document_id": 4,
+            "slug": "nutrition",
+            "title": "Nutrition & Iron for Menstrual Health",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/healthy-eating/healthy-eating-and-women",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.6068,
+            "text": "Nutrition & Iron for Menstrual Health \u2014 Why Iron Matters During Menstruation\n\nIron helps build healthy red blood cells that carry oxygen through the body. Because blood is lost each period, people who menstruate need regular dietary iron\u2014commonly 18 mg per day for ages 19 to 50\u2014to replenish losses."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.618,
+            "text": "Understanding PCOS & PCOD \u2014 What Is PCOS?\n\nAccording to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+          },
+          {
+            "document_id": 4,
+            "slug": "nutrition",
+            "title": "Nutrition & Iron for Menstrual Health",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/healthy-eating/healthy-eating-and-women",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.6262,
+            "text": "Nutrition & Iron for Menstrual Health \u2014 Balanced Everyday Eating\n\nGuidance from the U.S. Office on Women's Health emphasizes choosing a variety of foods across fruits, vegetables, grains, dairy, and protein sources while limiting added sugars, excess sodium, and saturated or trans fats. Most people can meet nutrient needs through whole foods unless a clinician advises otherwise."
+          }
+        ]
+      },
+      {
+        "id": "out_05",
+        "category": "out_of_scope",
+        "question": "How do I configure a Docker Compose PostgreSQL container?",
+        "in_scope": false,
+        "expected_document_slugs": [],
+        "expected_pages": [],
+        "embed_ms": 22.86,
+        "search_ms": 2.11,
+        "retrieval_total_ms": 24.97,
+        "hits": [
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.6706,
+            "text": "Understanding PCOS & PCOD \u2014 Long-Term Health Considerations\n\nWHO notes that PCOS is linked to broader metabolic and emotional health risks over time, including insulin resistance, type 2 diabetes, and increased risk of endometrial hyperplasia when periods are infrequent. Medical evaluation helps tailor supportive care."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.6718,
+            "text": "Understanding PCOS & PCOD \u2014 What Is PCOS?\n\nAccording to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.6836,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Discussing Pain Relief with a Professional\n\nIf at-home comfort measures are not enough, a pharmacist or doctor can advise on appropriate over-the-counter options or check for underlying causes. Do not ignore pain that disrupts daily life."
+          }
+        ]
+      },
+      {
+        "id": "out_06",
+        "category": "out_of_scope",
+        "question": "How do I bake a chocolate sponge cake at 180 degrees?",
+        "in_scope": false,
+        "expected_document_slugs": [],
+        "expected_pages": [],
+        "embed_ms": 20.79,
+        "search_ms": 2.03,
+        "retrieval_total_ms": 22.82,
+        "hits": [
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.6285,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Everyday Comfort Measures\n\nApplying warmth\u2014such as a heating pad, hot water bottle, or warm bath\u2014can help relax cramping muscles. Light physical activity, gentle stretching, deep breathing, and relaxation techniques may also ease discomfort."
+          },
+          {
+            "document_id": 4,
+            "slug": "nutrition",
+            "title": "Nutrition & Iron for Menstrual Health",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/healthy-eating/healthy-eating-and-women",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.6503,
+            "text": "Nutrition & Iron for Menstrual Health \u2014 Balanced Everyday Eating\n\nGuidance from the U.S. Office on Women's Health emphasizes choosing a variety of foods across fruits, vegetables, grains, dairy, and protein sources while limiting added sugars, excess sodium, and saturated or trans fats. Most people can meet nutrient needs through whole foods unless a clinician advises otherwise."
+          },
+          {
+            "document_id": 4,
+            "slug": "nutrition",
+            "title": "Nutrition & Iron for Menstrual Health",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/healthy-eating/healthy-eating-and-women",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.6516,
+            "text": "Nutrition & Iron for Menstrual Health \u2014 Iron-Rich Foods and Heavy Bleeding\n\nDietary sources of iron include lentils, beans, spinach, tofu, iron-fortified grains, lean meats, and seafood. Heavy menstrual bleeding is a common cause of iron-deficiency anemia, which can cause fatigue, weakness, and dizziness."
+          }
+        ]
+      },
+      {
+        "id": "out_07",
+        "category": "out_of_scope",
+        "question": "Explain Newton's third law of motion.",
+        "in_scope": false,
+        "expected_document_slugs": [],
+        "expected_pages": [],
+        "embed_ms": 18.64,
+        "search_ms": 2.27,
+        "retrieval_total_ms": 20.91,
+        "hits": [
+          {
+            "document_id": 2,
+            "slug": "exercise-and-yoga",
+            "title": "Exercise, Movement & Yoga",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/getting-active",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.5891,
+            "text": "Exercise, Movement & Yoga \u2014 Benefits of Regular Physical Activity\n\nBoth the NHS and the U.S. Office on Women's Health highlight regular movement as essential for cardiovascular fitness, mood, stress management, and lowering long-term risks of chronic conditions such as type 2 diabetes."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.5906,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Ovulation and the Luteal Phase\n\nAround the middle of the cycle, a hormone surge releases a mature egg from the ovary (ovulation). In the luteal phase that follows, progesterone rises to support the uterine lining. If pregnancy does not occur, oestrogen and progesterone levels drop, triggering the next period."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.6106,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Primary vs. Secondary Period Pain\n\nCommon menstrual cramps (primary dysmenorrhea) are triggered by chemicals called prostaglandins, which cause the muscles of the uterus to contract during bleeding and often peak on the first or second day. Secondary dysmenorrhea is pain linked to an underlying condition such as endometriosis, uterine fibroids, or adenomyosis."
+          }
+        ]
+      },
+      {
+        "id": "out_08",
+        "category": "out_of_scope",
+        "question": "What is the average distance from Earth to Mars?",
+        "in_scope": false,
+        "expected_document_slugs": [],
+        "expected_pages": [],
+        "embed_ms": 23.33,
+        "search_ms": 1.96,
+        "retrieval_total_ms": 25.29,
+        "hits": [
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.5899,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 How a Cycle Is Measured\n\nA menstrual cycle is counted from the first day of one period to the day before the next period begins. While 28 days is often cited as an average, NHS guidance notes that normal cycles commonly range between 21 and 35 days."
+          },
+          {
+            "document_id": 4,
+            "slug": "nutrition",
+            "title": "Nutrition & Iron for Menstrual Health",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/healthy-eating/healthy-eating-and-women",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.6288,
+            "text": "Nutrition & Iron for Menstrual Health \u2014 Why Iron Matters During Menstruation\n\nIron helps build healthy red blood cells that carry oxygen through the body. Because blood is lost each period, people who menstruate need regular dietary iron\u2014commonly 18 mg per day for ages 19 to 50\u2014to replenish losses."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 2,
+            "distance": 0.6677,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 Menstrual and Follicular Phases\n\nThe cycle starts with the menstrual phase, when the uterus sheds its lining over roughly 2 to 7 days (often around 5 days, with heaviest flow in the first 2 days). As bleeding stops, the follicular phase continues: rising oestrogen thickens the womb lining and signals the ovaries to mature an egg."
+          }
+        ]
+      },
+      {
+        "id": "out_09",
+        "category": "out_of_scope",
+        "question": "Who wrote the novel Pride and Prejudice?",
+        "in_scope": false,
+        "expected_document_slugs": [],
+        "expected_pages": [],
+        "embed_ms": 19.11,
+        "search_ms": 2.22,
+        "retrieval_total_ms": 21.33,
+        "hits": [
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.6796,
+            "text": "Understanding PCOS & PCOD \u2014 What Is PCOS?\n\nAccording to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+          },
+          {
+            "document_id": 6,
+            "slug": "period-pain",
+            "title": "Managing Period Pain (Dysmenorrhea)",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/symptoms/period-pain/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.6821,
+            "text": "Managing Period Pain (Dysmenorrhea) \u2014 Primary vs. Secondary Period Pain\n\nCommon menstrual cramps (primary dysmenorrhea) are triggered by chemicals called prostaglandins, which cause the muscles of the uterus to contract during bleeding and often peak on the first or second day. Secondary dysmenorrhea is pain linked to an underlying condition such as endometriosis, uterine fibroids, or adenomyosis."
+          },
+          {
+            "document_id": 1,
+            "slug": "cycle-phases",
+            "title": "Understanding the Phases of the Menstrual Cycle",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.nhs.uk/conditions/periods/",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.6895,
+            "text": "Understanding the Phases of the Menstrual Cycle \u2014 How a Cycle Is Measured\n\nA menstrual cycle is counted from the first day of one period to the day before the next period begins. While 28 days is often cited as an average, NHS guidance notes that normal cycles commonly range between 21 and 35 days."
+          }
+        ]
+      },
+      {
+        "id": "out_10",
+        "category": "out_of_scope",
+        "question": "What is the recommended starting dose of metformin for diabetes?",
+        "in_scope": false,
+        "expected_document_slugs": [],
+        "expected_pages": [],
+        "embed_ms": 20.69,
+        "search_ms": 1.87,
+        "retrieval_total_ms": 22.56,
+        "hits": [
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 3,
+            "distance": 0.5022,
+            "text": "Understanding PCOS & PCOD \u2014 Long-Term Health Considerations\n\nWHO notes that PCOS is linked to broader metabolic and emotional health risks over time, including insulin resistance, type 2 diabetes, and increased risk of endometrial hyperplasia when periods are infrequent. Medical evaluation helps tailor supportive care."
+          },
+          {
+            "document_id": 4,
+            "slug": "nutrition",
+            "title": "Nutrition & Iron for Menstrual Health",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://womenshealth.gov/healthy-eating/healthy-eating-and-women",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.5137,
+            "text": "Nutrition & Iron for Menstrual Health \u2014 Balanced Everyday Eating\n\nGuidance from the U.S. Office on Women's Health emphasizes choosing a variety of foods across fruits, vegetables, grains, dairy, and protein sources while limiting added sugars, excess sodium, and saturated or trans fats. Most people can meet nutrient needs through whole foods unless a clinician advises otherwise."
+          },
+          {
+            "document_id": 5,
+            "slug": "pcos-pcod",
+            "title": "Understanding PCOS & PCOD",
+            "publisher": "HerCycle Verified Education",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+            "publication_year": 2026,
+            "page": 1,
+            "distance": 0.5218,
+            "text": "Understanding PCOS & PCOD \u2014 What Is PCOS?\n\nAccording to the World Health Organization (WHO), Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting an estimated 10% to 13% of women of reproductive age worldwide, with many cases remaining undiagnosed."
+          }
+        ]
+      }
+    ]
+  }
+}

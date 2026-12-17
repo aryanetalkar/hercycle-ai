@@ -21,7 +21,7 @@ export async function sendChatMessageRequest(sessionId, content) {
     await apiClient.post(
       `/chat/sessions/${sessionId}/messages`,
       { content },
-      { timeout: 30000 }
+      { timeout: 90000 }
     )
   ).data;
 }

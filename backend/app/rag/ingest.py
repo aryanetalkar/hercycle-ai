@@ -11,7 +11,7 @@ from app.models.document import KnowledgeDocument
 from app.rag.chunk import chunk_pages
 from app.rag.clean import clean_pages
 from app.rag.extract import PdfExtractionError, extract_pdf_pages
-from app.services.rag_service import index_document_chunks
+from app.services.rag_service import chunk_pages_for_settings, index_document_chunks
 
 MAX_PDF_BYTES = 20 * 1024 * 1024  # 20 MB
 
@@ -66,7 +66,11 @@ def ingest_pdf_upload(
     try:
         pages = extract_pdf_pages(dest_path)
         cleaned = clean_pages(pages)
-        chunks = chunk_pages(cleaned)
+        if rag_settings is not None:
+            emb = vector_store.embeddings if vector_store is not None else None
+            chunks = chunk_pages_for_settings(cleaned, rag_settings, embeddings=emb)
+        else:
+            chunks = chunk_pages(cleaned)
         if not chunks:
             raise PdfExtractionError("scanned PDF, no extractable text")
     except PdfExtractionError as exc:

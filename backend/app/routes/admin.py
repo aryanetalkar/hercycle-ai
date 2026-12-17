@@ -10,7 +10,10 @@ from app.models.document import KnowledgeDocument
 from app.rag.embeddings import EmbeddingError
 from app.rag.generate import GenerationError
 from app.rag.ingest import IngestValidationError, ingest_pdf_upload
-from app.rag.vector_store import MedicalVectorStore, VectorStoreError
+from app.rag.vector_store import (
+    VectorStoreError,
+    delete_document_from_all_collections,
+)
 from app.services.rag_service import (
     answer_general_question,
     get_rag_settings,
@@ -121,8 +124,7 @@ def delete_document(doc_id: int) -> tuple[Response, int]:
 
     settings = get_rag_settings(current_app.config)
     try:
-        store = MedicalVectorStore(chroma_dir=settings["chroma_dir"], embeddings=None)
-        store.delete_document(doc.id)
+        delete_document_from_all_collections(settings["chroma_dir"], doc.id)
     except VectorStoreError:
         pass
 
