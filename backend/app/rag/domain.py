@@ -51,6 +51,17 @@ DOMAIN_PHRASES = [
     "reproductive wellness",
 ]
 
+# Follow-up questions that refer to something discussed previously.
+FOLLOWUP_PATTERNS = [
+    r"\b(it|its|this|that|these|those|they|them|their)\b",
+    r"\b(what about|how about|and what|and how)\b",
+]
+
+FOLLOWUP_REGEX = [
+    re.compile(pattern, re.IGNORECASE)
+    for pattern in FOLLOWUP_PATTERNS
+]
+
 
 def is_hercycle_question(question: str) -> bool:
     """Return True when a question appears related to HerCycle's domain."""
@@ -69,3 +80,39 @@ def is_hercycle_question(question: str) -> bool:
         return True
 
     return False
+
+
+def is_contextual_hercycle_followup(
+    question: str,
+    chat_history: list[dict] | None = None,
+) -> bool:
+    """
+    Recognize a short follow-up when the immediately preceding user
+    message was a HerCycle-domain question.
+    """
+
+    text = (question or "").strip()
+
+    if not text or not chat_history:
+        return False
+
+    # Only treat clear references as contextual follow-ups.
+    if not any(pattern.search(text) for pattern in FOLLOWUP_REGEX):
+        return False
+
+    # Find the most recent user message.
+    previous_user_question = None
+
+    for message in reversed(chat_history):
+        if not isinstance(message, dict):
+            continue
+
+        if message.get("role") == "user":
+            previous_user_question = message.get("content", "")
+            break
+
+    if not previous_user_question:
+        return False
+
+    # The previous user message must explicitly belong to HerCycle's domain.
+    return is_hercycle_question(previous_user_question)

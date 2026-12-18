@@ -19,13 +19,17 @@ from app.rag.embeddings import (
 from app.rag.extract import PdfExtractionError, extract_pdf_pages
 from app.rag.generate import (
     INSUFFICIENT_INFO_MESSAGE,
+    OUT_OF_DOMAIN_MESSAGE,
     GenerationError,
     build_user_prompt,
     generate_grounded_answer,
     load_system_prompt,
     verify_citations,
 )
-from app.rag.domain import is_hercycle_question
+from app.rag.domain import (
+    is_contextual_hercycle_followup,
+    is_hercycle_question,
+)
 from app.rag.personal_context import build_personal_context, is_records_question
 from app.rag.retrieve import retrieve_relevant_chunks
 from app.rag.safety import check_emergency
@@ -300,7 +304,7 @@ def answer_general_question(
     if not is_hercycle_question(question):
         return {
             "status": "insufficient",
-            "answer": INSUFFICIENT_INFO_MESSAGE,
+            "answer": OUT_OF_DOMAIN_MESSAGE,
             "sources": [],
             "retrieved": [],
         }
@@ -379,25 +383,44 @@ def answer_personalized_question(
 
     personal_ctx = build_personal_context(user_id=user_id, question=question)
 
-    # Allow menstrual-health questions, or personal-record questions when
-    # the user has consented and relevant personal context is available.
-    is_domain_question = is_hercycle_question(question)
+    # Allow direct menstrual-health questions and clear follow-ups to the
+    # immediately preceding HerCycle-domain user question.
+    is_domain_question = (
+        is_hercycle_question(question)
+        or is_contextual_hercycle_followup(question, chat_history)
+    )
     is_allowed_records_question = (
         personal_ctx["used_personal_context"] and is_records_question(question)
     )
     if not is_domain_question and not is_allowed_records_question:
         return {
             "status": "insufficient",
-            "answer": INSUFFICIENT_INFO_MESSAGE,
+            "answer": OUT_OF_DOMAIN_MESSAGE,
             "sources": [],
             "used_personal_context": False,
             "personal_categories": [],
         }
 
     store = vector_store or build_vector_store(settings)
+
+    # Add the previous HerCycle question to retrieval so pronouns like "it"
+    # have enough context. The original question remains in the answer prompt.
+    retrieval_question = question
+    if is_domain_question and not is_hercycle_question(question) and chat_history:
+        for message in reversed(chat_history):
+            if (
+                isinstance(message, dict)
+                and message.get("role") == "user"
+                and is_hercycle_question(message.get("content", ""))
+            ):
+                retrieval_question = (
+                    f"{message['content']}\\nFollow-up question: {question}"
+                )
+                break
+
     retrieval = retrieve_relevant_chunks(
         store,
-        question,
+        retrieval_question,
         max_distance=settings["max_distance"],
         top_k=settings.get("top_k", 6),
         max_keep=settings.get("max_keep", 4),

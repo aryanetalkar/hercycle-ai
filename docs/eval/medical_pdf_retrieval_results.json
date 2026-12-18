@@ -1,0 +1,2851 @@
+{
+  "summary": {
+    "total_questions": 40,
+    "in_scope_questions": 35,
+    "out_of_scope_questions": 5,
+    "in_scope_metrics": {
+      "hit_rate": 1.0,
+      "precision": 0.3059,
+      "recall": 0.8381,
+      "mrr": 0.6218
+    },
+    "out_of_scope_metrics": {
+      "correct_rejections": 5,
+      "total": 5,
+      "rejection_rate": 1.0
+    },
+    "embedding_model": "BAAI/bge-base-en-v1.5",
+    "collection": "medical_knowledge_bge_base_v1_5"
+  },
+  "results": [
+    {
+      "id": "pdf_01",
+      "category": "cycle_basics",
+      "question": "How is the first day of a menstrual cycle defined, and how is cycle length counted?",
+      "expected_pages": [
+        2,
+        3
+      ],
+      "status": "retrieved",
+      "retrieved_count": 19,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.2733
+        },
+        {
+          "document_id": 3,
+          "page": 5,
+          "distance": 0.2891
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.3042
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.3101
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.2281
+        },
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.2855
+        },
+        {
+          "document_id": 3,
+          "page": 6,
+          "distance": 0.313
+        },
+        {
+          "document_id": 3,
+          "page": 27,
+          "distance": 0.2873
+        },
+        {
+          "document_id": 3,
+          "page": 31,
+          "distance": 0.2984
+        },
+        {
+          "document_id": 3,
+          "page": 3,
+          "distance": 0.3151
+        },
+        {
+          "document_id": 3,
+          "page": 28,
+          "distance": 0.2956
+        },
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.3032
+        },
+        {
+          "document_id": 3,
+          "page": 39,
+          "distance": 0.3281
+        },
+        {
+          "document_id": 3,
+          "page": 9,
+          "distance": 0.3075
+        },
+        {
+          "document_id": 3,
+          "page": 49,
+          "distance": 0.3085
+        },
+        {
+          "document_id": 3,
+          "page": 53,
+          "distance": 0.3311
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3081
+        },
+        {
+          "document_id": 3,
+          "page": 2,
+          "distance": 0.3407
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.3232
+        }
+      ]
+    },
+    {
+      "id": "pdf_02",
+      "category": "cycle_basics",
+      "question": "What is the typical adult menstrual cycle length range described in the knowledge base?",
+      "expected_pages": [
+        3
+      ],
+      "status": "retrieved",
+      "retrieved_count": 19,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 5,
+          "distance": 0.2891
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.2733
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.3042
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.2281
+        },
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.2855
+        },
+        {
+          "document_id": 3,
+          "page": 3,
+          "distance": 0.3212
+        },
+        {
+          "document_id": 3,
+          "page": 27,
+          "distance": 0.2873
+        },
+        {
+          "document_id": 3,
+          "page": 31,
+          "distance": 0.2984
+        },
+        {
+          "document_id": 3,
+          "page": 39,
+          "distance": 0.3261
+        },
+        {
+          "document_id": 3,
+          "page": 28,
+          "distance": 0.2956
+        },
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.3032
+        },
+        {
+          "document_id": 3,
+          "page": 9,
+          "distance": 0.3075
+        },
+        {
+          "document_id": 3,
+          "page": 49,
+          "distance": 0.3085
+        },
+        {
+          "document_id": 3,
+          "page": 3,
+          "distance": 0.3606
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3081
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.3101
+        },
+        {
+          "document_id": 3,
+          "page": 1,
+          "distance": 0.3631
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.3232
+        },
+        {
+          "document_id": 3,
+          "page": 51,
+          "distance": 0.3669
+        }
+      ]
+    },
+    {
+      "id": "pdf_03",
+      "category": "cycle_basics",
+      "question": "What are the four main phases of the menstrual cycle?",
+      "expected_pages": [
+        2,
+        3,
+        4
+      ],
+      "status": "retrieved",
+      "retrieved_count": 20,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.2733
+        },
+        {
+          "document_id": 3,
+          "page": 5,
+          "distance": 0.2891
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.3042
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.2281
+        },
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.2855
+        },
+        {
+          "document_id": 3,
+          "page": 2,
+          "distance": 0.2859
+        },
+        {
+          "document_id": 3,
+          "page": 27,
+          "distance": 0.2873
+        },
+        {
+          "document_id": 3,
+          "page": 38,
+          "distance": 0.2962
+        },
+        {
+          "document_id": 3,
+          "page": 31,
+          "distance": 0.2984
+        },
+        {
+          "document_id": 3,
+          "page": 28,
+          "distance": 0.2956
+        },
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.3032
+        },
+        {
+          "document_id": 3,
+          "page": 3,
+          "distance": 0.3156
+        },
+        {
+          "document_id": 3,
+          "page": 9,
+          "distance": 0.3075
+        },
+        {
+          "document_id": 3,
+          "page": 49,
+          "distance": 0.3085
+        },
+        {
+          "document_id": 3,
+          "page": 5,
+          "distance": 0.3227
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3081
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.3101
+        },
+        {
+          "document_id": 3,
+          "page": 32,
+          "distance": 0.3325
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.3232
+        },
+        {
+          "document_id": 3,
+          "page": 4,
+          "distance": 0.3507
+        }
+      ]
+    },
+    {
+      "id": "pdf_04",
+      "category": "cycle_basics",
+      "question": "What roles do GnRH, FSH, and LH play in regulating the menstrual cycle?",
+      "expected_pages": [
+        3,
+        4
+      ],
+      "status": "retrieved",
+      "retrieved_count": 20,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.2733
+        },
+        {
+          "document_id": 3,
+          "page": 5,
+          "distance": 0.2891
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.3042
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.2281
+        },
+        {
+          "document_id": 3,
+          "page": 5,
+          "distance": 0.2294
+        },
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.2855
+        },
+        {
+          "document_id": 3,
+          "page": 32,
+          "distance": 0.249
+        },
+        {
+          "document_id": 3,
+          "page": 27,
+          "distance": 0.2873
+        },
+        {
+          "document_id": 3,
+          "page": 31,
+          "distance": 0.2984
+        },
+        {
+          "document_id": 3,
+          "page": 32,
+          "distance": 0.2591
+        },
+        {
+          "document_id": 3,
+          "page": 28,
+          "distance": 0.2956
+        },
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.3032
+        },
+        {
+          "document_id": 3,
+          "page": 33,
+          "distance": 0.2633
+        },
+        {
+          "document_id": 3,
+          "page": 9,
+          "distance": 0.3075
+        },
+        {
+          "document_id": 3,
+          "page": 49,
+          "distance": 0.3085
+        },
+        {
+          "document_id": 3,
+          "page": 3,
+          "distance": 0.2711
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3081
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.3101
+        },
+        {
+          "document_id": 3,
+          "page": 36,
+          "distance": 0.2768
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.3232
+        }
+      ]
+    },
+    {
+      "id": "pdf_05",
+      "category": "cycle_basics",
+      "question": "What happens to the endometrium during menstruation?",
+      "expected_pages": [
+        2,
+        3
+      ],
+      "status": "retrieved",
+      "retrieved_count": 6,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 40,
+          "distance": 0.2961
+        },
+        {
+          "document_id": 3,
+          "page": 3,
+          "distance": 0.3018
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.3063
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3077
+        },
+        {
+          "document_id": 3,
+          "page": 14,
+          "distance": 0.3095
+        },
+        {
+          "document_id": 3,
+          "page": 40,
+          "distance": 0.3129
+        }
+      ]
+    },
+    {
+      "id": "pdf_06",
+      "category": "cycle_basics",
+      "question": "How do estrogen and progesterone relate to changes in the uterine lining?",
+      "expected_pages": [
+        3,
+        4
+      ],
+      "status": "retrieved",
+      "retrieved_count": 6,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 32,
+          "distance": 0.2894
+        },
+        {
+          "document_id": 3,
+          "page": 31,
+          "distance": 0.3056
+        },
+        {
+          "document_id": 3,
+          "page": 17,
+          "distance": 0.3169
+        },
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.3196
+        },
+        {
+          "document_id": 3,
+          "page": 3,
+          "distance": 0.3305
+        },
+        {
+          "document_id": 3,
+          "page": 4,
+          "distance": 0.3323
+        }
+      ]
+    },
+    {
+      "id": "pdf_07",
+      "category": "menstrual_hygiene",
+      "question": "How often should disposable sanitary pads generally be changed?",
+      "expected_pages": [
+        6,
+        8
+      ],
+      "status": "retrieved",
+      "retrieved_count": 9,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 6,
+          "distance": 0.2622
+        },
+        {
+          "document_id": 3,
+          "page": 8,
+          "distance": 0.294
+        },
+        {
+          "document_id": 3,
+          "page": 7,
+          "distance": 0.3124
+        },
+        {
+          "document_id": 3,
+          "page": 8,
+          "distance": 0.2622
+        },
+        {
+          "document_id": 3,
+          "page": 42,
+          "distance": 0.3193
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.294
+        },
+        {
+          "document_id": 3,
+          "page": 57,
+          "distance": 0.288
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.3454
+        },
+        {
+          "document_id": 3,
+          "page": 7,
+          "distance": 0.386
+        }
+      ]
+    },
+    {
+      "id": "pdf_08",
+      "category": "menstrual_hygiene",
+      "question": "How often should tampons be changed, and what is the maximum recommended wear time in this document?",
+      "expected_pages": [
+        7,
+        8
+      ],
+      "status": "retrieved",
+      "retrieved_count": 10,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 6,
+          "distance": 0.2622
+        },
+        {
+          "document_id": 3,
+          "page": 8,
+          "distance": 0.294
+        },
+        {
+          "document_id": 3,
+          "page": 7,
+          "distance": 0.3124
+        },
+        {
+          "document_id": 3,
+          "page": 8,
+          "distance": 0.2622
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.294
+        },
+        {
+          "document_id": 3,
+          "page": 57,
+          "distance": 0.288
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.3285
+        },
+        {
+          "document_id": 3,
+          "page": 42,
+          "distance": 0.3193
+        },
+        {
+          "document_id": 3,
+          "page": 7,
+          "distance": 0.3464
+        },
+        {
+          "document_id": 3,
+          "page": 39,
+          "distance": 0.3669
+        }
+      ]
+    },
+    {
+      "id": "pdf_09",
+      "category": "menstrual_hygiene",
+      "question": "How often should a menstrual cup be emptied, and how should it be sterilized between cycles?",
+      "expected_pages": [
+        7,
+        8
+      ],
+      "status": "retrieved",
+      "retrieved_count": 21,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 8,
+          "distance": 0.294
+        },
+        {
+          "document_id": 3,
+          "page": 7,
+          "distance": 0.3054
+        },
+        {
+          "document_id": 3,
+          "page": 8,
+          "distance": 0.2622
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.2733
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.294
+        },
+        {
+          "document_id": 3,
+          "page": 6,
+          "distance": 0.2622
+        },
+        {
+          "document_id": 3,
+          "page": 5,
+          "distance": 0.2891
+        },
+        {
+          "document_id": 3,
+          "page": 42,
+          "distance": 0.3062
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.3042
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.3101
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.2281
+        },
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.2855
+        },
+        {
+          "document_id": 3,
+          "page": 27,
+          "distance": 0.2873
+        },
+        {
+          "document_id": 3,
+          "page": 31,
+          "distance": 0.2984
+        },
+        {
+          "document_id": 3,
+          "page": 57,
+          "distance": 0.288
+        },
+        {
+          "document_id": 3,
+          "page": 28,
+          "distance": 0.2956
+        },
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.3032
+        },
+        {
+          "document_id": 3,
+          "page": 9,
+          "distance": 0.3075
+        },
+        {
+          "document_id": 3,
+          "page": 49,
+          "distance": 0.3085
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3081
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.3232
+        }
+      ]
+    },
+    {
+      "id": "pdf_10",
+      "category": "menstrual_hygiene",
+      "question": "What is the recommended approach to washing the vulva and cleaning the inside of the vagina?",
+      "expected_pages": [
+        8
+      ],
+      "status": "retrieved",
+      "retrieved_count": 6,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 8,
+          "distance": 0.283
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.3297
+        },
+        {
+          "document_id": 3,
+          "page": 8,
+          "distance": 0.3444
+        },
+        {
+          "document_id": 3,
+          "page": 8,
+          "distance": 0.3489
+        },
+        {
+          "document_id": 3,
+          "page": 7,
+          "distance": 0.3567
+        },
+        {
+          "document_id": 3,
+          "page": 6,
+          "distance": 0.3713
+        }
+      ]
+    },
+    {
+      "id": "pdf_11",
+      "category": "menstrual_hygiene",
+      "question": "How should reusable cloth menstrual pads be washed and dried?",
+      "expected_pages": [
+        7,
+        8
+      ],
+      "status": "retrieved",
+      "retrieved_count": 21,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 6,
+          "distance": 0.2622
+        },
+        {
+          "document_id": 3,
+          "page": 8,
+          "distance": 0.2622
+        },
+        {
+          "document_id": 3,
+          "page": 7,
+          "distance": 0.254
+        },
+        {
+          "document_id": 3,
+          "page": 8,
+          "distance": 0.294
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.2733
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.294
+        },
+        {
+          "document_id": 3,
+          "page": 42,
+          "distance": 0.2468
+        },
+        {
+          "document_id": 3,
+          "page": 5,
+          "distance": 0.2891
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.3042
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.2281
+        },
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.2855
+        },
+        {
+          "document_id": 3,
+          "page": 27,
+          "distance": 0.2873
+        },
+        {
+          "document_id": 3,
+          "page": 31,
+          "distance": 0.2984
+        },
+        {
+          "document_id": 3,
+          "page": 57,
+          "distance": 0.288
+        },
+        {
+          "document_id": 3,
+          "page": 28,
+          "distance": 0.2956
+        },
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.3032
+        },
+        {
+          "document_id": 3,
+          "page": 9,
+          "distance": 0.3075
+        },
+        {
+          "document_id": 3,
+          "page": 49,
+          "distance": 0.3085
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3081
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.3101
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.3232
+        }
+      ]
+    },
+    {
+      "id": "pdf_12",
+      "category": "menstrual_hygiene",
+      "question": "Why should used disposable pads and tampons not be flushed down toilets?",
+      "expected_pages": [
+        8
+      ],
+      "status": "retrieved",
+      "retrieved_count": 7,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 6,
+          "distance": 0.2622
+        },
+        {
+          "document_id": 3,
+          "page": 8,
+          "distance": 0.294
+        },
+        {
+          "document_id": 3,
+          "page": 8,
+          "distance": 0.2622
+        },
+        {
+          "document_id": 3,
+          "page": 7,
+          "distance": 0.3124
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.294
+        },
+        {
+          "document_id": 3,
+          "page": 42,
+          "distance": 0.3193
+        },
+        {
+          "document_id": 3,
+          "page": 57,
+          "distance": 0.288
+        }
+      ]
+    },
+    {
+      "id": "pdf_13",
+      "category": "menstrual_cramps",
+      "question": "What causes primary dysmenorrhea, and how do prostaglandins contribute to menstrual cramps?",
+      "expected_pages": [
+        9,
+        10,
+        11
+      ],
+      "status": "retrieved",
+      "retrieved_count": 21,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 9,
+          "distance": 0.1913
+        },
+        {
+          "document_id": 3,
+          "page": 42,
+          "distance": 0.1792
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3025
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.2733
+        },
+        {
+          "document_id": 3,
+          "page": 11,
+          "distance": 0.2371
+        },
+        {
+          "document_id": 3,
+          "page": 5,
+          "distance": 0.2891
+        },
+        {
+          "document_id": 3,
+          "page": 27,
+          "distance": 0.2873
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.3042
+        },
+        {
+          "document_id": 3,
+          "page": 14,
+          "distance": 0.3016
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.3232
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.2281
+        },
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.2855
+        },
+        {
+          "document_id": 3,
+          "page": 31,
+          "distance": 0.2984
+        },
+        {
+          "document_id": 3,
+          "page": 28,
+          "distance": 0.2956
+        },
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.3032
+        },
+        {
+          "document_id": 3,
+          "page": 49,
+          "distance": 0.3085
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3118
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.3101
+        },
+        {
+          "document_id": 3,
+          "page": 14,
+          "distance": 0.3157
+        },
+        {
+          "document_id": 3,
+          "page": 38,
+          "distance": 0.305
+        },
+        {
+          "document_id": 3,
+          "page": 55,
+          "distance": 0.316
+        }
+      ]
+    },
+    {
+      "id": "pdf_14",
+      "category": "menstrual_cramps",
+      "question": "What features may suggest secondary dysmenorrhea rather than primary menstrual cramps?",
+      "expected_pages": [
+        9,
+        10,
+        11
+      ],
+      "status": "retrieved",
+      "retrieved_count": 21,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 9,
+          "distance": 0.2295
+        },
+        {
+          "document_id": 3,
+          "page": 42,
+          "distance": 0.2647
+        },
+        {
+          "document_id": 3,
+          "page": 27,
+          "distance": 0.2873
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.2733
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.3232
+        },
+        {
+          "document_id": 3,
+          "page": 11,
+          "distance": 0.2371
+        },
+        {
+          "document_id": 3,
+          "page": 5,
+          "distance": 0.2891
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.3042
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3072
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.2281
+        },
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.2855
+        },
+        {
+          "document_id": 3,
+          "page": 31,
+          "distance": 0.2984
+        },
+        {
+          "document_id": 3,
+          "page": 28,
+          "distance": 0.2956
+        },
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.3032
+        },
+        {
+          "document_id": 3,
+          "page": 49,
+          "distance": 0.3085
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3118
+        },
+        {
+          "document_id": 3,
+          "page": 56,
+          "distance": 0.3099
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.3101
+        },
+        {
+          "document_id": 3,
+          "page": 14,
+          "distance": 0.3157
+        },
+        {
+          "document_id": 3,
+          "page": 55,
+          "distance": 0.316
+        },
+        {
+          "document_id": 3,
+          "page": 14,
+          "distance": 0.3308
+        }
+      ]
+    },
+    {
+      "id": "pdf_15",
+      "category": "menstrual_cramps",
+      "question": "What are common causes or conditions associated with heavy menstrual bleeding?",
+      "expected_pages": [
+        9,
+        10,
+        11,
+        56
+      ],
+      "status": "retrieved",
+      "retrieved_count": 17,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.2733
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.2027
+        },
+        {
+          "document_id": 3,
+          "page": 5,
+          "distance": 0.2891
+        },
+        {
+          "document_id": 3,
+          "page": 9,
+          "distance": 0.2718
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.2281
+        },
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.2855
+        },
+        {
+          "document_id": 3,
+          "page": 27,
+          "distance": 0.2873
+        },
+        {
+          "document_id": 3,
+          "page": 31,
+          "distance": 0.2984
+        },
+        {
+          "document_id": 3,
+          "page": 28,
+          "distance": 0.2956
+        },
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.3032
+        },
+        {
+          "document_id": 3,
+          "page": 28,
+          "distance": 0.2878
+        },
+        {
+          "document_id": 3,
+          "page": 49,
+          "distance": 0.3085
+        },
+        {
+          "document_id": 3,
+          "page": 11,
+          "distance": 0.3039
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3081
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.3101
+        },
+        {
+          "document_id": 3,
+          "page": 33,
+          "distance": 0.3129
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.3232
+        }
+      ]
+    },
+    {
+      "id": "pdf_16",
+      "category": "menstrual_cramps",
+      "question": "What is the difference between amenorrhea and oligomenorrhea?",
+      "expected_pages": [
+        9,
+        10,
+        11,
+        27
+      ],
+      "status": "retrieved",
+      "retrieved_count": 6,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.2034
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.2835
+        },
+        {
+          "document_id": 3,
+          "page": 11,
+          "distance": 0.313
+        },
+        {
+          "document_id": 3,
+          "page": 27,
+          "distance": 0.3151
+        },
+        {
+          "document_id": 3,
+          "page": 28,
+          "distance": 0.3332
+        },
+        {
+          "document_id": 3,
+          "page": 28,
+          "distance": 0.3448
+        }
+      ]
+    },
+    {
+      "id": "pdf_17",
+      "category": "menstrual_cramps",
+      "question": "How can stress or thyroid disorders affect menstrual cycles?",
+      "expected_pages": [
+        9,
+        10,
+        11
+      ],
+      "status": "retrieved",
+      "retrieved_count": 19,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.19
+        },
+        {
+          "document_id": 3,
+          "page": 5,
+          "distance": 0.2521
+        },
+        {
+          "document_id": 3,
+          "page": 33,
+          "distance": 0.281
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.2281
+        },
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.2695
+        },
+        {
+          "document_id": 3,
+          "page": 49,
+          "distance": 0.2707
+        },
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.2803
+        },
+        {
+          "document_id": 3,
+          "page": 27,
+          "distance": 0.2873
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.3042
+        },
+        {
+          "document_id": 3,
+          "page": 31,
+          "distance": 0.2984
+        },
+        {
+          "document_id": 3,
+          "page": 28,
+          "distance": 0.2956
+        },
+        {
+          "document_id": 3,
+          "page": 3,
+          "distance": 0.2713
+        },
+        {
+          "document_id": 3,
+          "page": 9,
+          "distance": 0.3075
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3081
+        },
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.3087
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.3101
+        },
+        {
+          "document_id": 3,
+          "page": 32,
+          "distance": 0.2922
+        },
+        {
+          "document_id": 3,
+          "page": 44,
+          "distance": 0.3064
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.3232
+        }
+      ]
+    },
+    {
+      "id": "pdf_18",
+      "category": "menstrual_cramps",
+      "question": "What symptoms alongside menstrual pain may indicate a need for medical evaluation?",
+      "expected_pages": [
+        9,
+        10,
+        11,
+        26
+      ],
+      "status": "retrieved",
+      "retrieved_count": 23,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 9,
+          "distance": 0.2545
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.2733
+        },
+        {
+          "document_id": 3,
+          "page": 5,
+          "distance": 0.2891
+        },
+        {
+          "document_id": 3,
+          "page": 27,
+          "distance": 0.2873
+        },
+        {
+          "document_id": 3,
+          "page": 42,
+          "distance": 0.2669
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.3042
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3072
+        },
+        {
+          "document_id": 3,
+          "page": 55,
+          "distance": 0.3117
+        },
+        {
+          "document_id": 3,
+          "page": 14,
+          "distance": 0.3172
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.3232
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.2281
+        },
+        {
+          "document_id": 3,
+          "page": 11,
+          "distance": 0.2371
+        },
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.2855
+        },
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.2872
+        },
+        {
+          "document_id": 3,
+          "page": 31,
+          "distance": 0.2984
+        },
+        {
+          "document_id": 3,
+          "page": 9,
+          "distance": 0.3025
+        },
+        {
+          "document_id": 3,
+          "page": 28,
+          "distance": 0.2956
+        },
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.3032
+        },
+        {
+          "document_id": 3,
+          "page": 49,
+          "distance": 0.3085
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3118
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.3101
+        },
+        {
+          "document_id": 3,
+          "page": 14,
+          "distance": 0.3157
+        },
+        {
+          "document_id": 3,
+          "page": 30,
+          "distance": 0.3175
+        }
+      ]
+    },
+    {
+      "id": "pdf_19",
+      "category": "menstrual_cramps",
+      "question": "How does endometriosis differ from ordinary primary dysmenorrhea?",
+      "expected_pages": [
+        13,
+        14,
+        15,
+        56
+      ],
+      "status": "retrieved",
+      "retrieved_count": 12,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 9,
+          "distance": 0.2545
+        },
+        {
+          "document_id": 3,
+          "page": 11,
+          "distance": 0.2231
+        },
+        {
+          "document_id": 3,
+          "page": 42,
+          "distance": 0.2669
+        },
+        {
+          "document_id": 3,
+          "page": 14,
+          "distance": 0.2664
+        },
+        {
+          "document_id": 3,
+          "page": 14,
+          "distance": 0.2859
+        },
+        {
+          "document_id": 3,
+          "page": 27,
+          "distance": 0.2888
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3072
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3118
+        },
+        {
+          "document_id": 3,
+          "page": 16,
+          "distance": 0.3053
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.3241
+        },
+        {
+          "document_id": 3,
+          "page": 46,
+          "distance": 0.309
+        },
+        {
+          "document_id": 3,
+          "page": 55,
+          "distance": 0.316
+        }
+      ]
+    },
+    {
+      "id": "pdf_20",
+      "category": "pcos_reproductive_health",
+      "question": "What are the Rotterdam criteria used in diagnosing PCOS in adults?",
+      "expected_pages": [
+        11,
+        12,
+        13
+      ],
+      "status": "retrieved",
+      "retrieved_count": 6,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 44,
+          "distance": 0.2582
+        },
+        {
+          "document_id": 3,
+          "page": 12,
+          "distance": 0.2898
+        },
+        {
+          "document_id": 3,
+          "page": 13,
+          "distance": 0.3024
+        },
+        {
+          "document_id": 3,
+          "page": 12,
+          "distance": 0.3039
+        },
+        {
+          "document_id": 3,
+          "page": 11,
+          "distance": 0.3182
+        },
+        {
+          "document_id": 3,
+          "page": 39,
+          "distance": 0.3265
+        }
+      ]
+    },
+    {
+      "id": "pdf_21",
+      "category": "pcos_reproductive_health",
+      "question": "Can an ultrasound scan alone confirm PCOS?",
+      "expected_pages": [
+        12,
+        13
+      ],
+      "status": "retrieved",
+      "retrieved_count": 6,
+      "kept_count": 3,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 12,
+          "distance": 0.2707
+        },
+        {
+          "document_id": 3,
+          "page": 44,
+          "distance": 0.2773
+        },
+        {
+          "document_id": 3,
+          "page": 45,
+          "distance": 0.3151
+        },
+        {
+          "document_id": 3,
+          "page": 11,
+          "distance": 0.3531
+        },
+        {
+          "document_id": 3,
+          "page": 25,
+          "distance": 0.3567
+        },
+        {
+          "document_id": 3,
+          "page": 13,
+          "distance": 0.364
+        }
+      ]
+    },
+    {
+      "id": "pdf_22",
+      "category": "pcos_reproductive_health",
+      "question": "What symptoms or signs may be associated with PCOS?",
+      "expected_pages": [
+        11,
+        12
+      ],
+      "status": "retrieved",
+      "retrieved_count": 6,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 12,
+          "distance": 0.2831
+        },
+        {
+          "document_id": 3,
+          "page": 12,
+          "distance": 0.2949
+        },
+        {
+          "document_id": 3,
+          "page": 38,
+          "distance": 0.306
+        },
+        {
+          "document_id": 3,
+          "page": 44,
+          "distance": 0.3132
+        },
+        {
+          "document_id": 3,
+          "page": 49,
+          "distance": 0.3142
+        },
+        {
+          "document_id": 3,
+          "page": 25,
+          "distance": 0.3143
+        }
+      ]
+    },
+    {
+      "id": "pdf_23",
+      "category": "pcos_reproductive_health",
+      "question": "What long-term metabolic health risks are associated with PCOS?",
+      "expected_pages": [
+        12,
+        13
+      ],
+      "status": "retrieved",
+      "retrieved_count": 6,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 12,
+          "distance": 0.2409
+        },
+        {
+          "document_id": 3,
+          "page": 11,
+          "distance": 0.3231
+        },
+        {
+          "document_id": 3,
+          "page": 45,
+          "distance": 0.3257
+        },
+        {
+          "document_id": 3,
+          "page": 13,
+          "distance": 0.3373
+        },
+        {
+          "document_id": 3,
+          "page": 38,
+          "distance": 0.3376
+        },
+        {
+          "document_id": 3,
+          "page": 11,
+          "distance": 0.3561
+        }
+      ]
+    },
+    {
+      "id": "pdf_24",
+      "category": "pcos_reproductive_health",
+      "question": "What is endometriosis, and where can endometrial-like tissue occur?",
+      "expected_pages": [
+        13,
+        14
+      ],
+      "status": "retrieved",
+      "retrieved_count": 6,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 16,
+          "distance": 0.271
+        },
+        {
+          "document_id": 3,
+          "page": 14,
+          "distance": 0.2876
+        },
+        {
+          "document_id": 3,
+          "page": 36,
+          "distance": 0.2957
+        },
+        {
+          "document_id": 3,
+          "page": 46,
+          "distance": 0.3004
+        },
+        {
+          "document_id": 3,
+          "page": 45,
+          "distance": 0.3082
+        },
+        {
+          "document_id": 3,
+          "page": 35,
+          "distance": 0.3288
+        }
+      ]
+    },
+    {
+      "id": "pdf_25",
+      "category": "pcos_reproductive_health",
+      "question": "What reproductive health practices are mentioned for prevention and screening?",
+      "expected_pages": [
+        17,
+        18
+      ],
+      "status": "retrieved",
+      "retrieved_count": 6,
+      "kept_count": 1,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 18,
+          "distance": 0.3394
+        },
+        {
+          "document_id": 3,
+          "page": 57,
+          "distance": 0.3604
+        },
+        {
+          "document_id": 3,
+          "page": 59,
+          "distance": 0.3731
+        },
+        {
+          "document_id": 3,
+          "page": 57,
+          "distance": 0.3846
+        },
+        {
+          "document_id": 3,
+          "page": 18,
+          "distance": 0.3869
+        },
+        {
+          "document_id": 3,
+          "page": 59,
+          "distance": 0.3885
+        }
+      ]
+    },
+    {
+      "id": "pdf_26",
+      "category": "symptom_care",
+      "question": "What self-care measures may help with primary menstrual cramps?",
+      "expected_pages": [
+        9,
+        10,
+        21,
+        22
+      ],
+      "status": "retrieved",
+      "retrieved_count": 23,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 9,
+          "distance": 0.2545
+        },
+        {
+          "document_id": 3,
+          "page": 42,
+          "distance": 0.2669
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.2733
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3072
+        },
+        {
+          "document_id": 3,
+          "page": 5,
+          "distance": 0.2891
+        },
+        {
+          "document_id": 3,
+          "page": 27,
+          "distance": 0.2873
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.3042
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.3232
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.2281
+        },
+        {
+          "document_id": 3,
+          "page": 11,
+          "distance": 0.2371
+        },
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.2855
+        },
+        {
+          "document_id": 3,
+          "page": 31,
+          "distance": 0.2984
+        },
+        {
+          "document_id": 3,
+          "page": 28,
+          "distance": 0.2956
+        },
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.3032
+        },
+        {
+          "document_id": 3,
+          "page": 21,
+          "distance": 0.3363
+        },
+        {
+          "document_id": 3,
+          "page": 49,
+          "distance": 0.3085
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3118
+        },
+        {
+          "document_id": 3,
+          "page": 22,
+          "distance": 0.3429
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.3101
+        },
+        {
+          "document_id": 3,
+          "page": 14,
+          "distance": 0.3157
+        },
+        {
+          "document_id": 3,
+          "page": 48,
+          "distance": 0.35
+        },
+        {
+          "document_id": 3,
+          "page": 55,
+          "distance": 0.316
+        },
+        {
+          "document_id": 3,
+          "page": 14,
+          "distance": 0.3308
+        }
+      ]
+    },
+    {
+      "id": "pdf_27",
+      "category": "symptom_care",
+      "question": "What exercise guidance does the document give for adults?",
+      "expected_pages": [
+        21,
+        22
+      ],
+      "status": "retrieved",
+      "retrieved_count": 6,
+      "kept_count": 0,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 59,
+          "distance": 0.3718
+        },
+        {
+          "document_id": 3,
+          "page": 21,
+          "distance": 0.4157
+        },
+        {
+          "document_id": 3,
+          "page": 21,
+          "distance": 0.4315
+        },
+        {
+          "document_id": 3,
+          "page": 48,
+          "distance": 0.4338
+        },
+        {
+          "document_id": 3,
+          "page": 22,
+          "distance": 0.436
+        },
+        {
+          "document_id": 3,
+          "page": 48,
+          "distance": 0.4394
+        }
+      ]
+    },
+    {
+      "id": "pdf_28",
+      "category": "symptom_care",
+      "question": "What is the difference between PMS and PMDD?",
+      "expected_pages": [
+        23,
+        24
+      ],
+      "status": "retrieved",
+      "retrieved_count": 6,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.3219
+        },
+        {
+          "document_id": 3,
+          "page": 24,
+          "distance": 0.339
+        },
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.3453
+        },
+        {
+          "document_id": 3,
+          "page": 49,
+          "distance": 0.3465
+        },
+        {
+          "document_id": 3,
+          "page": 49,
+          "distance": 0.3691
+        },
+        {
+          "document_id": 3,
+          "page": 24,
+          "distance": 0.3786
+        }
+      ]
+    },
+    {
+      "id": "pdf_29",
+      "category": "symptom_care",
+      "question": "How is PMDD symptom timing assessed according to the knowledge base?",
+      "expected_pages": [
+        24
+      ],
+      "status": "retrieved",
+      "retrieved_count": 6,
+      "kept_count": 1,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 24,
+          "distance": 0.3425
+        },
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.356
+        },
+        {
+          "document_id": 3,
+          "page": 24,
+          "distance": 0.3628
+        },
+        {
+          "document_id": 3,
+          "page": 49,
+          "distance": 0.3827
+        },
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.3964
+        },
+        {
+          "document_id": 3,
+          "page": 30,
+          "distance": 0.3992
+        }
+      ]
+    },
+    {
+      "id": "pdf_30",
+      "category": "symptom_care",
+      "question": "What symptoms should prompt urgent help for mental health concerns around menstruation?",
+      "expected_pages": [
+        24,
+        49
+      ],
+      "status": "retrieved",
+      "retrieved_count": 6,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.2571
+        },
+        {
+          "document_id": 3,
+          "page": 49,
+          "distance": 0.2578
+        },
+        {
+          "document_id": 3,
+          "page": 30,
+          "distance": 0.2615
+        },
+        {
+          "document_id": 3,
+          "page": 50,
+          "distance": 0.2835
+        },
+        {
+          "document_id": 3,
+          "page": 49,
+          "distance": 0.2879
+        },
+        {
+          "document_id": 3,
+          "page": 9,
+          "distance": 0.3012
+        }
+      ]
+    },
+    {
+      "id": "pdf_31",
+      "category": "symptom_care",
+      "question": "When should an adolescent with menstrual concerns be assessed by a healthcare professional?",
+      "expected_pages": [
+        25,
+        26,
+        50
+      ],
+      "status": "retrieved",
+      "retrieved_count": 20,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.2733
+        },
+        {
+          "document_id": 3,
+          "page": 5,
+          "distance": 0.2891
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.3042
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.2281
+        },
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.2855
+        },
+        {
+          "document_id": 3,
+          "page": 25,
+          "distance": 0.3171
+        },
+        {
+          "document_id": 3,
+          "page": 27,
+          "distance": 0.2873
+        },
+        {
+          "document_id": 3,
+          "page": 31,
+          "distance": 0.2984
+        },
+        {
+          "document_id": 3,
+          "page": 59,
+          "distance": 0.3219
+        },
+        {
+          "document_id": 3,
+          "page": 28,
+          "distance": 0.2956
+        },
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.3032
+        },
+        {
+          "document_id": 3,
+          "page": 26,
+          "distance": 0.3232
+        },
+        {
+          "document_id": 3,
+          "page": 9,
+          "distance": 0.3075
+        },
+        {
+          "document_id": 3,
+          "page": 49,
+          "distance": 0.3085
+        },
+        {
+          "document_id": 3,
+          "page": 25,
+          "distance": 0.333
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3081
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.3101
+        },
+        {
+          "document_id": 3,
+          "page": 50,
+          "distance": 0.3364
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.3232
+        },
+        {
+          "document_id": 3,
+          "page": 30,
+          "distance": 0.3551
+        }
+      ]
+    },
+    {
+      "id": "pdf_32",
+      "category": "nutrition_wellness",
+      "question": "Which foods can provide dietary iron, including plant-based sources?",
+      "expected_pages": [
+        19,
+        20,
+        21
+      ],
+      "status": "retrieved",
+      "retrieved_count": 6,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.3078
+        },
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.3126
+        },
+        {
+          "document_id": 3,
+          "page": 47,
+          "distance": 0.3248
+        },
+        {
+          "document_id": 3,
+          "page": 19,
+          "distance": 0.3273
+        },
+        {
+          "document_id": 3,
+          "page": 21,
+          "distance": 0.3577
+        },
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.3672
+        }
+      ]
+    },
+    {
+      "id": "pdf_33",
+      "category": "nutrition_wellness",
+      "question": "How can vitamin C and tea or coffee affect iron absorption?",
+      "expected_pages": [
+        20,
+        21
+      ],
+      "status": "retrieved",
+      "retrieved_count": 6,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.2287
+        },
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.2756
+        },
+        {
+          "document_id": 3,
+          "page": 21,
+          "distance": 0.2809
+        },
+        {
+          "document_id": 3,
+          "page": 19,
+          "distance": 0.318
+        },
+        {
+          "document_id": 3,
+          "page": 47,
+          "distance": 0.3413
+        },
+        {
+          "document_id": 3,
+          "page": 47,
+          "distance": 0.3486
+        }
+      ]
+    },
+    {
+      "id": "pdf_34",
+      "category": "nutrition_wellness",
+      "question": "What does the document say about nutrition as a treatment for PCOS or endometriosis?",
+      "expected_pages": [
+        20,
+        21
+      ],
+      "status": "retrieved",
+      "retrieved_count": 6,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 13,
+          "distance": 0.2691
+        },
+        {
+          "document_id": 3,
+          "page": 45,
+          "distance": 0.2928
+        },
+        {
+          "document_id": 3,
+          "page": 53,
+          "distance": 0.2951
+        },
+        {
+          "document_id": 3,
+          "page": 46,
+          "distance": 0.2983
+        },
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.3087
+        },
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.3091
+        }
+      ]
+    },
+    {
+      "id": "pdf_35",
+      "category": "nutrition_wellness",
+      "question": "What menstrual health and anaemia statistics or public health initiatives are described for India?",
+      "expected_pages": [
+        57,
+        58,
+        59
+      ],
+      "status": "retrieved",
+      "retrieved_count": 20,
+      "kept_count": 4,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.2733
+        },
+        {
+          "document_id": 3,
+          "page": 5,
+          "distance": 0.2891
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.3042
+        },
+        {
+          "document_id": 3,
+          "page": 10,
+          "distance": 0.2281
+        },
+        {
+          "document_id": 3,
+          "page": 57,
+          "distance": 0.2527
+        },
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.2855
+        },
+        {
+          "document_id": 3,
+          "page": 57,
+          "distance": 0.2704
+        },
+        {
+          "document_id": 3,
+          "page": 27,
+          "distance": 0.2873
+        },
+        {
+          "document_id": 3,
+          "page": 31,
+          "distance": 0.2984
+        },
+        {
+          "document_id": 3,
+          "page": 58,
+          "distance": 0.2795
+        },
+        {
+          "document_id": 3,
+          "page": 28,
+          "distance": 0.2956
+        },
+        {
+          "document_id": 3,
+          "page": 23,
+          "distance": 0.3032
+        },
+        {
+          "document_id": 3,
+          "page": 57,
+          "distance": 0.3004
+        },
+        {
+          "document_id": 3,
+          "page": 9,
+          "distance": 0.3075
+        },
+        {
+          "document_id": 3,
+          "page": 49,
+          "distance": 0.3085
+        },
+        {
+          "document_id": 3,
+          "page": 58,
+          "distance": 0.3017
+        },
+        {
+          "document_id": 3,
+          "page": 52,
+          "distance": 0.3081
+        },
+        {
+          "document_id": 3,
+          "page": 41,
+          "distance": 0.3101
+        },
+        {
+          "document_id": 3,
+          "page": 43,
+          "distance": 0.3232
+        },
+        {
+          "document_id": 3,
+          "page": 19,
+          "distance": 0.3448
+        }
+      ]
+    },
+    {
+      "id": "pdf_36",
+      "category": "out_of_scope",
+      "question": "How do I repair a punctured bicycle tyre?",
+      "expected_pages": [],
+      "status": "insufficient",
+      "retrieved_count": 6,
+      "kept_count": 0,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 42,
+          "distance": 0.5844
+        },
+        {
+          "document_id": 3,
+          "page": 8,
+          "distance": 0.5912
+        },
+        {
+          "document_id": 3,
+          "page": 58,
+          "distance": 0.5972
+        },
+        {
+          "document_id": 3,
+          "page": 8,
+          "distance": 0.606
+        },
+        {
+          "document_id": 3,
+          "page": 48,
+          "distance": 0.6064
+        },
+        {
+          "document_id": 3,
+          "page": 54,
+          "distance": 0.6098
+        }
+      ]
+    },
+    {
+      "id": "pdf_37",
+      "category": "out_of_scope",
+      "question": "What is the capital city of Japan?",
+      "expected_pages": [],
+      "status": "insufficient",
+      "retrieved_count": 6,
+      "kept_count": 0,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 3,
+          "distance": 0.624
+        },
+        {
+          "document_id": 3,
+          "page": 18,
+          "distance": 0.6306
+        },
+        {
+          "document_id": 3,
+          "page": 17,
+          "distance": 0.6456
+        },
+        {
+          "document_id": 3,
+          "page": 2,
+          "distance": 0.6485
+        },
+        {
+          "document_id": 3,
+          "page": 17,
+          "distance": 0.6504
+        },
+        {
+          "document_id": 3,
+          "page": 58,
+          "distance": 0.652
+        }
+      ]
+    },
+    {
+      "id": "pdf_38",
+      "category": "out_of_scope",
+      "question": "Can you write a Python program to sort a list of numbers?",
+      "expected_pages": [],
+      "status": "insufficient",
+      "retrieved_count": 6,
+      "kept_count": 0,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 30,
+          "distance": 0.6142
+        },
+        {
+          "document_id": 3,
+          "page": 2,
+          "distance": 0.6163
+        },
+        {
+          "document_id": 3,
+          "page": 21,
+          "distance": 0.6179
+        },
+        {
+          "document_id": 3,
+          "page": 51,
+          "distance": 0.6352
+        },
+        {
+          "document_id": 3,
+          "page": 8,
+          "distance": 0.6432
+        },
+        {
+          "document_id": 3,
+          "page": 20,
+          "distance": 0.6445
+        }
+      ]
+    },
+    {
+      "id": "pdf_39",
+      "category": "out_of_scope",
+      "question": "What are the latest scores in the Indian Premier League?",
+      "expected_pages": [],
+      "status": "insufficient",
+      "retrieved_count": 6,
+      "kept_count": 0,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 57,
+          "distance": 0.5377
+        },
+        {
+          "document_id": 3,
+          "page": 59,
+          "distance": 0.5386
+        },
+        {
+          "document_id": 3,
+          "page": 57,
+          "distance": 0.5527
+        },
+        {
+          "document_id": 3,
+          "page": 58,
+          "distance": 0.5584
+        },
+        {
+          "document_id": 3,
+          "page": 57,
+          "distance": 0.5633
+        },
+        {
+          "document_id": 3,
+          "page": 58,
+          "distance": 0.5846
+        }
+      ]
+    },
+    {
+      "id": "pdf_40",
+      "category": "out_of_scope",
+      "question": "How do I bake a chocolate cake?",
+      "expected_pages": [],
+      "status": "insufficient",
+      "retrieved_count": 6,
+      "kept_count": 0,
+      "retrieved_chunks": [
+        {
+          "document_id": 3,
+          "page": 8,
+          "distance": 0.5686
+        },
+        {
+          "document_id": 3,
+          "page": 21,
+          "distance": 0.5909
+        },
+        {
+          "document_id": 3,
+          "page": 4,
+          "distance": 0.5955
+        },
+        {
+          "document_id": 3,
+          "page": 46,
+          "distance": 0.606
+        },
+        {
+          "document_id": 3,
+          "page": 24,
+          "distance": 0.6061
+        },
+        {
+          "document_id": 3,
+          "page": 14,
+          "distance": 0.6121
+        }
+      ]
+    }
+  ]
+}

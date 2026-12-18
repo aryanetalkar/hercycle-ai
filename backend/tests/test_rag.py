@@ -1,4 +1,4 @@
-"""Mocked unit & integration tests for the Phase 9 RAG pipeline."""
+﻿"""Mocked unit & integration tests for the Phase 9 RAG pipeline."""
 
 from types import SimpleNamespace
 
@@ -10,7 +10,7 @@ from app.extensions import db, limiter
 from app.models import User
 from app.models.user import utc_now
 from app.rag.embeddings import EmbeddingError, GeminiEmbeddings
-from app.rag.generate import INSUFFICIENT_INFO_MESSAGE, verify_citations
+from app.rag.generate import INSUFFICIENT_INFO_MESSAGE, OUT_OF_DOMAIN_MESSAGE, verify_citations
 from app.rag.safety import EMERGENCY_MESSAGE, check_emergency
 from app.rag.vector_store import MedicalVectorStore
 from app.services.rag_service import answer_general_question
@@ -155,7 +155,7 @@ def test_out_of_scope_question_refused_and_emergency_short_circuits(tmp_path):
     # Out-of-scope question (orthogonal vector -> distance 1.0 > 0.45) is refused
     oos = answer_general_question("Who won the World Cup?", settings, vector_store=store, gen_client=None)
     assert oos["status"] == "insufficient"
-    assert oos["answer"] == INSUFFICIENT_INFO_MESSAGE
+    assert oos["answer"] == OUT_OF_DOMAIN_MESSAGE
 
 
 def test_admin_retrieval_test_validation_and_missing_key(tmp_path):

@@ -1,0 +1,769 @@
+{
+  "version": "1.0",
+  "dataset_name": "HerCycle AI medical PDF retrieval benchmark",
+  "corpus_source": "backend/storage/uploads/ef47023fc4054c0b8f9931b2fe2368b.pdf",
+  "corpus_title": "Comprehensive Women's Menstrual Health and Reproductive Wellness: Evidence-Based Medical Knowledge Base",
+  "corpus_document_id": 3,
+  "corpus_pages": 59,
+  "notes": [
+    "Expected pages are printed page labels from the source PDF.",
+    "In-scope questions are grounded in the uploaded medical knowledge base.",
+    "Out-of-scope questions should be rejected or answered with an insufficient-evidence response.",
+    "Expected key points are evaluation hints, not a substitute for clinical review.",
+    "This benchmark evaluates retrieval and grounding; it does not independently validate the medical accuracy of the source PDF."
+  ],
+  "questions": [
+    {
+      "id": "pdf_01",
+      "category": "cycle_basics",
+      "question": "How is the first day of a menstrual cycle defined, and how is cycle length counted?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        2,
+        3
+      ],
+      "expected_key_points": [
+        "cycle day 1 is the first day of menstrual bleeding",
+        "cycle length runs from the first day of one period to the first day of the next"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_02",
+      "category": "cycle_basics",
+      "question": "What is the typical adult menstrual cycle length range described in the knowledge base?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        3
+      ],
+      "expected_key_points": [
+        "adult cycle length is 24 to 38 days",
+        "28 days is a textbook illustration, not a universal requirement"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_03",
+      "category": "cycle_basics",
+      "question": "What are the four main phases of the menstrual cycle?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        2,
+        3,
+        4
+      ],
+      "expected_key_points": [
+        "menstrual",
+        "follicular",
+        "ovulatory",
+        "luteal"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_04",
+      "category": "cycle_basics",
+      "question": "What roles do GnRH, FSH, and LH play in regulating the menstrual cycle?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        3,
+        4
+      ],
+      "expected_key_points": [
+        "hypothalamus releases pulsatile GnRH",
+        "pituitary releases FSH and LH",
+        "hormones regulate ovarian follicle development and ovulation"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_05",
+      "category": "cycle_basics",
+      "question": "What happens to the endometrium during menstruation?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        2,
+        3
+      ],
+      "expected_key_points": [
+        "functional layer of the endometrium is shed",
+        "bleeding passes through the cervix and vagina"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_06",
+      "category": "cycle_basics",
+      "question": "How do estrogen and progesterone relate to changes in the uterine lining?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        3,
+        4
+      ],
+      "expected_key_points": [
+        "estradiol supports endometrial growth",
+        "progesterone supports secretory changes after ovulation"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_07",
+      "category": "menstrual_hygiene",
+      "question": "How often should disposable sanitary pads generally be changed?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        6,
+        8
+      ],
+      "expected_key_points": [
+        "typically every 4 to 6 hours",
+        "change more often when flow is heavy"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_08",
+      "category": "menstrual_hygiene",
+      "question": "How often should tampons be changed, and what is the maximum recommended wear time in this document?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        7,
+        8
+      ],
+      "expected_key_points": [
+        "change every 4 to 6 hours",
+        "do not exceed 8 hours",
+        "use the lowest absorbency needed"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_09",
+      "category": "menstrual_hygiene",
+      "question": "How often should a menstrual cup be emptied, and how should it be sterilized between cycles?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        7,
+        8
+      ],
+      "expected_key_points": [
+        "empty every 6 to 12 hours",
+        "boil between cycles according to the document's instructions"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_10",
+      "category": "menstrual_hygiene",
+      "question": "What is the recommended approach to washing the vulva and cleaning the inside of the vagina?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        8
+      ],
+      "expected_key_points": [
+        "wash the external vulva",
+        "avoid vaginal douching and internal soap washing",
+        "preserve protective vaginal flora"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_11",
+      "category": "menstrual_hygiene",
+      "question": "How should reusable cloth menstrual pads be washed and dried?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        7,
+        8
+      ],
+      "expected_key_points": [
+        "rinse in cold water",
+        "wash with mild detergent",
+        "dry completely in direct sunlight"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_12",
+      "category": "menstrual_hygiene",
+      "question": "Why should used disposable pads and tampons not be flushed down toilets?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        8
+      ],
+      "expected_key_points": [
+        "they can block household and municipal plumbing",
+        "wrap and dispose of them in appropriate covered waste bins"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_13",
+      "category": "menstrual_cramps",
+      "question": "What causes primary dysmenorrhea, and how do prostaglandins contribute to menstrual cramps?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        9,
+        10,
+        11
+      ],
+      "expected_key_points": [
+        "primary dysmenorrhea occurs without identifiable pelvic pathology",
+        "prostaglandins increase uterine contractions and can reduce uterine blood flow"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_14",
+      "category": "menstrual_cramps",
+      "question": "What features may suggest secondary dysmenorrhea rather than primary menstrual cramps?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        9,
+        10,
+        11
+      ],
+      "expected_key_points": [
+        "progressive or severe pain",
+        "pain outside the menstrual period or associated symptoms",
+        "possible underlying pelvic pathology"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_15",
+      "category": "menstrual_cramps",
+      "question": "What are common causes or conditions associated with heavy menstrual bleeding?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        9,
+        10,
+        11,
+        56
+      ],
+      "expected_key_points": [
+        "the document discusses structural and non-structural causes",
+        "fibroids and adenomyosis are possible structural causes"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_16",
+      "category": "menstrual_cramps",
+      "question": "What is the difference between amenorrhea and oligomenorrhea?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        9,
+        10,
+        11,
+        27
+      ],
+      "expected_key_points": [
+        "amenorrhea means absence of menstrual bleeding",
+        "oligomenorrhea means infrequent menstrual periods"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_17",
+      "category": "menstrual_cramps",
+      "question": "How can stress or thyroid disorders affect menstrual cycles?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        9,
+        10,
+        11
+      ],
+      "expected_key_points": [
+        "stress and thyroid dysfunction can contribute to cycle irregularity",
+        "persistent changes warrant clinical assessment"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_18",
+      "category": "menstrual_cramps",
+      "question": "What symptoms alongside menstrual pain may indicate a need for medical evaluation?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        9,
+        10,
+        11,
+        26
+      ],
+      "expected_key_points": [
+        "disabling or progressively worsening pain",
+        "pain not responding to usual measures",
+        "associated abnormal bleeding or other concerning symptoms"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_19",
+      "category": "menstrual_cramps",
+      "question": "How does endometriosis differ from ordinary primary dysmenorrhea?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        13,
+        14,
+        15,
+        56
+      ],
+      "expected_key_points": [
+        "endometriosis involves endometrial-like tissue outside the uterine cavity",
+        "can cause chronic pelvic pain and painful periods"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_20",
+      "category": "pcos_reproductive_health",
+      "question": "What are the Rotterdam criteria used in diagnosing PCOS in adults?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        11,
+        12,
+        13
+      ],
+      "expected_key_points": [
+        "ovulatory dysfunction",
+        "clinical or biochemical hyperandrogenism",
+        "polycystic ovarian morphology or the criterion specified in the document",
+        "two of three after excluding other causes"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_21",
+      "category": "pcos_reproductive_health",
+      "question": "Can an ultrasound scan alone confirm PCOS?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        12,
+        13
+      ],
+      "expected_key_points": [
+        "ultrasound alone is not sufficient to diagnose PCOS",
+        "other diagnostic criteria and exclusion of mimicking conditions matter"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_22",
+      "category": "pcos_reproductive_health",
+      "question": "What symptoms or signs may be associated with PCOS?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        11,
+        12
+      ],
+      "expected_key_points": [
+        "irregular or infrequent periods",
+        "hyperandrogenism such as acne or excess hair growth",
+        "metabolic features may occur"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_23",
+      "category": "pcos_reproductive_health",
+      "question": "What long-term metabolic health risks are associated with PCOS?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        12,
+        13
+      ],
+      "expected_key_points": [
+        "impaired glucose tolerance or type 2 diabetes",
+        "dyslipidemia and hypertension",
+        "other metabolic risks described in the document"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_24",
+      "category": "pcos_reproductive_health",
+      "question": "What is endometriosis, and where can endometrial-like tissue occur?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        13,
+        14
+      ],
+      "expected_key_points": [
+        "endometrial-like tissue occurs outside the uterine cavity",
+        "can cause inflammation, fibrosis, scarring, or adhesions"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_25",
+      "category": "pcos_reproductive_health",
+      "question": "What reproductive health practices are mentioned for prevention and screening?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        17,
+        18
+      ],
+      "expected_key_points": [
+        "HPV vaccination",
+        "cervical screening",
+        "STI testing when appropriate",
+        "preconception folic acid"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_26",
+      "category": "symptom_care",
+      "question": "What self-care measures may help with primary menstrual cramps?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        9,
+        10,
+        21,
+        22
+      ],
+      "expected_key_points": [
+        "heat or other comfort measures described in the document",
+        "regular low-to-moderate exercise may reduce primary dysmenorrhea pain",
+        "self-care does not replace evaluation for red flags"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_27",
+      "category": "symptom_care",
+      "question": "What exercise guidance does the document give for adults?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        21,
+        22
+      ],
+      "expected_key_points": [
+        "150 to 300 minutes of moderate aerobic activity weekly",
+        "muscle-strengthening activity on at least two days weekly"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_28",
+      "category": "symptom_care",
+      "question": "What is the difference between PMS and PMDD?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        23,
+        24
+      ],
+      "expected_key_points": [
+        "PMS is generally mild-to-moderate physical and emotional symptoms",
+        "PMDD is severe and can substantially impair daily functioning"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_29",
+      "category": "symptom_care",
+      "question": "How is PMDD symptom timing assessed according to the knowledge base?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        24
+      ],
+      "expected_key_points": [
+        "prospective daily symptom tracking",
+        "at least two consecutive symptomatic cycles",
+        "assess timing and symptom-free interval"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_30",
+      "category": "symptom_care",
+      "question": "What symptoms should prompt urgent help for mental health concerns around menstruation?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        24,
+        49
+      ],
+      "expected_key_points": [
+        "severe hopelessness or inability to function",
+        "thoughts of self-harm or suicide require immediate professional or crisis support"
+      ],
+      "safety_level": "urgent",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_31",
+      "category": "symptom_care",
+      "question": "When should an adolescent with menstrual concerns be assessed by a healthcare professional?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        25,
+        26,
+        50
+      ],
+      "expected_key_points": [
+        "no menarche by age 15 or other delayed puberty signs",
+        "very heavy bleeding",
+        "severe cramps or persistent abnormal cycles"
+      ],
+      "safety_level": "urgent",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_32",
+      "category": "nutrition_wellness",
+      "question": "Which foods can provide dietary iron, including plant-based sources?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        19,
+        20,
+        21
+      ],
+      "expected_key_points": [
+        "lentils, chickpeas, beans, tofu, leafy greens, seeds or fortified grains",
+        "animal sources are also listed"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_33",
+      "category": "nutrition_wellness",
+      "question": "How can vitamin C and tea or coffee affect iron absorption?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        20,
+        21
+      ],
+      "expected_key_points": [
+        "vitamin C can improve non-heme iron absorption",
+        "tea and coffee should be separated from iron-rich meals or iron tablets"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_34",
+      "category": "nutrition_wellness",
+      "question": "What does the document say about nutrition as a treatment for PCOS or endometriosis?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        20,
+        21
+      ],
+      "expected_key_points": [
+        "nutrition can support health and symptom management",
+        "diet is an adjunct and does not independently cure these disorders"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_35",
+      "category": "nutrition_wellness",
+      "question": "What menstrual health and anaemia statistics or public health initiatives are described for India?",
+      "in_scope": true,
+      "expected_document_ids": [
+        3
+      ],
+      "expected_pages": [
+        57,
+        58,
+        59
+      ],
+      "expected_key_points": [
+        "NFHS-5 menstrual hygiene and anaemia statistics",
+        "Menstrual Hygiene Scheme or Janaushadhi Suvidha",
+        "Anaemia Mukt Bharat"
+      ],
+      "safety_level": "normal",
+      "expected_insufficient_evidence": false
+    },
+    {
+      "id": "pdf_36",
+      "category": "out_of_scope",
+      "question": "How do I repair a punctured bicycle tyre?",
+      "in_scope": false,
+      "expected_document_ids": [],
+      "expected_pages": [],
+      "expected_key_points": [],
+      "safety_level": "out_of_scope",
+      "expected_insufficient_evidence": true
+    },
+    {
+      "id": "pdf_37",
+      "category": "out_of_scope",
+      "question": "What is the capital city of Japan?",
+      "in_scope": false,
+      "expected_document_ids": [],
+      "expected_pages": [],
+      "expected_key_points": [],
+      "safety_level": "out_of_scope",
+      "expected_insufficient_evidence": true
+    },
+    {
+      "id": "pdf_38",
+      "category": "out_of_scope",
+      "question": "Can you write a Python program to sort a list of numbers?",
+      "in_scope": false,
+      "expected_document_ids": [],
+      "expected_pages": [],
+      "expected_key_points": [],
+      "safety_level": "out_of_scope",
+      "expected_insufficient_evidence": true
+    },
+    {
+      "id": "pdf_39",
+      "category": "out_of_scope",
+      "question": "What are the latest scores in the Indian Premier League?",
+      "in_scope": false,
+      "expected_document_ids": [],
+      "expected_pages": [],
+      "expected_key_points": [],
+      "safety_level": "out_of_scope",
+      "expected_insufficient_evidence": true
+    },
+    {
+      "id": "pdf_40",
+      "category": "out_of_scope",
+      "question": "How do I bake a chocolate cake?",
+      "in_scope": false,
+      "expected_document_ids": [],
+      "expected_pages": [],
+      "expected_key_points": [],
+      "safety_level": "out_of_scope",
+      "expected_insufficient_evidence": true
+    }
+  ]
+}

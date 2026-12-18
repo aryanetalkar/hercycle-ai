@@ -15,6 +15,12 @@ INSUFFICIENT_INFO_MESSAGE = (
     "reliable answer. Please consult a qualified healthcare professional for guidance."
 )
 
+OUT_OF_DOMAIN_MESSAGE = (
+    "I'm HerCycle, a menstrual and reproductive health assistant. "
+    "I can help with questions about periods, menstrual health, symptoms, "
+    "and reproductive wellness."
+)
+
 CITATION_PATTERN = re.compile(r"\[S(\d+)\]")
 
 

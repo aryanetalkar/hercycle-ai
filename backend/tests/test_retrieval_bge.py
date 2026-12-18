@@ -3,8 +3,8 @@
 import pytest
 
 from app.rag.embeddings import BGE_DEFAULT_MODEL, BGE_DEFAULT_REVISION, BgeEmbeddings
-from app.rag.generate import INSUFFICIENT_INFO_MESSAGE, verify_citations
 from app.rag.retrieve import retrieve_relevant_chunks
+from app.rag.generate import INSUFFICIENT_INFO_MESSAGE, OUT_OF_DOMAIN_MESSAGE, verify_citations
 from app.rag.vector_store import BGE_COLLECTION_NAME, GEMINI_COLLECTION_NAME, MedicalVectorStore
 from app.services.rag_service import answer_general_question
 
@@ -121,7 +121,7 @@ def test_out_of_domain_question_rejected_before_retrieval(bge_store):
         gen_client=None,
     )
     assert res["status"] == "insufficient"
-    assert res["answer"] == INSUFFICIENT_INFO_MESSAGE
+    assert res["answer"] == OUT_OF_DOMAIN_MESSAGE
     assert res["sources"] == []
     # The domain gate rejects unrelated questions before vector retrieval.
     assert res["retrieved"] == []
@@ -195,3 +195,36 @@ def test_missing_source_and_missing_page_never_fabricated():
     assert bad_status == "insufficient"
     assert bad_text == INSUFFICIENT_INFO_MESSAGE
     assert bad_sources == []
+
+
+
+
+def test_rrf_keeps_best_distance_for_repeated_chunk():
+    class FakeVectorStore:
+        def __init__(self):
+            self.calls = 0
+
+        def query(self, query, n_results=6):
+            self.calls += 1
+            distance = 0.40 if self.calls == 1 else 0.20
+
+            return [{
+                "text": "Menstrual health information.",
+                "metadata": {
+                    "document_id": 1,
+                    "page": 2,
+                    "chunk_index": 0,
+                },
+                "distance": distance,
+            }]
+
+    result = retrieve_relevant_chunks(
+        FakeVectorStore(),
+        "period health",
+        max_distance=0.30,
+        top_k=6,
+        max_keep=4,
+    )
+
+    assert len(result["kept"]) == 1
+    assert result["kept"][0]["distance"] == 0.20

@@ -10,7 +10,7 @@ from app import create_app
 from app.extensions import db, limiter
 from app.models import ChatMessage, HealthJournal, Period, Symptom
 from app.rag.embeddings import BGE_DEFAULT_MODEL, BGE_DEFAULT_REVISION, BgeEmbeddings
-from app.rag.generate import INSUFFICIENT_INFO_MESSAGE, generate_grounded_answer, GenerationError
+from app.rag.generate import INSUFFICIENT_INFO_MESSAGE, OUT_OF_DOMAIN_MESSAGE, generate_grounded_answer, GenerationError
 from app.rag.vector_store import BGE_COLLECTION_NAME, MedicalVectorStore
 
 
@@ -152,7 +152,7 @@ def test_luna_bge_retrieval_to_gemini_38_flash_cited_flow(luna_bge_env, monkeypa
     )
     assert oos.status_code == 201
     assert oos.get_json()["assistant_message"]["status"] == "insufficient"
-    assert oos.get_json()["assistant_message"]["answer" if "answer" in oos.get_json()["assistant_message"] else "content"] == INSUFFICIENT_INFO_MESSAGE
+    assert oos.get_json()["assistant_message"]["answer" if "answer" in oos.get_json()["assistant_message"] else "content"] == OUT_OF_DOMAIN_MESSAGE
     assert len(captured) == calls_before
 
     # 3. Consent-gated personal context + two-user isolation
