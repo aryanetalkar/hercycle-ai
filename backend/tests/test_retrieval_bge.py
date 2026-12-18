@@ -103,7 +103,7 @@ def test_relevant_question_retrieves_exact_doc_and_page_and_deduplicates(bge_sto
     assert len(doc1_texts) == 1
 
 
-def test_irrelevant_question_rejected_by_distance_threshold(bge_store):
+def test_out_of_domain_question_rejected_before_retrieval(bge_store):
     settings = {
         "api_key": "fake",
         "chat_model": "gemini-3.8-flash",
@@ -123,8 +123,8 @@ def test_irrelevant_question_rejected_by_distance_threshold(bge_store):
     assert res["status"] == "insufficient"
     assert res["answer"] == INSUFFICIENT_INFO_MESSAGE
     assert res["sources"] == []
-    # Measured cosine distance for out-of-scope must be > 0.45
-    assert res["retrieved"][0]["distance"] > 0.45
+    # The domain gate rejects unrelated questions before vector retrieval.
+    assert res["retrieved"] == []
 
 
 def test_multitopic_and_metadata_filter_and_citation_accuracy(bge_store, monkeypatch):

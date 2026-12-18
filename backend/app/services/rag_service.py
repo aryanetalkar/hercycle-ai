@@ -25,6 +25,7 @@ from app.rag.generate import (
     load_system_prompt,
     verify_citations,
 )
+from app.rag.domain import is_hercycle_question
 from app.rag.personal_context import build_personal_context, is_records_question
 from app.rag.retrieve import retrieve_relevant_chunks
 from app.rag.safety import check_emergency
@@ -295,6 +296,15 @@ def answer_general_question(
             "retrieved": [],
         }
 
+    # Reject unrelated questions before accessing the medical knowledge base.
+    if not is_hercycle_question(question):
+        return {
+            "status": "insufficient",
+            "answer": INSUFFICIENT_INFO_MESSAGE,
+            "sources": [],
+            "retrieved": [],
+        }
+
     store = vector_store or build_vector_store(settings)
     retrieval = retrieve_relevant_chunks(
         store,
@@ -368,6 +378,22 @@ def answer_personalized_question(
         }
 
     personal_ctx = build_personal_context(user_id=user_id, question=question)
+
+    # Allow menstrual-health questions, or personal-record questions when
+    # the user has consented and relevant personal context is available.
+    is_domain_question = is_hercycle_question(question)
+    is_allowed_records_question = (
+        personal_ctx["used_personal_context"] and is_records_question(question)
+    )
+    if not is_domain_question and not is_allowed_records_question:
+        return {
+            "status": "insufficient",
+            "answer": INSUFFICIENT_INFO_MESSAGE,
+            "sources": [],
+            "used_personal_context": False,
+            "personal_categories": [],
+        }
+
     store = vector_store or build_vector_store(settings)
     retrieval = retrieve_relevant_chunks(
         store,
