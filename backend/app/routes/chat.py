@@ -10,7 +10,8 @@ from app.extensions import db, limiter
 from app.models.preference import UserPreference
 from app.rag.embeddings import EmbeddingError
 from app.rag.generate import GenerationError
-from app.rag.vector_store import VectorStoreError
+from app.rag.tidb_vector_store import VectorStoreError
+from app.rag.vector_store import VectorStoreError as ChromaVectorStoreError
 from app.schemas.chat import ChatMessageCreateSchema, ChatSessionCreateSchema
 from app.services.chat_service import (
     create_user_session,
@@ -166,7 +167,12 @@ def post_message(session_id: int) -> tuple[Response, int]:
             chat_history=history,
             language=language,
         )
-    except (EmbeddingError, VectorStoreError, GenerationError) as exc:
+    except (
+        EmbeddingError,
+        VectorStoreError,
+        ChromaVectorStoreError,
+        GenerationError,
+    ) as exc:
         return error_response("RAG_UNAVAILABLE", str(exc), 503)
 
     user_msg, assistant_msg = save_exchange(session, user.id, data["content"], result)

@@ -24,3 +24,6 @@ storage/
 # OS / Editor
 .DS_Store
 Thumbs.db
+
+# TiDB certificates
+backend/certs/
