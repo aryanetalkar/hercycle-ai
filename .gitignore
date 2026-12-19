@@ -26,4 +26,5 @@ storage/
 Thumbs.db
 
 # TiDB certificates
-backend/certs/
+backend/certs/*
+!backend/certs/tidb-ca.pem
