@@ -1,129 +1,143 @@
 {
   "summary": {
+    "evaluation": "Phase H - Advanced RAG Retrieval",
     "total_questions": 40,
     "in_scope_questions": 35,
     "out_of_scope_questions": 5,
+    "embedding_provider": "bge",
+    "embedding_model": "BAAI/bge-base-en-v1.5",
+    "collection": "bge_baai_bge_base_en_v1_5",
+    "document_id": 1,
     "in_scope_metrics": {
       "hit_rate": 1.0,
-      "precision": 0.3059,
-      "recall": 0.8381,
-      "mrr": 0.6218
+      "precision_at_k": 0.419,
+      "recall_at_k": 0.7786,
+      "mrr": 0.7924,
+      "context_page_recall": 0.6619,
+      "average_latency_ms": 1936.4945
     },
     "out_of_scope_metrics": {
       "correct_rejections": 5,
       "total": 5,
       "rejection_rate": 1.0
     },
-    "embedding_model": "BAAI/bge-base-en-v1.5",
-    "collection": "medical_knowledge_bge_base_v1_5"
+    "category_metrics": {
+      "cycle_basics": {
+        "questions": 6,
+        "hit_rate": 1.0,
+        "recall_at_k": 0.7778,
+        "mrr": 0.6722
+      },
+      "menstrual_cramps": {
+        "questions": 7,
+        "hit_rate": 1.0,
+        "recall_at_k": 0.5238,
+        "mrr": 0.7381
+      },
+      "menstrual_hygiene": {
+        "questions": 6,
+        "hit_rate": 1.0,
+        "recall_at_k": 1.0,
+        "mrr": 0.9167
+      },
+      "nutrition_wellness": {
+        "questions": 4,
+        "hit_rate": 1.0,
+        "recall_at_k": 0.7917,
+        "mrr": 0.8
+      },
+      "pcos_reproductive_health": {
+        "questions": 6,
+        "hit_rate": 1.0,
+        "recall_at_k": 0.75,
+        "mrr": 0.8333
+      },
+      "symptom_care": {
+        "questions": 6,
+        "hit_rate": 1.0,
+        "recall_at_k": 0.875,
+        "mrr": 0.8056
+      }
+    }
   },
   "results": [
     {
       "id": "pdf_01",
       "category": "cycle_basics",
       "question": "How is the first day of a menstrual cycle defined, and how is cycle length counted?",
+      "in_scope": true,
       "expected_pages": [
-        2,
         3
       ],
       "status": "retrieved",
-      "retrieved_count": 19,
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.1667,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "context_page_recall": 1.0,
+        "latency_ms": 7864.08
+      },
+      "retrieved_count": 8,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.2733
-        },
-        {
-          "document_id": 3,
-          "page": 5,
-          "distance": 0.2891
-        },
-        {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.3042
-        },
-        {
-          "document_id": 3,
-          "page": 41,
-          "distance": 0.3101
-        },
-        {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.2281
-        },
-        {
-          "document_id": 3,
-          "page": 20,
-          "distance": 0.2855
-        },
-        {
-          "document_id": 3,
-          "page": 6,
-          "distance": 0.313
-        },
-        {
-          "document_id": 3,
-          "page": 27,
-          "distance": 0.2873
-        },
-        {
-          "document_id": 3,
-          "page": 31,
-          "distance": 0.2984
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 3,
-          "distance": 0.3151
+          "distance": 0.254,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 28,
-          "distance": 0.2956
+          "document_id": 1,
+          "page": 6,
+          "distance": 0.2807,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 23,
-          "distance": 0.3032
-        },
-        {
-          "document_id": 3,
-          "page": 39,
-          "distance": 0.3281
-        },
-        {
-          "document_id": 3,
-          "page": 9,
-          "distance": 0.3075
-        },
-        {
-          "document_id": 3,
-          "page": 49,
-          "distance": 0.3085
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 53,
-          "distance": 0.3311
+          "distance": 0.3162,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 52,
-          "distance": 0.3081
+          "document_id": 1,
+          "page": 39,
+          "distance": 0.3037,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 2,
-          "distance": 0.3407
+          "distance": 0.3182,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.3232
+          "document_id": 1,
+          "page": 41,
+          "distance": 0.348,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 3,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 6,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 53,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 39,
+          "relevant": false
         }
       ]
     },
@@ -131,107 +145,79 @@
       "id": "pdf_02",
       "category": "cycle_basics",
       "question": "What is the typical adult menstrual cycle length range described in the knowledge base?",
+      "in_scope": true,
       "expected_pages": [
         3
       ],
       "status": "retrieved",
-      "retrieved_count": 19,
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.3333,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "context_page_recall": 1.0,
+        "latency_ms": 4834.75
+      },
+      "retrieved_count": 11,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
-          "page": 5,
-          "distance": 0.2891
-        },
-        {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.2733
-        },
-        {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.3042
-        },
-        {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.2281
-        },
-        {
-          "document_id": 3,
-          "page": 20,
-          "distance": 0.2855
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 3,
-          "distance": 0.3212
+          "distance": 0.254,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 27,
-          "distance": 0.2873
-        },
-        {
-          "document_id": 3,
-          "page": 31,
-          "distance": 0.2984
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 39,
-          "distance": 0.3261
+          "distance": 0.3037,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 28,
-          "distance": 0.2956
+          "document_id": 1,
+          "page": 5,
+          "distance": 0.3575,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 23,
-          "distance": 0.3032
+          "document_id": 1,
+          "page": 6,
+          "distance": 0.2807,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 9,
-          "distance": 0.3075
+          "document_id": 1,
+          "page": 53,
+          "distance": 0.3162,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 49,
-          "distance": 0.3085
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 3,
-          "distance": 0.3606
+          "distance": 0.3606,
+          "relevant": true
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 3,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 52,
-          "distance": 0.3081
+          "document_id": 1,
+          "page": 39,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 41,
-          "distance": 0.3101
+          "document_id": 1,
+          "page": 6,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 1,
-          "distance": 0.3631
-        },
-        {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.3232
-        },
-        {
-          "document_id": 3,
-          "page": 51,
-          "distance": 0.3669
+          "document_id": 1,
+          "page": 53,
+          "relevant": false
         }
       ]
     },
@@ -239,114 +225,81 @@
       "id": "pdf_03",
       "category": "cycle_basics",
       "question": "What are the four main phases of the menstrual cycle?",
+      "in_scope": true,
       "expected_pages": [
         2,
         3,
         4
       ],
       "status": "retrieved",
-      "retrieved_count": 20,
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.3333,
+        "recall_at_k": 0.6667,
+        "mrr": 0.5,
+        "context_page_recall": 0.3333,
+        "latency_ms": 2657.84
+      },
+      "retrieved_count": 11,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.2733
-        },
-        {
-          "document_id": 3,
-          "page": 5,
-          "distance": 0.2891
-        },
-        {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.3042
-        },
-        {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.2281
-        },
-        {
-          "document_id": 3,
-          "page": 20,
-          "distance": 0.2855
-        },
-        {
-          "document_id": 3,
-          "page": 2,
-          "distance": 0.2859
-        },
-        {
-          "document_id": 3,
-          "page": 27,
-          "distance": 0.2873
-        },
-        {
-          "document_id": 3,
-          "page": 38,
-          "distance": 0.2962
-        },
-        {
-          "document_id": 3,
-          "page": 31,
-          "distance": 0.2984
-        },
-        {
-          "document_id": 3,
-          "page": 28,
-          "distance": 0.2956
-        },
-        {
-          "document_id": 3,
-          "page": 23,
-          "distance": 0.3032
-        },
-        {
-          "document_id": 3,
-          "page": 3,
-          "distance": 0.3156
-        },
-        {
-          "document_id": 3,
-          "page": 9,
-          "distance": 0.3075
-        },
-        {
-          "document_id": 3,
-          "page": 49,
-          "distance": 0.3085
-        },
-        {
-          "document_id": 3,
-          "page": 5,
-          "distance": 0.3227
-        },
-        {
-          "document_id": 3,
-          "page": 52,
-          "distance": 0.3081
-        },
-        {
-          "document_id": 3,
-          "page": 41,
-          "distance": 0.3101
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 32,
-          "distance": 0.3325
+          "distance": 0.2586,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.3232
+          "document_id": 1,
+          "page": 2,
+          "distance": 0.2652,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 4,
-          "distance": 0.3507
+          "document_id": 1,
+          "page": 38,
+          "distance": 0.2695,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 5,
+          "distance": 0.2995,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 3,
+          "distance": 0.3156,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 33,
+          "distance": 0.2755,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 32,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 2,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 38,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 5,
+          "relevant": false
         }
       ]
     },
@@ -354,113 +307,79 @@
       "id": "pdf_04",
       "category": "cycle_basics",
       "question": "What roles do GnRH, FSH, and LH play in regulating the menstrual cycle?",
+      "in_scope": true,
       "expected_pages": [
-        3,
-        4
+        5
       ],
       "status": "retrieved",
-      "retrieved_count": 20,
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.1667,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "context_page_recall": 1.0,
+        "latency_ms": 3562.4
+      },
+      "retrieved_count": 12,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.2733
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 5,
-          "distance": 0.2891
+          "distance": 0.2134,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.3042
-        },
-        {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.2281
-        },
-        {
-          "document_id": 3,
-          "page": 5,
-          "distance": 0.2294
-        },
-        {
-          "document_id": 3,
-          "page": 20,
-          "distance": 0.2855
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 32,
-          "distance": 0.249
+          "distance": 0.249,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 27,
-          "distance": 0.2873
-        },
-        {
-          "document_id": 3,
-          "page": 31,
-          "distance": 0.2984
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 32,
-          "distance": 0.2591
+          "distance": 0.2586,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 28,
-          "distance": 0.2956
-        },
-        {
-          "document_id": 3,
-          "page": 23,
-          "distance": 0.3032
-        },
-        {
-          "document_id": 3,
-          "page": 33,
-          "distance": 0.2633
-        },
-        {
-          "document_id": 3,
-          "page": 9,
-          "distance": 0.3075
-        },
-        {
-          "document_id": 3,
-          "page": 49,
-          "distance": 0.3085
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 3,
-          "distance": 0.2711
+          "distance": 0.2408,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 52,
-          "distance": 0.3081
+          "document_id": 1,
+          "page": 33,
+          "distance": 0.2633,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 41,
-          "distance": 0.3101
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 36,
-          "distance": 0.2768
+          "distance": 0.2476,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 5,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.3232
+          "document_id": 1,
+          "page": 32,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 32,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 3,
+          "relevant": false
         }
       ]
     },
@@ -468,43 +387,80 @@
       "id": "pdf_05",
       "category": "cycle_basics",
       "question": "What happens to the endometrium during menstruation?",
+      "in_scope": true,
       "expected_pages": [
         2,
         3
       ],
       "status": "retrieved",
-      "retrieved_count": 6,
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.1667,
+        "recall_at_k": 0.5,
+        "mrr": 0.3333,
+        "context_page_recall": 0.5,
+        "latency_ms": 12500.56
+      },
+      "retrieved_count": 15,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
-          "page": 40,
-          "distance": 0.2961
+          "document_id": 1,
+          "page": 32,
+          "distance": 0.2586,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
+          "page": 40,
+          "distance": 0.2961,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
           "page": 3,
-          "distance": 0.3018
+          "distance": 0.3018,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 41,
-          "distance": 0.3063
+          "distance": 0.3063,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 52,
-          "distance": 0.3077
+          "distance": 0.3077,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 14,
-          "distance": 0.3095
+          "document_id": 1,
+          "page": 33,
+          "distance": 0.2755,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 32,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 40,
-          "distance": 0.3129
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 3,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 41,
+          "relevant": false
         }
       ]
     },
@@ -512,43 +468,80 @@
       "id": "pdf_06",
       "category": "cycle_basics",
       "question": "How do estrogen and progesterone relate to changes in the uterine lining?",
+      "in_scope": true,
       "expected_pages": [
         3,
         4
       ],
       "status": "retrieved",
-      "retrieved_count": 6,
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.1667,
+        "recall_at_k": 0.5,
+        "mrr": 0.2,
+        "context_page_recall": 0.0,
+        "latency_ms": 2357.63
+      },
+      "retrieved_count": 14,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 32,
-          "distance": 0.2894
+          "distance": 0.2737,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 31,
-          "distance": 0.3056
+          "document_id": 1,
+          "page": 5,
+          "distance": 0.2134,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 17,
-          "distance": 0.3169
+          "document_id": 1,
+          "page": 36,
+          "distance": 0.2476,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 23,
-          "distance": 0.3196
+          "document_id": 1,
+          "page": 32,
+          "distance": 0.2586,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 3,
-          "distance": 0.3305
+          "distance": 0.2408,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 4,
-          "distance": 0.3323
+          "document_id": 1,
+          "page": 31,
+          "distance": 0.3056,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 32,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 5,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 36,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 32,
+          "relevant": false
         }
       ]
     },
@@ -556,58 +549,80 @@
       "id": "pdf_07",
       "category": "menstrual_hygiene",
       "question": "How often should disposable sanitary pads generally be changed?",
+      "in_scope": true,
       "expected_pages": [
         6,
         8
       ],
       "status": "retrieved",
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "context_page_recall": 1.0,
+        "latency_ms": 2757.74
+      },
       "retrieved_count": 9,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
+          "page": 8,
+          "distance": 0.294,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
           "page": 6,
-          "distance": 0.2622
+          "distance": 0.2622,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 8,
-          "distance": 0.294
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 7,
-          "distance": 0.3124
+          "distance": 0.3124,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 8,
-          "distance": 0.2622
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 42,
-          "distance": 0.3193
+          "distance": 0.3193,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
+          "page": 8,
+          "distance": 0.2622,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
           "page": 41,
-          "distance": 0.294
+          "distance": 0.3454,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 8,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 57,
-          "distance": 0.288
+          "document_id": 1,
+          "page": 6,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 41,
-          "distance": 0.3454
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 7,
-          "distance": 0.386
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 42,
+          "relevant": false
         }
       ]
     },
@@ -615,63 +630,80 @@
       "id": "pdf_08",
       "category": "menstrual_hygiene",
       "question": "How often should tampons be changed, and what is the maximum recommended wear time in this document?",
+      "in_scope": true,
       "expected_pages": [
         7,
         8
       ],
       "status": "retrieved",
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.6667,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "context_page_recall": 1.0,
+        "latency_ms": 1683.72
+      },
       "retrieved_count": 10,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
+          "page": 8,
+          "distance": 0.294,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 7,
+          "distance": 0.3124,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
           "page": 6,
-          "distance": 0.2622
+          "distance": 0.2622,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 8,
-          "distance": 0.294
+          "distance": 0.2622,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
+          "page": 41,
+          "distance": 0.3285,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
           "page": 7,
-          "distance": 0.3124
-        },
+          "distance": 0.3464,
+          "relevant": true
+        }
+      ],
+      "final_context": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 8,
-          "distance": 0.2622
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 41,
-          "distance": 0.294
-        },
-        {
-          "document_id": 3,
-          "page": 57,
-          "distance": 0.288
-        },
-        {
-          "document_id": 3,
-          "page": 41,
-          "distance": 0.3285
-        },
-        {
-          "document_id": 3,
-          "page": 42,
-          "distance": 0.3193
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 7,
-          "distance": 0.3464
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 39,
-          "distance": 0.3669
+          "document_id": 1,
+          "page": 6,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 8,
+          "relevant": true
         }
       ]
     },
@@ -679,118 +711,80 @@
       "id": "pdf_09",
       "category": "menstrual_hygiene",
       "question": "How often should a menstrual cup be emptied, and how should it be sterilized between cycles?",
+      "in_scope": true,
       "expected_pages": [
         7,
         8
       ],
       "status": "retrieved",
-      "retrieved_count": 21,
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "context_page_recall": 1.0,
+        "latency_ms": 3433.07
+      },
+      "retrieved_count": 8,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 8,
-          "distance": 0.294
+          "distance": 0.294,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 7,
-          "distance": 0.3054
+          "distance": 0.3054,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 8,
-          "distance": 0.2622
+          "distance": 0.2622,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.2733
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 41,
-          "distance": 0.294
+          "distance": 0.294,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 6,
-          "distance": 0.2622
-        },
-        {
-          "document_id": 3,
-          "page": 5,
-          "distance": 0.2891
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 42,
-          "distance": 0.3062
+          "distance": 0.3062,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.3042
+          "document_id": 1,
+          "page": 6,
+          "distance": 0.2622,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 8,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
+          "page": 7,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 8,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
           "page": 41,
-          "distance": 0.3101
-        },
-        {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.2281
-        },
-        {
-          "document_id": 3,
-          "page": 20,
-          "distance": 0.2855
-        },
-        {
-          "document_id": 3,
-          "page": 27,
-          "distance": 0.2873
-        },
-        {
-          "document_id": 3,
-          "page": 31,
-          "distance": 0.2984
-        },
-        {
-          "document_id": 3,
-          "page": 57,
-          "distance": 0.288
-        },
-        {
-          "document_id": 3,
-          "page": 28,
-          "distance": 0.2956
-        },
-        {
-          "document_id": 3,
-          "page": 23,
-          "distance": 0.3032
-        },
-        {
-          "document_id": 3,
-          "page": 9,
-          "distance": 0.3075
-        },
-        {
-          "document_id": 3,
-          "page": 49,
-          "distance": 0.3085
-        },
-        {
-          "document_id": 3,
-          "page": 52,
-          "distance": 0.3081
-        },
-        {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.3232
+          "relevant": false
         }
       ]
     },
@@ -798,42 +792,79 @@
       "id": "pdf_10",
       "category": "menstrual_hygiene",
       "question": "What is the recommended approach to washing the vulva and cleaning the inside of the vagina?",
+      "in_scope": true,
       "expected_pages": [
         8
       ],
       "status": "retrieved",
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "context_page_recall": 1.0,
+        "latency_ms": 543.78
+      },
       "retrieved_count": 6,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 8,
-          "distance": 0.283
+          "distance": 0.283,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 41,
-          "distance": 0.3297
+          "distance": 0.3297,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 8,
-          "distance": 0.3444
+          "distance": 0.3444,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 8,
-          "distance": 0.3489
+          "distance": 0.3489,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 7,
-          "distance": 0.3567
+          "distance": 0.3567,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 6,
-          "distance": 0.3713
+          "distance": 0.3713,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 8,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 41,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 8,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 8,
+          "relevant": true
         }
       ]
     },
@@ -841,118 +872,80 @@
       "id": "pdf_11",
       "category": "menstrual_hygiene",
       "question": "How should reusable cloth menstrual pads be washed and dried?",
+      "in_scope": true,
       "expected_pages": [
         7,
         8
       ],
       "status": "retrieved",
-      "retrieved_count": 21,
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "mrr": 0.5,
+        "context_page_recall": 1.0,
+        "latency_ms": 1678.45
+      },
+      "retrieved_count": 7,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 6,
-          "distance": 0.2622
+          "distance": 0.2622,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 8,
-          "distance": 0.2622
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 7,
-          "distance": 0.254
+          "distance": 0.254,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 8,
-          "distance": 0.294
+          "distance": 0.2622,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.2733
+          "document_id": 1,
+          "page": 8,
+          "distance": 0.294,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 41,
-          "distance": 0.294
+          "distance": 0.294,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 42,
-          "distance": 0.2468
+          "distance": 0.2468,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 6,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 5,
-          "distance": 0.2891
+          "document_id": 1,
+          "page": 7,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.3042
+          "document_id": 1,
+          "page": 8,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.2281
-        },
-        {
-          "document_id": 3,
-          "page": 20,
-          "distance": 0.2855
-        },
-        {
-          "document_id": 3,
-          "page": 27,
-          "distance": 0.2873
-        },
-        {
-          "document_id": 3,
-          "page": 31,
-          "distance": 0.2984
-        },
-        {
-          "document_id": 3,
-          "page": 57,
-          "distance": 0.288
-        },
-        {
-          "document_id": 3,
-          "page": 28,
-          "distance": 0.2956
-        },
-        {
-          "document_id": 3,
-          "page": 23,
-          "distance": 0.3032
-        },
-        {
-          "document_id": 3,
-          "page": 9,
-          "distance": 0.3075
-        },
-        {
-          "document_id": 3,
-          "page": 49,
-          "distance": 0.3085
-        },
-        {
-          "document_id": 3,
-          "page": 52,
-          "distance": 0.3081
-        },
-        {
-          "document_id": 3,
-          "page": 41,
-          "distance": 0.3101
-        },
-        {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.3232
+          "document_id": 1,
+          "page": 8,
+          "relevant": true
         }
       ]
     },
@@ -960,47 +953,79 @@
       "id": "pdf_12",
       "category": "menstrual_hygiene",
       "question": "Why should used disposable pads and tampons not be flushed down toilets?",
+      "in_scope": true,
       "expected_pages": [
         8
       ],
       "status": "retrieved",
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.3333,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "context_page_recall": 1.0,
+        "latency_ms": 1759.76
+      },
       "retrieved_count": 7,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
+          "page": 8,
+          "distance": 0.294,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
           "page": 6,
-          "distance": 0.2622
+          "distance": 0.2622,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 8,
-          "distance": 0.294
-        },
-        {
-          "document_id": 3,
-          "page": 8,
-          "distance": 0.2622
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 7,
-          "distance": 0.3124
+          "distance": 0.3124,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
+          "page": 8,
+          "distance": 0.2622,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
           "page": 41,
-          "distance": 0.294
+          "distance": 0.294,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 42,
-          "distance": 0.3193
+          "distance": 0.3193,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 8,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 57,
-          "distance": 0.288
+          "document_id": 1,
+          "page": 6,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 7,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 8,
+          "relevant": true
         }
       ]
     },
@@ -1008,119 +1033,81 @@
       "id": "pdf_13",
       "category": "menstrual_cramps",
       "question": "What causes primary dysmenorrhea, and how do prostaglandins contribute to menstrual cramps?",
+      "in_scope": true,
       "expected_pages": [
         9,
         10,
         11
       ],
       "status": "retrieved",
-      "retrieved_count": 21,
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.3333,
+        "recall_at_k": 0.6667,
+        "mrr": 1.0,
+        "context_page_recall": 0.6667,
+        "latency_ms": 2674.64
+      },
+      "retrieved_count": 11,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 9,
-          "distance": 0.1913
+          "distance": 0.1913,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 42,
-          "distance": 0.1792
+          "distance": 0.1792,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 52,
-          "distance": 0.3025
-        },
-        {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.2733
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 11,
-          "distance": 0.2371
+          "distance": 0.2371,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 5,
-          "distance": 0.2891
-        },
-        {
-          "document_id": 3,
-          "page": 27,
-          "distance": 0.2873
-        },
-        {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.3042
-        },
-        {
-          "document_id": 3,
-          "page": 14,
-          "distance": 0.3016
-        },
-        {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.3232
-        },
-        {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.2281
-        },
-        {
-          "document_id": 3,
-          "page": 20,
-          "distance": 0.2855
-        },
-        {
-          "document_id": 3,
-          "page": 31,
-          "distance": 0.2984
-        },
-        {
-          "document_id": 3,
-          "page": 28,
-          "distance": 0.2956
-        },
-        {
-          "document_id": 3,
-          "page": 23,
-          "distance": 0.3032
-        },
-        {
-          "document_id": 3,
-          "page": 49,
-          "distance": 0.3085
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 52,
-          "distance": 0.3118
+          "distance": 0.3025,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 41,
-          "distance": 0.3101
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 14,
-          "distance": 0.3157
+          "distance": 0.3016,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 38,
-          "distance": 0.305
+          "document_id": 1,
+          "page": 30,
+          "distance": 0.3042,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 9,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 55,
-          "distance": 0.316
+          "document_id": 1,
+          "page": 42,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 11,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 52,
+          "relevant": false
         }
       ]
     },
@@ -1128,119 +1115,81 @@
       "id": "pdf_14",
       "category": "menstrual_cramps",
       "question": "What features may suggest secondary dysmenorrhea rather than primary menstrual cramps?",
+      "in_scope": true,
       "expected_pages": [
         9,
         10,
         11
       ],
       "status": "retrieved",
-      "retrieved_count": 21,
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.3333,
+        "recall_at_k": 0.6667,
+        "mrr": 1.0,
+        "context_page_recall": 0.6667,
+        "latency_ms": 1573.87
+      },
+      "retrieved_count": 11,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 9,
-          "distance": 0.2295
+          "distance": 0.2295,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 42,
-          "distance": 0.2647
+          "distance": 0.2647,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 27,
-          "distance": 0.2873
-        },
-        {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.2733
-        },
-        {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.3232
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 11,
-          "distance": 0.2371
+          "distance": 0.2371,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 5,
-          "distance": 0.2891
+          "document_id": 1,
+          "page": 27,
+          "distance": 0.2888,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.3042
+          "document_id": 1,
+          "page": 43,
+          "distance": 0.3241,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 52,
-          "distance": 0.3072
-        },
-        {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.2281
-        },
-        {
-          "document_id": 3,
-          "page": 20,
-          "distance": 0.2855
-        },
-        {
-          "document_id": 3,
-          "page": 31,
-          "distance": 0.2984
-        },
-        {
-          "document_id": 3,
-          "page": 28,
-          "distance": 0.2956
-        },
-        {
-          "document_id": 3,
-          "page": 23,
-          "distance": 0.3032
-        },
-        {
-          "document_id": 3,
-          "page": 49,
-          "distance": 0.3085
-        },
-        {
-          "document_id": 3,
-          "page": 52,
-          "distance": 0.3118
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 56,
-          "distance": 0.3099
+          "distance": 0.3099,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 9,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 41,
-          "distance": 0.3101
+          "document_id": 1,
+          "page": 42,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 14,
-          "distance": 0.3157
+          "document_id": 1,
+          "page": 11,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 55,
-          "distance": 0.316
-        },
-        {
-          "document_id": 3,
-          "page": 14,
-          "distance": 0.3308
+          "document_id": 1,
+          "page": 27,
+          "relevant": false
         }
       ]
     },
@@ -1248,6 +1197,7 @@
       "id": "pdf_15",
       "category": "menstrual_cramps",
       "question": "What are common causes or conditions associated with heavy menstrual bleeding?",
+      "in_scope": true,
       "expected_pages": [
         9,
         10,
@@ -1255,93 +1205,74 @@
         56
       ],
       "status": "retrieved",
-      "retrieved_count": 17,
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.5,
+        "recall_at_k": 0.75,
+        "mrr": 1.0,
+        "context_page_recall": 0.5,
+        "latency_ms": 527.68
+      },
+      "retrieved_count": 6,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.2733
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 10,
-          "distance": 0.2027
+          "distance": 0.2027,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 5,
-          "distance": 0.2891
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 9,
-          "distance": 0.2718
+          "distance": 0.2718,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.2281
-        },
-        {
-          "document_id": 3,
-          "page": 20,
-          "distance": 0.2855
-        },
-        {
-          "document_id": 3,
-          "page": 27,
-          "distance": 0.2873
-        },
-        {
-          "document_id": 3,
-          "page": 31,
-          "distance": 0.2984
-        },
-        {
-          "document_id": 3,
-          "page": 28,
-          "distance": 0.2956
-        },
-        {
-          "document_id": 3,
-          "page": 23,
-          "distance": 0.3032
-        },
-        {
-          "document_id": 3,
-          "page": 28,
-          "distance": 0.2878
-        },
-        {
-          "document_id": 3,
-          "page": 49,
-          "distance": 0.3085
-        },
-        {
-          "document_id": 3,
-          "page": 11,
-          "distance": 0.3039
-        },
-        {
-          "document_id": 3,
-          "page": 52,
-          "distance": 0.3081
-        },
-        {
-          "document_id": 3,
-          "page": 41,
-          "distance": 0.3101
-        },
-        {
-          "document_id": 3,
-          "page": 33,
-          "distance": 0.3129
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 43,
-          "distance": 0.3232
+          "distance": 0.2816,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 28,
+          "distance": 0.2878,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 11,
+          "distance": 0.3039,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 33,
+          "distance": 0.3129,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 10,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 9,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 43,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 28,
+          "relevant": false
         }
       ]
     },
@@ -1349,6 +1280,7 @@
       "id": "pdf_16",
       "category": "menstrual_cramps",
       "question": "What is the difference between amenorrhea and oligomenorrhea?",
+      "in_scope": true,
       "expected_pages": [
         9,
         10,
@@ -1356,38 +1288,74 @@
         27
       ],
       "status": "retrieved",
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.5,
+        "recall_at_k": 0.75,
+        "mrr": 0.5,
+        "context_page_recall": 0.75,
+        "latency_ms": 557.4
+      },
       "retrieved_count": 6,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 43,
-          "distance": 0.2034
+          "distance": 0.2034,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 10,
-          "distance": 0.2835
+          "distance": 0.2835,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 11,
-          "distance": 0.313
+          "distance": 0.313,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 27,
-          "distance": 0.3151
+          "distance": 0.3151,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 28,
-          "distance": 0.3332
+          "distance": 0.3332,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 28,
-          "distance": 0.3448
+          "distance": 0.3448,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 43,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 10,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 11,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 27,
+          "relevant": true
         }
       ]
     },
@@ -1395,109 +1363,81 @@
       "id": "pdf_17",
       "category": "menstrual_cramps",
       "question": "How can stress or thyroid disorders affect menstrual cycles?",
+      "in_scope": true,
       "expected_pages": [
         9,
         10,
         11
       ],
       "status": "retrieved",
-      "retrieved_count": 19,
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.1667,
+        "recall_at_k": 0.3333,
+        "mrr": 0.3333,
+        "context_page_recall": 0.3333,
+        "latency_ms": 3756.82
+      },
+      "retrieved_count": 14,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 43,
-          "distance": 0.19
+          "distance": 0.19,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 5,
-          "distance": 0.2521
+          "distance": 0.241,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 33,
-          "distance": 0.281
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 10,
-          "distance": 0.2281
+          "distance": 0.2207,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 23,
-          "distance": 0.2695
-        },
-        {
-          "document_id": 3,
-          "page": 49,
-          "distance": 0.2707
-        },
-        {
-          "document_id": 3,
-          "page": 20,
-          "distance": 0.2803
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 27,
-          "distance": 0.2873
+          "distance": 0.2375,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.3042
-        },
-        {
-          "document_id": 3,
-          "page": 31,
-          "distance": 0.2984
-        },
-        {
-          "document_id": 3,
-          "page": 28,
-          "distance": 0.2956
-        },
-        {
-          "document_id": 3,
-          "page": 3,
-          "distance": 0.2713
-        },
-        {
-          "document_id": 3,
-          "page": 9,
-          "distance": 0.3075
-        },
-        {
-          "document_id": 3,
-          "page": 52,
-          "distance": 0.3081
-        },
-        {
-          "document_id": 3,
-          "page": 23,
-          "distance": 0.3087
-        },
-        {
-          "document_id": 3,
-          "page": 41,
-          "distance": 0.3101
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 32,
-          "distance": 0.2922
+          "distance": 0.264,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 44,
-          "distance": 0.3064
-        },
+          "document_id": 1,
+          "page": 36,
+          "distance": 0.2675,
+          "relevant": false
+        }
+      ],
+      "final_context": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 43,
-          "distance": 0.3232
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 5,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 10,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 27,
+          "relevant": false
         }
       ]
     },
@@ -1505,6 +1445,7 @@
       "id": "pdf_18",
       "category": "menstrual_cramps",
       "question": "What symptoms alongside menstrual pain may indicate a need for medical evaluation?",
+      "in_scope": true,
       "expected_pages": [
         9,
         10,
@@ -1512,123 +1453,74 @@
         26
       ],
       "status": "retrieved",
-      "retrieved_count": 23,
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.3333,
+        "recall_at_k": 0.25,
+        "mrr": 1.0,
+        "context_page_recall": 0.25,
+        "latency_ms": 2378.8
+      },
+      "retrieved_count": 13,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 9,
-          "distance": 0.2545
+          "distance": 0.2545,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.2733
-        },
-        {
-          "document_id": 3,
-          "page": 5,
-          "distance": 0.2891
-        },
-        {
-          "document_id": 3,
-          "page": 27,
-          "distance": 0.2873
-        },
-        {
-          "document_id": 3,
-          "page": 42,
-          "distance": 0.2669
-        },
-        {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.3042
-        },
-        {
-          "document_id": 3,
-          "page": 52,
-          "distance": 0.3072
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 55,
-          "distance": 0.3117
+          "distance": 0.3117,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 14,
-          "distance": 0.3172
+          "distance": 0.3172,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.3232
-        },
-        {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.2281
-        },
-        {
-          "document_id": 3,
-          "page": 11,
-          "distance": 0.2371
-        },
-        {
-          "document_id": 3,
-          "page": 20,
-          "distance": 0.2855
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 23,
-          "distance": 0.2872
+          "distance": 0.2872,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 31,
-          "distance": 0.2984
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 9,
-          "distance": 0.3025
+          "distance": 0.3025,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 28,
-          "distance": 0.2956
+          "document_id": 1,
+          "page": 42,
+          "distance": 0.2669,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 9,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 23,
-          "distance": 0.3032
+          "document_id": 1,
+          "page": 55,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 49,
-          "distance": 0.3085
-        },
-        {
-          "document_id": 3,
-          "page": 52,
-          "distance": 0.3118
-        },
-        {
-          "document_id": 3,
-          "page": 41,
-          "distance": 0.3101
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 14,
-          "distance": 0.3157
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 30,
-          "distance": 0.3175
+          "document_id": 1,
+          "page": 23,
+          "relevant": false
         }
       ]
     },
@@ -1636,6 +1528,7 @@
       "id": "pdf_19",
       "category": "menstrual_cramps",
       "question": "How does endometriosis differ from ordinary primary dysmenorrhea?",
+      "in_scope": true,
       "expected_pages": [
         13,
         14,
@@ -1643,68 +1536,74 @@
         56
       ],
       "status": "retrieved",
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.3333,
+        "recall_at_k": 0.25,
+        "mrr": 0.3333,
+        "context_page_recall": 0.25,
+        "latency_ms": 3686.69
+      },
       "retrieved_count": 12,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 9,
-          "distance": 0.2545
+          "distance": 0.2545,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 11,
-          "distance": 0.2231
+          "distance": 0.2231,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
+          "page": 14,
+          "distance": 0.2664,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 14,
+          "distance": 0.2859,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
           "page": 42,
-          "distance": 0.2669
+          "distance": 0.2669,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 14,
-          "distance": 0.2664
-        },
-        {
-          "document_id": 3,
-          "page": 14,
-          "distance": 0.2859
-        },
-        {
-          "document_id": 3,
-          "page": 27,
-          "distance": 0.2888
-        },
-        {
-          "document_id": 3,
-          "page": 52,
-          "distance": 0.3072
-        },
-        {
-          "document_id": 3,
-          "page": 52,
-          "distance": 0.3118
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 16,
-          "distance": 0.3053
+          "distance": 0.3053,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 9,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.3241
+          "document_id": 1,
+          "page": 11,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 46,
-          "distance": 0.309
+          "document_id": 1,
+          "page": 14,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 55,
-          "distance": 0.316
+          "document_id": 1,
+          "page": 14,
+          "relevant": true
         }
       ]
     },
@@ -1712,44 +1611,81 @@
       "id": "pdf_20",
       "category": "pcos_reproductive_health",
       "question": "What are the Rotterdam criteria used in diagnosing PCOS in adults?",
+      "in_scope": true,
       "expected_pages": [
         11,
         12,
         13
       ],
       "status": "retrieved",
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.6667,
+        "recall_at_k": 1.0,
+        "mrr": 0.5,
+        "context_page_recall": 0.6667,
+        "latency_ms": 527.9
+      },
       "retrieved_count": 6,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 44,
-          "distance": 0.2582
+          "distance": 0.2582,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 12,
-          "distance": 0.2898
+          "distance": 0.2898,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 13,
-          "distance": 0.3024
+          "distance": 0.3024,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 12,
-          "distance": 0.3039
+          "distance": 0.3039,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 11,
-          "distance": 0.3182
+          "distance": 0.3182,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 39,
-          "distance": 0.3265
+          "distance": 0.3265,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 44,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 12,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 13,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 12,
+          "relevant": true
         }
       ]
     },
@@ -1757,43 +1693,75 @@
       "id": "pdf_21",
       "category": "pcos_reproductive_health",
       "question": "Can an ultrasound scan alone confirm PCOS?",
+      "in_scope": true,
       "expected_pages": [
         12,
         13
       ],
       "status": "retrieved",
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.3333,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "context_page_recall": 0.5,
+        "latency_ms": 544.02
+      },
       "retrieved_count": 6,
       "kept_count": 3,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 12,
-          "distance": 0.2707
+          "distance": 0.2707,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 44,
-          "distance": 0.2773
+          "distance": 0.2773,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 45,
-          "distance": 0.3151
+          "distance": 0.3151,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 11,
-          "distance": 0.3531
+          "distance": 0.3531,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 25,
-          "distance": 0.3567
+          "distance": 0.3567,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 13,
-          "distance": 0.364
+          "distance": 0.364,
+          "relevant": true
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 12,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 44,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 45,
+          "relevant": false
         }
       ]
     },
@@ -1801,43 +1769,80 @@
       "id": "pdf_22",
       "category": "pcos_reproductive_health",
       "question": "What symptoms or signs may be associated with PCOS?",
+      "in_scope": true,
       "expected_pages": [
         11,
         12
       ],
       "status": "retrieved",
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.3333,
+        "recall_at_k": 0.5,
+        "mrr": 1.0,
+        "context_page_recall": 0.5,
+        "latency_ms": 567.06
+      },
       "retrieved_count": 6,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 12,
-          "distance": 0.2831
+          "distance": 0.2831,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 12,
-          "distance": 0.2949
+          "distance": 0.2949,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 38,
-          "distance": 0.306
+          "distance": 0.306,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 44,
-          "distance": 0.3132
+          "distance": 0.3132,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 49,
-          "distance": 0.3142
+          "distance": 0.3142,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 25,
-          "distance": 0.3143
+          "distance": 0.3143,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 12,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 12,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 38,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 44,
+          "relevant": false
         }
       ]
     },
@@ -1845,43 +1850,80 @@
       "id": "pdf_23",
       "category": "pcos_reproductive_health",
       "question": "What long-term metabolic health risks are associated with PCOS?",
+      "in_scope": true,
       "expected_pages": [
         12,
         13
       ],
       "status": "retrieved",
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.3333,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "context_page_recall": 1.0,
+        "latency_ms": 536.27
+      },
       "retrieved_count": 6,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 12,
-          "distance": 0.2409
+          "distance": 0.2409,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 11,
-          "distance": 0.3231
+          "distance": 0.3231,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 45,
-          "distance": 0.3257
+          "distance": 0.3257,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 13,
-          "distance": 0.3373
+          "distance": 0.3373,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 38,
-          "distance": 0.3376
+          "distance": 0.3376,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 11,
-          "distance": 0.3561
+          "distance": 0.3561,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 12,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 11,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 45,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 13,
+          "relevant": true
         }
       ]
     },
@@ -1889,43 +1931,80 @@
       "id": "pdf_24",
       "category": "pcos_reproductive_health",
       "question": "What is endometriosis, and where can endometrial-like tissue occur?",
+      "in_scope": true,
       "expected_pages": [
         13,
         14
       ],
       "status": "retrieved",
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.1667,
+        "recall_at_k": 0.5,
+        "mrr": 0.5,
+        "context_page_recall": 0.5,
+        "latency_ms": 558.17
+      },
       "retrieved_count": 6,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 16,
-          "distance": 0.271
+          "distance": 0.271,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 14,
-          "distance": 0.2876
+          "distance": 0.2876,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 36,
-          "distance": 0.2957
+          "distance": 0.2957,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 46,
-          "distance": 0.3004
+          "distance": 0.3004,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 45,
-          "distance": 0.3082
+          "distance": 0.3082,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 35,
-          "distance": 0.3288
+          "distance": 0.3288,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 16,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 14,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 36,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 46,
+          "relevant": false
         }
       ]
     },
@@ -1933,43 +2012,65 @@
       "id": "pdf_25",
       "category": "pcos_reproductive_health",
       "question": "What reproductive health practices are mentioned for prevention and screening?",
+      "in_scope": true,
       "expected_pages": [
         17,
         18
       ],
       "status": "retrieved",
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.3333,
+        "recall_at_k": 0.5,
+        "mrr": 1.0,
+        "context_page_recall": 0.5,
+        "latency_ms": 1630.29
+      },
       "retrieved_count": 6,
       "kept_count": 1,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 18,
-          "distance": 0.3394
+          "distance": 0.3394,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 57,
-          "distance": 0.3604
+          "distance": 0.3604,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 59,
-          "distance": 0.3731
+          "distance": 0.3731,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 57,
-          "distance": 0.3846
+          "distance": 0.3846,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 18,
-          "distance": 0.3869
+          "distance": 0.3869,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 59,
-          "distance": 0.3885
+          "distance": 0.3885,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 18,
+          "relevant": true
         }
       ]
     },
@@ -1977,6 +2078,7 @@
       "id": "pdf_26",
       "category": "symptom_care",
       "question": "What self-care measures may help with primary menstrual cramps?",
+      "in_scope": true,
       "expected_pages": [
         9,
         10,
@@ -1984,123 +2086,74 @@
         22
       ],
       "status": "retrieved",
-      "retrieved_count": 23,
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.6667,
+        "recall_at_k": 0.75,
+        "mrr": 1.0,
+        "context_page_recall": 0.75,
+        "latency_ms": 1920.0
+      },
+      "retrieved_count": 14,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 9,
-          "distance": 0.2545
+          "distance": 0.2545,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 42,
-          "distance": 0.2669
+          "distance": 0.2669,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.2733
-        },
-        {
-          "document_id": 3,
-          "page": 52,
-          "distance": 0.3072
-        },
-        {
-          "document_id": 3,
-          "page": 5,
-          "distance": 0.2891
-        },
-        {
-          "document_id": 3,
-          "page": 27,
-          "distance": 0.2873
-        },
-        {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.3042
-        },
-        {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.3232
-        },
-        {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.2281
-        },
-        {
-          "document_id": 3,
-          "page": 11,
-          "distance": 0.2371
-        },
-        {
-          "document_id": 3,
-          "page": 20,
-          "distance": 0.2855
-        },
-        {
-          "document_id": 3,
-          "page": 31,
-          "distance": 0.2984
-        },
-        {
-          "document_id": 3,
-          "page": 28,
-          "distance": 0.2956
-        },
-        {
-          "document_id": 3,
-          "page": 23,
-          "distance": 0.3032
-        },
-        {
-          "document_id": 3,
-          "page": 21,
-          "distance": 0.3363
-        },
-        {
-          "document_id": 3,
-          "page": 49,
-          "distance": 0.3085
-        },
-        {
-          "document_id": 3,
-          "page": 52,
-          "distance": 0.3118
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 22,
-          "distance": 0.3429
+          "distance": 0.3261,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 41,
-          "distance": 0.3101
+          "document_id": 1,
+          "page": 21,
+          "distance": 0.3363,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 14,
-          "distance": 0.3157
+          "document_id": 1,
+          "page": 22,
+          "distance": 0.3429,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 48,
-          "distance": 0.35
+          "document_id": 1,
+          "page": 30,
+          "distance": 0.3452,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 9,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 55,
-          "distance": 0.316
+          "document_id": 1,
+          "page": 42,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 14,
-          "distance": 0.3308
+          "document_id": 1,
+          "page": 22,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 21,
+          "relevant": true
         }
       ]
     },
@@ -2108,87 +2161,140 @@
       "id": "pdf_27",
       "category": "symptom_care",
       "question": "What exercise guidance does the document give for adults?",
+      "in_scope": true,
       "expected_pages": [
         21,
         22
       ],
       "status": "retrieved",
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "mrr": 0.5,
+        "context_page_recall": 0.0,
+        "latency_ms": 570.01
+      },
       "retrieved_count": 6,
       "kept_count": 0,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 59,
-          "distance": 0.3718
+          "distance": 0.3718,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 21,
-          "distance": 0.4157
+          "distance": 0.4157,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 21,
-          "distance": 0.4315
+          "distance": 0.4315,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 48,
-          "distance": 0.4338
+          "distance": 0.4338,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 22,
-          "distance": 0.436
+          "distance": 0.436,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 48,
-          "distance": 0.4394
+          "distance": 0.4394,
+          "relevant": false
         }
-      ]
+      ],
+      "final_context": []
     },
     {
       "id": "pdf_28",
       "category": "symptom_care",
       "question": "What is the difference between PMS and PMDD?",
+      "in_scope": true,
       "expected_pages": [
         23,
         24
       ],
       "status": "retrieved",
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.6667,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "context_page_recall": 1.0,
+        "latency_ms": 820.33
+      },
       "retrieved_count": 6,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 23,
-          "distance": 0.3219
+          "distance": 0.3219,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 24,
-          "distance": 0.339
+          "distance": 0.339,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 23,
-          "distance": 0.3453
+          "distance": 0.3453,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 49,
-          "distance": 0.3465
+          "distance": 0.3465,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 49,
-          "distance": 0.3691
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 24,
-          "distance": 0.3786
+          "distance": 0.355,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 49,
+          "distance": 0.3691,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 23,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 24,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 23,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 49,
+          "relevant": false
         }
       ]
     },
@@ -2196,42 +2302,64 @@
       "id": "pdf_29",
       "category": "symptom_care",
       "question": "How is PMDD symptom timing assessed according to the knowledge base?",
+      "in_scope": true,
       "expected_pages": [
         24
       ],
       "status": "retrieved",
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "context_page_recall": 1.0,
+        "latency_ms": 570.96
+      },
       "retrieved_count": 6,
       "kept_count": 1,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 24,
-          "distance": 0.3425
+          "distance": 0.3425,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 23,
-          "distance": 0.356
+          "distance": 0.356,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 24,
-          "distance": 0.3628
+          "distance": 0.3628,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
+          "page": 24,
+          "distance": 0.3791,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
           "page": 49,
-          "distance": 0.3827
+          "distance": 0.3827,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 23,
-          "distance": 0.3964
-        },
+          "distance": 0.3964,
+          "relevant": false
+        }
+      ],
+      "final_context": [
         {
-          "document_id": 3,
-          "page": 30,
-          "distance": 0.3992
+          "document_id": 1,
+          "page": 24,
+          "relevant": true
         }
       ]
     },
@@ -2239,43 +2367,80 @@
       "id": "pdf_30",
       "category": "symptom_care",
       "question": "What symptoms should prompt urgent help for mental health concerns around menstruation?",
+      "in_scope": true,
       "expected_pages": [
         24,
         49
       ],
       "status": "retrieved",
-      "retrieved_count": 6,
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.1667,
+        "recall_at_k": 0.5,
+        "mrr": 0.3333,
+        "context_page_recall": 0.5,
+        "latency_ms": 2487.41
+      },
+      "retrieved_count": 15,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 23,
-          "distance": 0.2571
+          "distance": 0.2571,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
+          "page": 32,
+          "distance": 0.2586,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
           "page": 49,
-          "distance": 0.2578
+          "distance": 0.2578,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 30,
-          "distance": 0.2615
+          "distance": 0.2615,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 50,
-          "distance": 0.2835
+          "distance": 0.2835,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
+          "page": 33,
+          "distance": 0.2755,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 23,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 32,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
           "page": 49,
-          "distance": 0.2879
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 9,
-          "distance": 0.3012
+          "document_id": 1,
+          "page": 30,
+          "relevant": false
         }
       ]
     },
@@ -2283,114 +2448,81 @@
       "id": "pdf_31",
       "category": "symptom_care",
       "question": "When should an adolescent with menstrual concerns be assessed by a healthcare professional?",
+      "in_scope": true,
       "expected_pages": [
         25,
         26,
         50
       ],
       "status": "retrieved",
-      "retrieved_count": 20,
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.6667,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "context_page_recall": 0.6667,
+        "latency_ms": 689.0
+      },
+      "retrieved_count": 6,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.2733
-        },
-        {
-          "document_id": 3,
-          "page": 5,
-          "distance": 0.2891
-        },
-        {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.3042
-        },
-        {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.2281
-        },
-        {
-          "document_id": 3,
-          "page": 20,
-          "distance": 0.2855
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 25,
-          "distance": 0.3171
+          "distance": 0.3171,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 27,
-          "distance": 0.2873
-        },
-        {
-          "document_id": 3,
-          "page": 31,
-          "distance": 0.2984
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 59,
-          "distance": 0.3219
+          "distance": 0.3219,
+          "relevant": false
         },
         {
-          "document_id": 3,
-          "page": 28,
-          "distance": 0.2956
-        },
-        {
-          "document_id": 3,
-          "page": 23,
-          "distance": 0.3032
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 26,
-          "distance": 0.3232
+          "distance": 0.3232,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 9,
-          "distance": 0.3075
-        },
-        {
-          "document_id": 3,
-          "page": 49,
-          "distance": 0.3085
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 25,
-          "distance": 0.333
+          "distance": 0.333,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 52,
-          "distance": 0.3081
-        },
-        {
-          "document_id": 3,
-          "page": 41,
-          "distance": 0.3101
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 50,
-          "distance": 0.3364
+          "distance": 0.3364,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.3232
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 30,
-          "distance": 0.3551
+          "distance": 0.3551,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 25,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 59,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 26,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 25,
+          "relevant": true
         }
       ]
     },
@@ -2398,44 +2530,81 @@
       "id": "pdf_32",
       "category": "nutrition_wellness",
       "question": "Which foods can provide dietary iron, including plant-based sources?",
+      "in_scope": true,
       "expected_pages": [
         19,
         20,
         21
       ],
       "status": "retrieved",
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.8333,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "context_page_recall": 0.6667,
+        "latency_ms": 621.13
+      },
       "retrieved_count": 6,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 20,
-          "distance": 0.3078
+          "distance": 0.3078,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 20,
-          "distance": 0.3126
+          "distance": 0.3126,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 47,
-          "distance": 0.3248
+          "distance": 0.3248,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 19,
-          "distance": 0.3273
+          "distance": 0.3273,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 21,
-          "distance": 0.3577
+          "distance": 0.3577,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 20,
-          "distance": 0.3672
+          "distance": 0.3672,
+          "relevant": true
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 20,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 20,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 47,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 19,
+          "relevant": true
         }
       ]
     },
@@ -2443,43 +2612,80 @@
       "id": "pdf_33",
       "category": "nutrition_wellness",
       "question": "How can vitamin C and tea or coffee affect iron absorption?",
+      "in_scope": true,
       "expected_pages": [
         20,
         21
       ],
       "status": "retrieved",
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "context_page_recall": 1.0,
+        "latency_ms": 629.87
+      },
       "retrieved_count": 6,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 20,
-          "distance": 0.2287
+          "distance": 0.2287,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 20,
-          "distance": 0.2756
+          "distance": 0.2756,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 21,
-          "distance": 0.2809
+          "distance": 0.2809,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 19,
-          "distance": 0.318
+          "distance": 0.318,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 47,
-          "distance": 0.3413
+          "distance": 0.3413,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 47,
-          "distance": 0.3486
+          "distance": 0.3486,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 20,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 20,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 21,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 19,
+          "relevant": false
         }
       ]
     },
@@ -2487,43 +2693,80 @@
       "id": "pdf_34",
       "category": "nutrition_wellness",
       "question": "What does the document say about nutrition as a treatment for PCOS or endometriosis?",
+      "in_scope": true,
       "expected_pages": [
         20,
         21
       ],
       "status": "retrieved",
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.3333,
+        "recall_at_k": 0.5,
+        "mrr": 0.2,
+        "context_page_recall": 0.0,
+        "latency_ms": 538.75
+      },
       "retrieved_count": 6,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 13,
-          "distance": 0.2691
+          "distance": 0.2691,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 45,
-          "distance": 0.2928
+          "distance": 0.2928,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 53,
-          "distance": 0.2951
+          "distance": 0.2951,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 46,
-          "distance": 0.2983
+          "distance": 0.2983,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 20,
-          "distance": 0.3087
+          "distance": 0.3087,
+          "relevant": true
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 20,
-          "distance": 0.3091
+          "distance": 0.3091,
+          "relevant": true
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 13,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 45,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 53,
+          "relevant": false
+        },
+        {
+          "document_id": 1,
+          "page": 46,
+          "relevant": false
         }
       ]
     },
@@ -2531,114 +2774,81 @@
       "id": "pdf_35",
       "category": "nutrition_wellness",
       "question": "What menstrual health and anaemia statistics or public health initiatives are described for India?",
+      "in_scope": true,
       "expected_pages": [
         57,
         58,
         59
       ],
       "status": "retrieved",
-      "retrieved_count": 20,
+      "metrics": {
+        "hit": true,
+        "precision_at_k": 0.8333,
+        "recall_at_k": 0.6667,
+        "mrr": 1.0,
+        "context_page_recall": 0.6667,
+        "latency_ms": 579.43
+      },
+      "retrieved_count": 6,
       "kept_count": 4,
       "retrieved_chunks": [
         {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.2733
-        },
-        {
-          "document_id": 3,
-          "page": 5,
-          "distance": 0.2891
-        },
-        {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.3042
-        },
-        {
-          "document_id": 3,
-          "page": 10,
-          "distance": 0.2281
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 57,
-          "distance": 0.2527
+          "distance": 0.2527,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 20,
-          "distance": 0.2855
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 57,
-          "distance": 0.2704
+          "distance": 0.2704,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 27,
-          "distance": 0.2873
-        },
-        {
-          "document_id": 3,
-          "page": 31,
-          "distance": 0.2984
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 58,
-          "distance": 0.2795
+          "distance": 0.2795,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 28,
-          "distance": 0.2956
-        },
-        {
-          "document_id": 3,
-          "page": 23,
-          "distance": 0.3032
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 57,
-          "distance": 0.3004
+          "distance": 0.3004,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 9,
-          "distance": 0.3075
-        },
-        {
-          "document_id": 3,
-          "page": 49,
-          "distance": 0.3085
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 58,
-          "distance": 0.3017
+          "distance": 0.3017,
+          "relevant": true
         },
         {
-          "document_id": 3,
-          "page": 52,
-          "distance": 0.3081
-        },
-        {
-          "document_id": 3,
-          "page": 41,
-          "distance": 0.3101
-        },
-        {
-          "document_id": 3,
-          "page": 43,
-          "distance": 0.3232
-        },
-        {
-          "document_id": 3,
+          "document_id": 1,
           "page": 19,
-          "distance": 0.3448
+          "distance": 0.3448,
+          "relevant": false
+        }
+      ],
+      "final_context": [
+        {
+          "document_id": 1,
+          "page": 57,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 57,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 58,
+          "relevant": true
+        },
+        {
+          "document_id": 1,
+          "page": 57,
+          "relevant": true
         }
       ]
     },
@@ -2646,206 +2856,286 @@
       "id": "pdf_36",
       "category": "out_of_scope",
       "question": "How do I repair a punctured bicycle tyre?",
+      "in_scope": false,
       "expected_pages": [],
       "status": "insufficient",
+      "metrics": {
+        "hit": false,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0,
+        "mrr": 0,
+        "context_page_recall": 0,
+        "latency_ms": 582.95
+      },
       "retrieved_count": 6,
       "kept_count": 0,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 42,
-          "distance": 0.5844
+          "distance": 0.5844,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 8,
-          "distance": 0.5912
+          "distance": 0.5912,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 58,
-          "distance": 0.5972
+          "distance": 0.5972,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 8,
-          "distance": 0.606
+          "distance": 0.606,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 48,
-          "distance": 0.6064
+          "distance": 0.6064,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 54,
-          "distance": 0.6098
+          "distance": 0.6098,
+          "relevant": false
         }
-      ]
+      ],
+      "final_context": []
     },
     {
       "id": "pdf_37",
       "category": "out_of_scope",
       "question": "What is the capital city of Japan?",
+      "in_scope": false,
       "expected_pages": [],
       "status": "insufficient",
+      "metrics": {
+        "hit": false,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0,
+        "mrr": 0,
+        "context_page_recall": 0,
+        "latency_ms": 563.65
+      },
       "retrieved_count": 6,
       "kept_count": 0,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 3,
-          "distance": 0.624
+          "distance": 0.624,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 18,
-          "distance": 0.6306
+          "distance": 0.6306,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 17,
-          "distance": 0.6456
+          "distance": 0.6456,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 2,
-          "distance": 0.6485
+          "distance": 0.6485,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 17,
-          "distance": 0.6504
+          "distance": 0.6504,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 58,
-          "distance": 0.652
+          "distance": 0.652,
+          "relevant": false
         }
-      ]
+      ],
+      "final_context": []
     },
     {
       "id": "pdf_38",
       "category": "out_of_scope",
       "question": "Can you write a Python program to sort a list of numbers?",
+      "in_scope": false,
       "expected_pages": [],
       "status": "insufficient",
+      "metrics": {
+        "hit": false,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0,
+        "mrr": 0,
+        "context_page_recall": 0,
+        "latency_ms": 599.6
+      },
       "retrieved_count": 6,
       "kept_count": 0,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 30,
-          "distance": 0.6142
+          "distance": 0.6142,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 2,
-          "distance": 0.6163
+          "distance": 0.6163,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 21,
-          "distance": 0.6179
+          "distance": 0.6179,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 51,
-          "distance": 0.6352
+          "distance": 0.6352,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 8,
-          "distance": 0.6432
+          "distance": 0.6432,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 20,
-          "distance": 0.6445
+          "distance": 0.6445,
+          "relevant": false
         }
-      ]
+      ],
+      "final_context": []
     },
     {
       "id": "pdf_39",
       "category": "out_of_scope",
       "question": "What are the latest scores in the Indian Premier League?",
+      "in_scope": false,
       "expected_pages": [],
       "status": "insufficient",
+      "metrics": {
+        "hit": false,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0,
+        "mrr": 0,
+        "context_page_recall": 0,
+        "latency_ms": 592.52
+      },
       "retrieved_count": 6,
       "kept_count": 0,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 57,
-          "distance": 0.5377
+          "distance": 0.5377,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 59,
-          "distance": 0.5386
+          "distance": 0.5386,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 57,
-          "distance": 0.5527
+          "distance": 0.5527,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 58,
-          "distance": 0.5584
+          "distance": 0.5584,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 57,
-          "distance": 0.5633
+          "distance": 0.5633,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 58,
-          "distance": 0.5846
+          "distance": 0.5846,
+          "relevant": false
         }
-      ]
+      ],
+      "final_context": []
     },
     {
       "id": "pdf_40",
       "category": "out_of_scope",
       "question": "How do I bake a chocolate cake?",
+      "in_scope": false,
       "expected_pages": [],
       "status": "insufficient",
+      "metrics": {
+        "hit": false,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0,
+        "mrr": 0,
+        "context_page_recall": 0,
+        "latency_ms": 540.78
+      },
       "retrieved_count": 6,
       "kept_count": 0,
       "retrieved_chunks": [
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 8,
-          "distance": 0.5686
+          "distance": 0.5686,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 21,
-          "distance": 0.5909
+          "distance": 0.5909,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 4,
-          "distance": 0.5955
+          "distance": 0.5955,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 46,
-          "distance": 0.606
+          "distance": 0.606,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 24,
-          "distance": 0.6061
+          "distance": 0.6061,
+          "relevant": false
         },
         {
-          "document_id": 3,
+          "document_id": 1,
           "page": 14,
-          "distance": 0.6121
+          "distance": 0.6121,
+          "relevant": false
         }
-      ]
+      ],
+      "final_context": []
     }
   ]
 }

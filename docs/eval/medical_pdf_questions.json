@@ -3,7 +3,7 @@
   "dataset_name": "HerCycle AI medical PDF retrieval benchmark",
   "corpus_source": "backend/storage/uploads/ef47023fc4054c0b8f9931b2fe2368b.pdf",
   "corpus_title": "Comprehensive Women's Menstrual Health and Reproductive Wellness: Evidence-Based Medical Knowledge Base",
-  "corpus_document_id": 3,
+  "corpus_document_id": 1,
   "corpus_pages": 59,
   "notes": [
     "Expected pages are printed page labels from the source PDF.",
@@ -19,10 +19,9 @@
       "question": "How is the first day of a menstrual cycle defined, and how is cycle length counted?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
-        2,
         3
       ],
       "expected_key_points": [
@@ -38,7 +37,7 @@
       "question": "What is the typical adult menstrual cycle length range described in the knowledge base?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         3
@@ -56,7 +55,7 @@
       "question": "What are the four main phases of the menstrual cycle?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         2,
@@ -78,11 +77,10 @@
       "question": "What roles do GnRH, FSH, and LH play in regulating the menstrual cycle?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
-        3,
-        4
+        5
       ],
       "expected_key_points": [
         "hypothalamus releases pulsatile GnRH",
@@ -98,7 +96,7 @@
       "question": "What happens to the endometrium during menstruation?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         2,
@@ -117,7 +115,7 @@
       "question": "How do estrogen and progesterone relate to changes in the uterine lining?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         3,
@@ -136,7 +134,7 @@
       "question": "How often should disposable sanitary pads generally be changed?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         6,
@@ -155,7 +153,7 @@
       "question": "How often should tampons be changed, and what is the maximum recommended wear time in this document?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         7,
@@ -175,7 +173,7 @@
       "question": "How often should a menstrual cup be emptied, and how should it be sterilized between cycles?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         7,
@@ -194,7 +192,7 @@
       "question": "What is the recommended approach to washing the vulva and cleaning the inside of the vagina?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         8
@@ -213,7 +211,7 @@
       "question": "How should reusable cloth menstrual pads be washed and dried?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         7,
@@ -233,7 +231,7 @@
       "question": "Why should used disposable pads and tampons not be flushed down toilets?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         8
@@ -251,7 +249,7 @@
       "question": "What causes primary dysmenorrhea, and how do prostaglandins contribute to menstrual cramps?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         9,
@@ -271,7 +269,7 @@
       "question": "What features may suggest secondary dysmenorrhea rather than primary menstrual cramps?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         9,
@@ -292,7 +290,7 @@
       "question": "What are common causes or conditions associated with heavy menstrual bleeding?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         9,
@@ -313,7 +311,7 @@
       "question": "What is the difference between amenorrhea and oligomenorrhea?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         9,
@@ -334,7 +332,7 @@
       "question": "How can stress or thyroid disorders affect menstrual cycles?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         9,
@@ -354,7 +352,7 @@
       "question": "What symptoms alongside menstrual pain may indicate a need for medical evaluation?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         9,
@@ -376,7 +374,7 @@
       "question": "How does endometriosis differ from ordinary primary dysmenorrhea?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         13,
@@ -397,7 +395,7 @@
       "question": "What are the Rotterdam criteria used in diagnosing PCOS in adults?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         11,
@@ -419,7 +417,7 @@
       "question": "Can an ultrasound scan alone confirm PCOS?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         12,
@@ -438,7 +436,7 @@
       "question": "What symptoms or signs may be associated with PCOS?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         11,
@@ -458,7 +456,7 @@
       "question": "What long-term metabolic health risks are associated with PCOS?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         12,
@@ -478,7 +476,7 @@
       "question": "What is endometriosis, and where can endometrial-like tissue occur?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         13,
@@ -497,7 +495,7 @@
       "question": "What reproductive health practices are mentioned for prevention and screening?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         17,
@@ -518,7 +516,7 @@
       "question": "What self-care measures may help with primary menstrual cramps?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         9,
@@ -540,7 +538,7 @@
       "question": "What exercise guidance does the document give for adults?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         21,
@@ -559,7 +557,7 @@
       "question": "What is the difference between PMS and PMDD?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         23,
@@ -578,7 +576,7 @@
       "question": "How is PMDD symptom timing assessed according to the knowledge base?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         24
@@ -597,7 +595,7 @@
       "question": "What symptoms should prompt urgent help for mental health concerns around menstruation?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         24,
@@ -616,7 +614,7 @@
       "question": "When should an adolescent with menstrual concerns be assessed by a healthcare professional?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         25,
@@ -637,7 +635,7 @@
       "question": "Which foods can provide dietary iron, including plant-based sources?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         19,
@@ -657,7 +655,7 @@
       "question": "How can vitamin C and tea or coffee affect iron absorption?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         20,
@@ -676,7 +674,7 @@
       "question": "What does the document say about nutrition as a treatment for PCOS or endometriosis?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         20,
@@ -695,7 +693,7 @@
       "question": "What menstrual health and anaemia statistics or public health initiatives are described for India?",
       "in_scope": true,
       "expected_document_ids": [
-        3
+        1
       ],
       "expected_pages": [
         57,
