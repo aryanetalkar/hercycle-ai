@@ -13,6 +13,7 @@ from app.rag.embeddings import (
     BGE_DIMENSIONS,
     BGE_MAX_TOKENS,
     BgeEmbeddings,
+    CloudflareBgeEmbeddings,
     EmbeddingError,
     GeminiEmbeddings,
 )
@@ -62,13 +63,15 @@ def get_rag_settings(config: dict) -> dict:
             f"Invalid EMBEDDING_PROVIDER '{provider}'. Expected 'bge' or 'gemini'."
         )
 
-    bge_model = _config_value(
-        config, "BGE_MODEL_NAME", BGE_DEFAULT_MODEL
-    ) or BGE_DEFAULT_MODEL
+    bge_model = (
+        _config_value(config, "BGE_MODEL_NAME", BGE_DEFAULT_MODEL)
+        or BGE_DEFAULT_MODEL
+    )
 
-    bge_revision = _config_value(
-        config, "BGE_MODEL_REVISION", BGE_DEFAULT_REVISION
-    ) or BGE_DEFAULT_REVISION
+    bge_revision = (
+        _config_value(config, "BGE_MODEL_REVISION", BGE_DEFAULT_REVISION)
+        or BGE_DEFAULT_REVISION
+    )
 
     bge_device = _config_value(config, "BGE_DEVICE", "cpu") or "cpu"
 
@@ -78,6 +81,42 @@ def get_rag_settings(config: dict) -> dict:
         .lower()
         == "true"
     )
+
+    # The inference provider changes where BGE runs, not the logical
+    # embedding provider or the identity of the existing TiDB collection.
+    bge_inference_provider = str(
+        _config_value(config, "BGE_INFERENCE_PROVIDER", "local") or "local"
+    ).strip().lower()
+
+    if bge_inference_provider not in ("local", "cloudflare"):
+        raise VectorStoreError(
+            "Invalid BGE_INFERENCE_PROVIDER. Expected 'local' or 'cloudflare'."
+        )
+
+    cloudflare_account_id = str(
+        _config_value(config, "CLOUDFLARE_ACCOUNT_ID", "") or ""
+    ).strip()
+
+    cloudflare_api_token = str(
+        _config_value(config, "CLOUDFLARE_API_TOKEN", "") or ""
+    ).strip()
+
+    if provider == "bge" and bge_inference_provider == "cloudflare":
+        if not cloudflare_account_id:
+            raise VectorStoreError(
+                "CLOUDFLARE_ACCOUNT_ID is required for Cloudflare BGE."
+            )
+
+        if not cloudflare_api_token:
+            raise VectorStoreError(
+                "CLOUDFLARE_API_TOKEN is required for Cloudflare BGE."
+            )
+
+        if bge_model != BGE_DEFAULT_MODEL:
+            raise VectorStoreError(
+                "Cloudflare inference currently supports only "
+                f"'{BGE_DEFAULT_MODEL}'."
+            )
 
     gemini_emb_model = (
         _config_value(
@@ -98,39 +137,68 @@ def get_rag_settings(config: dict) -> dict:
         )
     )
 
+    if provider == "bge" and dimensions != BGE_DIMENSIONS:
+        raise VectorStoreError(
+            f"BGE requires {BGE_DIMENSIONS} embedding dimensions."
+        )
+
     return {
         "embedding_provider": provider,
+
+        # BGE inference configuration.
+        "bge_inference_provider": bge_inference_provider,
+        "bge_device": bge_device,
+        "bge_offline_only": bge_offline,
+
+        # Cloudflare credentials remain server-side.
+        "cloudflare_account_id": cloudflare_account_id,
+        "cloudflare_api_token": cloudflare_api_token,
+
+        # Gemini configuration.
         "api_key": str(
             _config_value(config, "GEMINI_API_KEY", "") or ""
         ).strip(),
+
         "chat_model": _config_value(
             config, "GEMINI_CHAT_MODEL", "gemini-3.8-flash"
         ) or "gemini-3.8-flash",
+
+        # LLM configuration.
         "llm_provider": str(
             _config_value(config, "LLM_PROVIDER", "gemini") or "gemini"
         ).strip().lower(),
+
         "groq_api_key": str(
             _config_value(config, "GROQ_API_KEY", "") or ""
         ).strip(),
+
         "groq_chat_model": _config_value(
             config, "GROQ_CHAT_MODEL", "openai/gpt-oss-20b"
         ) or "openai/gpt-oss-20b",
+
+        # Preserve the original logical embedding identity.
         "embedding_model": active_emb_model,
         "model_revision": active_revision,
-        "bge_device": bge_device,
-        "bge_offline_only": bge_offline,
         "dimensions": dimensions,
+
+        # This must remain the same for existing BGE vectors.
         "collection_name": get_collection_name(
             provider, active_emb_model
         ),
+
+        # Retrieval configuration.
         "max_distance": float(
             _config_value(config, "RAG_MAX_DISTANCE", "0.35")
         ),
+
         "top_k": int(_config_value(config, "RAG_TOP_K", "6")),
         "max_keep": int(_config_value(config, "RAG_MAX_KEEP", "4")),
+
+        # Ingestion configuration.
         "ingest_batch_size": int(
             _config_value(config, "INGEST_BATCH_SIZE", "32")
         ),
+
         "ingest_max_retries": int(
             _config_value(config, "INGEST_MAX_RETRIES", "2")
         ),
@@ -141,6 +209,14 @@ def build_embeddings(settings: dict):
     """Instantiate the configured embeddings provider."""
 
     if settings["embedding_provider"] == "bge":
+
+        if settings.get("bge_inference_provider", "local") == "cloudflare":
+            return CloudflareBgeEmbeddings(
+                account_id=settings["cloudflare_account_id"],
+                api_token=settings["cloudflare_api_token"],
+                dimensions=settings["dimensions"],
+            )
+
         return BgeEmbeddings(
             model_name=settings["embedding_model"],
             revision=settings["model_revision"],
@@ -178,9 +254,18 @@ def chunk_pages_for_settings(
     settings: dict,
     embeddings=None,
 ) -> list[dict]:
-    """Chunk pages using BGE's tokenizer or the Gemini character splitter."""
+    """Chunk pages using the local BGE tokenizer or Gemini character splitter."""
 
     if settings["embedding_provider"] == "bge":
+
+        # Cloudflare provides embeddings, not the local BGE tokenizer.
+        # Avoid silently loading SentenceTransformer/PyTorch on Render.
+        if settings.get("bge_inference_provider", "local") == "cloudflare":
+            raise VectorStoreError(
+                "PDF ingestion and reindexing require the local BGE tokenizer. "
+                "Run these operations in the local development environment."
+            )
+
         emb = (
             embeddings
             if isinstance(embeddings, BgeEmbeddings)
